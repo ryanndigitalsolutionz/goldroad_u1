@@ -1,10 +1,12 @@
 import { useEffect, useState } from 'react'
+import { useNavigate } from '@tanstack/react-router'
 import {
   FiArrowRight,
   FiBriefcase,
   FiChevronDown,
   FiCode,
   FiExternalLink,
+  FiLock,
   FiMoon,
   FiSun,
   FiUser,
@@ -124,10 +126,38 @@ const menus = {
 }
 
 export default function RoleSelection() {
+  const navigate = useNavigate()
   const { isDark, toggleTheme } = useTheme()
   const [selectedRole, setSelectedRole] = useState(null)
   const [isLoading, setIsLoading] = useState(true)
   const [activeMenu, setActiveMenu] = useState(null)
+
+  const goToLogin = () => {
+    if (selectedRole) {
+      navigate({
+        to: '/login',
+        search: { role: selectedRole },
+      })
+      return
+    }
+
+    navigate({ to: '/login' })
+  }
+
+  const continueRegistration = () => {
+    if (!selectedRole) return
+
+    try {
+      sessionStorage.setItem('goldroad-registration-role', selectedRole)
+    } catch {
+      // Session storage can be unavailable in privacy-restricted environments.
+    }
+
+    navigate({
+      to: '/register',
+      search: { role: selectedRole },
+    })
+  }
 
   useEffect(() => {
     const timer = window.setTimeout(() => {
@@ -165,10 +195,11 @@ export default function RoleSelection() {
                 var(--role-orb),
                 transparent 31%
               ),
-              radial-gradient(
-                circle at 9% 100%,
-                rgba(72, 33, 235, 0.12),
-                transparent 34%
+              linear-gradient(
+                135deg,
+                rgba(72, 33, 235, 0.055),
+                transparent 48%,
+                rgba(56, 222, 150, 0.035)
               ),
               var(--role-page-bg);
             color: var(--role-text);
@@ -655,7 +686,26 @@ export default function RoleSelection() {
 
           .role-selection-card-selected {
             border-color: var(--role-border-strong);
-            box-shadow: 0 24px 58px rgba(72, 33, 235, 0.13);
+            box-shadow:
+              0 24px 58px rgba(72, 33, 235, 0.13),
+              0 0 0 1px rgba(72, 33, 235, 0.14);
+            transform: translateY(-2px);
+          }
+
+          .role-selection-card-dimmed {
+            opacity: 0.42;
+            filter: saturate(0.55);
+          }
+
+          .role-selection-card-dimmed:hover {
+            opacity: 0.68;
+            transform: translateY(-2px);
+            border-color: var(--role-border);
+            box-shadow: none;
+          }
+
+          .role-selection-card-selected:hover {
+            transform: translateY(-2px);
           }
 
           .role-selection-card-top {
@@ -701,10 +751,21 @@ export default function RoleSelection() {
             line-height: 1.65;
           }
 
-          .role-selection-arrow {
+          .role-selection-lock {
             width: 20px;
             height: 20px;
+            color: var(--role-muted);
+            opacity: 0.55;
+            transition:
+              color 260ms ease,
+              opacity 260ms ease,
+              transform 260ms ease;
+          }
+
+          .role-selection-card-selected .role-selection-lock {
             color: var(--role-purple);
+            opacity: 1;
+            transform: scale(1.08);
           }
 
           .role-selection-action {
@@ -1082,6 +1143,7 @@ export default function RoleSelection() {
               <button
                 type="button"
                 className="role-selection-login"
+                onClick={goToLogin}
               >
                 Log in
               </button>
@@ -1160,16 +1222,22 @@ export default function RoleSelection() {
                       className={`role-selection-card role-selection-reveal role-selection-reveal-card-${index} ${
                         selected
                           ? 'role-selection-card-selected'
-                          : ''
+                          : selectedRole
+                            ? 'role-selection-card-dimmed'
+                            : ''
                       }`}
                       onClick={() => setSelectedRole(role.id)}
+                      aria-pressed={selected}
                     >
                       <div className="role-selection-card-top">
                         <span className="role-selection-icon">
                           <Icon />
                         </span>
 
-                        <FiArrowRight className="role-selection-arrow" />
+                        <FiLock
+                          className="role-selection-lock"
+                          aria-hidden="true"
+                        />
                       </div>
 
                       <div className="role-selection-card-copy">
@@ -1203,6 +1271,7 @@ export default function RoleSelection() {
                   type="button"
                   className="role-selection-continue"
                   disabled={!selectedRole}
+                  onClick={continueRegistration}
                 >
                   Continue
                   <FiArrowRight />

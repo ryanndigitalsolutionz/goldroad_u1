@@ -1,359 +1,663 @@
-import { useSearchParams, useNavigate, Link } from 'react-router-dom'
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import {
+  FiArrowLeft,
+  FiChevronDown,
+  FiEye,
+  FiEyeOff,
+  FiLock,
+  FiMoon,
+  FiSun,
+} from 'react-icons/fi'
+import { useNavigate } from '@tanstack/react-router'
+import { useTheme } from '../../context/ThemeContext'
 
-function Login() {
-  const [searchParams] = useSearchParams()
+const ROLE_CONTEXT = {
+  client: {
+    label: 'Client',
+    sideTitle: 'A demand-side role in GoldRoad U1.',
+    bullets: [
+      'Clients are free to explore the marketplace: an interface connecting WorkStores, Top Talents, and Jobs. Such features and more are described on the available Support page.',
+      'Clients are free to promote whatever project they had on any third-party platform or whatever project they commissioned a Freelancer or Business to do, provided the Freelancer or Business fully agreed and handed over the fully finished work, through the Ads Section.',
+      'Clients, as the demand party, influence a huge part of stocked services, Freelancer income, and advertisement ratings in the platform.',
+    ],
+  },
+  freelancer: {
+    label: 'Freelancer',
+    sideTitle: 'A supply-side role in GoldRoad U1.',
+    bullets: [
+      'Freelancers are allowed to explore Contracts: an interface showing Jobs (Client Jobs). This interface uses a powered filter named Category. More of this is explained at the Support section.',
+      'Freelancers are allowed to promote whatever finished project they make at the Ads Section. No Freelancer is permitted to promote a project or task made for a Client and claim full custody; no Client-made work is publishable.',
+      'Freelancers, as the supply party, influence a huge portion of valuable projects, part-time and full-time workforce, and Client/Business trust ratings in the platform.',
+    ],
+  },
+  business: {
+    label: 'Business',
+    sideTitle: 'A hybrid role across the U1 ecosystem.',
+    bullets: [
+      'Businesses, whether listed as registered sole proprietors or registered organizations, are basically a hybrid upgrade of Client and Freelancer. They are allowed to commission work and also offer to complete other Clients’ or Businesses’ work. Their flexibility supports a more professional business-to-customer and business-to-business connection. More information is clarified on the Support page.',
+      'Businesses are allowed to promote themselves or whatever service they offer at the Ads Section. They can also comment on ads, helping the person who posted one see what actual Businesses recommend about the service or site promoted.',
+      'Businesses influence work demand, Freelancer hiring, and service providing inside the platform.',
+    ],
+  },
+}
+
+const VALID_ROLES = new Set(Object.keys(ROLE_CONTEXT))
+
+function normalizeRole(value) {
+  return typeof value === 'string' && VALID_ROLES.has(value) ? value : null
+}
+
+export default function Login({ role: routeRole = null }) {
   const navigate = useNavigate()
+  const { isDark, toggleTheme } = useTheme()
+  const role = normalizeRole(routeRole)
+  const roleInfo = role ? ROLE_CONTEXT[role] : null
 
-  const role = searchParams.get('role') || 'client'
-
-  const [email, setEmail] = useState('')
+  const [identifier, setIdentifier] = useState('')
   const [password, setPassword] = useState('')
-  const [error, setError] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
+  const [rememberMe, setRememberMe] = useState(true)
+  const [message, setMessage] = useState('')
 
-  const handleSubmit = async (event) => {
+  useEffect(() => {
+    document.title = 'Log in · GoldRoad U1'
+  }, [])
+
+  const handleSubmit = (event) => {
     event.preventDefault()
-    setError('')
-
-    try {
-      const response = await fetch(
-        'http://127.0.0.1:5000/auth/login',
-        {
-          method: 'POST',
-          headers: {
-            'Content-Type': 'application/json',
-          },
-          credentials: 'include',
-          body: JSON.stringify({
-            email: email,
-            password: password,
-          }),
-        }
-      )
-
-      const data = await response.json()
-
-      if (!response.ok) {
-        setError(data.error || 'Login failed.')
-        return
-      }
-
-      if (role === 'freelancer') {
-        navigate('/freelancer')
-      } else {
-        navigate('/client')
-      }
-    } catch (error) {
-      setError('Could not connect to the server.')
-    }
+    setMessage('Authentication is not connected yet. This is a login mockup.')
   }
 
-  const roleName =
-    role === 'freelancer'
-      ? 'Freelancer'
-      : 'Client'
+  const handleBack = () => {
+    window.history.back()
+  }
+
+  const handleCreateAccount = () => {
+    navigate({
+      to: '/register',
+      search: role ? { role } : {},
+    })
+  }
 
   return (
-    <>
+    <main className={`u1-auth-page ${isDark ? 'u1-auth-dark' : ''}`}>
       <style>{`
-        .login-page {
-          min-height: 100vh;
+        * { box-sizing: border-box; }
+
+        html, body, #root { height: 100%; margin: 0; }
+        button, input { font: inherit; }
+
+        .u1-auth-page {
+          --u1-purple: #4821eb;
+          --u1-teal: #159a9c;
+          --u1-gold-1: #e7aa51;
+          --u1-gold-2: #ffe499;
+          --u1-gold-3: #8d5a1b;
+          --u1-gold-4: #e7aa51;
+          --u1-gold-5: #ac7031;
+          --u1-light-bg: #faf8f2;
+          --u1-light-ink: #171914;
+          --u1-light-muted: #6a706a;
+          --u1-light-border: rgba(23,25,20,.13);
+          --u1-dark-bg: #121612;
+          --u1-dark-surface: #1b201b;
+          --u1-dark-ink: #f2f1eb;
+          --u1-dark-muted: #afb7ae;
+          --u1-dark-border: rgba(255,255,255,.12);
           width: 100%;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          padding: 48px 24px;
-          box-sizing: border-box;
-          background:
-            radial-gradient(
-              circle at 15% 15%,
-              rgba(212, 175, 55, 0.08),
-              transparent 28%
-            ),
-            radial-gradient(
-              circle at 85% 85%,
-              rgba(23, 148, 154, 0.08),
-              transparent 30%
-            );
+          height: 100vh;
+          display: grid;
+          grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+          overflow: hidden;
+          background: var(--u1-light-bg);
+          color: var(--u1-light-ink);
         }
 
-        .login-content {
-          width: min(560px, 100%);
+        .u1-auth-left,
+        .u1-auth-right {
+          min-width: 0;
+          min-height: 0;
+          height: 100vh;
+          overflow-y: auto;
+          overscroll-behavior: contain;
+          scrollbar-gutter: stable;
+        }
+
+        .u1-auth-left {
           display: flex;
           flex-direction: column;
-          align-items: center;
-          text-align: center;
+          justify-content: space-between;
+          padding: clamp(42px,5vw,78px);
+          color: #25180a;
+          background: linear-gradient(180deg,var(--u1-gold-1),var(--u1-gold-2),var(--u1-gold-3),var(--u1-gold-4),var(--u1-gold-5));
+          isolation: isolate;
         }
 
-        .login-logo {
-          width: 86px;
-          height: 86px;
-          margin-bottom: 40px;
-          display: flex;
-          align-items: center;
-          justify-content: center;
-          border: 2px solid #d4af37;
-          border-radius: 24px;
-          background: #fffdf6;
-          box-shadow: 0 12px 30px rgba(57, 35, 63, 0.08);
+        .u1-auth-left::after {
+          content: '';
+          position: absolute;
+          inset: 0;
+          z-index: -1;
+          pointer-events: none;
+          background: linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+          background-size: 44px 44px;
+          mask-image: linear-gradient(to bottom,black,transparent 92%);
         }
 
-        .login-logo span {
-          font-family: 'Basic', sans-serif;
-          font-size: 28px;
-          font-weight: 700;
-          color: #39233f;
+        .u1-auth-left-inner,
+        .u1-auth-footer,
+        .u1-auth-right-inner {
+          width: min(660px,100%);
+          margin: 0 auto;
         }
 
-        .login-heading {
+        .u1-auth-motto {
+          margin: 0 0 24px;
+          color: var(--u1-purple);
+          font-family: 'Borel',cursive;
+          font-size: 1.05rem;
+          font-weight: 400;
+          line-height: 1.15;
+        }
+
+        .u1-auth-left h1 {
           margin: 0;
-          font-family: 'Basic', sans-serif;
-          font-size: clamp(36px, 6vw, 52px);
-          line-height: 1.1;
-          font-weight: 700;
-          color: #39233f;
+          max-width: 700px;
+          font-family: Georgia,'Times New Roman',serif;
+          font-size: clamp(3.1rem,5vw,5.8rem);
+          font-weight: 500;
+          line-height: .96;
+          letter-spacing: -.055em;
         }
 
-        .login-description {
-          margin: 20px 0 0;
-          font-family: 'Quicksand', sans-serif;
-          font-size: 17px;
-          line-height: 1.8;
-          color: #746a77;
-        }
+        .u1-auth-left h1 em { font-style: italic; }
 
-        .login-role {
-          color: #17949a;
-          font-weight: 700;
-        }
-
-        .login-form {
-          width: min(440px, 100%);
-          margin-top: 48px;
+        .u1-auth-role-line {
           display: flex;
-          flex-direction: column;
-          gap: 28px;
-          text-align: left;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 10px;
+          margin-top: 26px;
         }
 
-        .login-field {
-          display: flex;
-          flex-direction: column;
-          gap: 12px;
+        .u1-auth-role-pill {
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          min-height: 36px;
+          border: 1px solid rgba(72,33,235,.28);
+          border-radius: 999px;
+          padding: 7px 13px;
+          background: rgba(72,33,235,.07);
+          color: var(--u1-purple);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .84rem;
+          font-weight: 800;
         }
 
-        .login-label {
-          font-family: 'Quicksand', sans-serif;
-          font-size: 15px;
-          font-weight: 700;
-          color: #39233f;
+        .u1-auth-role-description {
+          margin: 0;
+          color: rgba(37,24,10,.78);
+          font-family: 'Quicksand',sans-serif;
+          font-size: 1rem;
+          line-height: 1.6;
         }
 
-        .login-input {
-          width: 100%;
-          box-sizing: border-box;
-          padding: 16px 18px;
-          border: 1px solid rgba(212, 175, 55, 0.35);
-          border-radius: 14px;
-          background: #fffdf6;
-          font-family: 'Quicksand', sans-serif;
-          font-size: 16px;
-          color: #39233f;
-          outline: none;
-          transition:
-            border-color 160ms ease,
-            box-shadow 160ms ease;
-        }
-
-        .login-input::placeholder {
-          color: #a39aa6;
-        }
-
-        .login-input:focus {
-          border-color: #17949a;
-          box-shadow: 0 0 0 3px rgba(23, 148, 154, 0.12);
-        }
-
-        .login-button {
-          width: 100%;
-          margin-top: 4px;
-          padding: 17px 24px;
-          border: 1px solid #d4af37;
-          border-radius: 14px;
-          background: #d4af37;
-          color: #39233f;
-          font-family: 'Quicksand', sans-serif;
-          font-size: 16px;
-          font-weight: 700;
-          cursor: pointer;
-          transition:
-            background-color 160ms ease,
-            border-color 160ms ease;
-        }
-
-        .login-button:hover {
-          background: #c9a42f;
-          border-color: #c9a42f;
-        }
-
-        .login-button:focus-visible {
-          outline: 3px solid rgba(84, 27, 255, 0.2);
-          outline-offset: 3px;
-        }
-
-        .register-text {
-          margin: 36px 0 0;
-          font-family: 'Quicksand', sans-serif;
-          font-size: 15px;
-          line-height: 1.7;
-          color: #746a77;
-        }
-
-        .register-link {
-          color: #541bff;
-          font-weight: 700;
-          text-decoration: none;
-        }
-
-        .register-link:hover {
-          text-decoration: underline;
-          text-underline-offset: 4px;
-        }
-
-        .login-note {
+        .u1-auth-context {
           margin-top: 40px;
-          font-family: 'Borel', cursive;
-          font-size: 15px;
-          color: #541bff;
+          border-top: 1px solid rgba(37,24,10,.2);
+          border-bottom: 1px solid rgba(37,24,10,.2);
         }
 
-        .login-error {
-          margin: -10px 0 0;
-          font-family: 'Quicksand', sans-serif;
-          font-size: 14px;
-          font-weight: 600;
-          text-align: center;
-          color: #dc2626;
+        .u1-auth-context summary {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 16px;
+          cursor: pointer;
+          list-style: none;
+          padding: 18px 0;
+          color: var(--u1-purple);
+          font-family: 'Borel',cursive;
+          font-size: 1rem;
+          font-weight: 400;
         }
 
-        @media (max-width: 600px) {
-          .login-page {
-            padding: 40px 20px;
-          }
+        .u1-auth-context summary::-webkit-details-marker { display: none; }
+        .u1-auth-context summary svg { transition: transform 180ms ease; }
+        .u1-auth-context[open] summary svg { transform: rotate(180deg); }
 
-          .login-logo {
-            width: 76px;
-            height: 76px;
-            margin-bottom: 32px;
-          }
+        .u1-auth-context-content { padding: 0 0 22px; }
+        .u1-auth-context-content ul { margin: 0; padding-left: 20px; }
+        .u1-auth-context-content li {
+          margin: 0 0 14px;
+          padding-left: 4px;
+          color: rgba(37,24,10,.86);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .92rem;
+          line-height: 1.68;
+        }
+        .u1-auth-context-content li:last-child { margin-bottom: 0; }
 
-          .login-description {
-            font-size: 16px;
-          }
+        .u1-auth-footer {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 22px;
+          margin-top: 24px;
+          padding-top: 4px;
+        }
 
-          .login-form {
-            margin-top: 40px;
-          }
+        .u1-auth-back {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          border: 0;
+          padding: 8px 0;
+          background: transparent;
+          color: rgba(37,24,10,.9);
+          cursor: pointer;
+          font-family: 'Quicksand',sans-serif;
+          font-size: .88rem;
+          font-weight: 800;
+        }
+        .u1-auth-back:hover { color: var(--u1-purple); }
+
+        .u1-auth-footer-copy {
+          color: rgba(37,24,10,.64);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .76rem;
+          line-height: 1.5;
+          text-align: right;
+        }
+
+        .u1-auth-right {
+          padding: clamp(34px,4vw,64px);
+          background: var(--u1-light-bg);
+          color: var(--u1-light-ink);
+        }
+
+        .u1-auth-dark .u1-auth-right {
+          background: var(--u1-dark-bg);
+          color: var(--u1-dark-ink);
+        }
+
+        .u1-auth-right-inner {
+          min-height: 100%;
+          display: flex;
+          flex-direction: column;
+        }
+
+        .u1-auth-toolbar { display: flex; justify-content: flex-end; }
+
+        .u1-auth-theme {
+          width: 44px;
+          height: 44px;
+          display: inline-grid;
+          place-items: center;
+          border: 1px solid var(--u1-light-border);
+          border-radius: 50%;
+          background: transparent;
+          color: inherit;
+          cursor: pointer;
+          transition: transform 180ms ease,border-color 180ms ease,background-color 180ms ease;
+        }
+        .u1-auth-dark .u1-auth-theme { border-color: var(--u1-dark-border); }
+        .u1-auth-theme:hover { transform: rotate(10deg) scale(1.04); background: rgba(128,128,128,.08); }
+
+        .u1-auth-main {
+          width: 100%;
+          max-width: 540px;
+          margin: auto;
+          padding: 56px 0 48px;
+        }
+
+        .u1-auth-kicker {
+          margin: 0 0 12px;
+          color: var(--u1-purple);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .72rem;
+          font-weight: 900;
+          letter-spacing: .18em;
+          text-transform: uppercase;
+        }
+        .u1-auth-dark .u1-auth-kicker { color: #38de96; }
+
+        .u1-auth-main h2 {
+          margin: 0;
+          font-family: Georgia,'Times New Roman',serif;
+          font-size: clamp(2.35rem,4vw,4rem);
+          font-weight: 500;
+          line-height: 1.02;
+          letter-spacing: -.045em;
+        }
+        .u1-auth-main h2 em { color: var(--u1-teal); font-style: italic; }
+
+        .u1-auth-subtitle {
+          max-width: 490px;
+          margin: 16px 0 0;
+          color: var(--u1-light-muted);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .98rem;
+          line-height: 1.7;
+        }
+        .u1-auth-dark .u1-auth-subtitle { color: var(--u1-dark-muted); }
+
+        .u1-auth-role-badge {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          margin-top: 24px;
+          border: 1px solid rgba(72,33,235,.28);
+          border-radius: 999px;
+          padding: 9px 13px;
+          background: rgba(72,33,235,.05);
+          color: var(--u1-purple);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .84rem;
+          font-weight: 800;
+        }
+        .u1-auth-dark .u1-auth-role-badge { border-color: rgba(56,222,150,.25); background: rgba(56,222,150,.05); color: #38de96; }
+
+        .u1-auth-form { margin-top: 34px; }
+        .u1-auth-field { display: grid; gap: 8px; margin-top: 18px; }
+        .u1-auth-field:first-child { margin-top: 0; }
+        .u1-auth-label { font-family: 'Quicksand',sans-serif; font-size: .82rem; font-weight: 800; }
+
+        .u1-auth-input {
+          width: 100%;
+          min-height: 54px;
+          border: 1px solid var(--u1-light-border);
+          border-radius: 14px;
+          padding: 0 16px;
+          outline: none;
+          background: rgba(255,255,255,.82);
+          color: var(--u1-light-ink);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .95rem;
+          transition: border-color 180ms ease,box-shadow 180ms ease;
+        }
+        .u1-auth-dark .u1-auth-input { border-color: var(--u1-dark-border); background: var(--u1-dark-surface); color: var(--u1-dark-ink); }
+        .u1-auth-input::placeholder { color: #969d96; }
+        .u1-auth-input:focus { border-color: var(--u1-purple); box-shadow: 0 0 0 3px rgba(72,33,235,.1); }
+        .u1-auth-dark .u1-auth-input:focus { border-color: #38de96; box-shadow: 0 0 0 3px rgba(56,222,150,.1); }
+
+        .u1-auth-password-wrap { position: relative; }
+        .u1-auth-password-wrap .u1-auth-input { padding-right: 52px; }
+        .u1-auth-password-toggle {
+          position: absolute;
+          top: 50%;
+          right: 10px;
+          width: 36px;
+          height: 36px;
+          transform: translateY(-50%);
+          display: grid;
+          place-items: center;
+          border: 0;
+          border-radius: 10px;
+          background: transparent;
+          color: var(--u1-light-muted);
+          cursor: pointer;
+        }
+        .u1-auth-dark .u1-auth-password-toggle { color: var(--u1-dark-muted); }
+        .u1-auth-password-toggle:hover { background: rgba(128,128,128,.08); }
+
+        .u1-auth-inline { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 12px; }
+        .u1-auth-check { display: inline-flex; align-items: center; gap: 8px; color: var(--u1-light-muted); font-family: 'Quicksand',sans-serif; font-size: .84rem; }
+        .u1-auth-dark .u1-auth-check { color: var(--u1-dark-muted); }
+        .u1-auth-check input { width: 16px; height: 16px; accent-color: var(--u1-purple); }
+
+        .u1-auth-link {
+          border: 0;
+          padding: 0;
+          background: transparent;
+          color: var(--u1-purple);
+          cursor: pointer;
+          font-family: 'Quicksand',sans-serif;
+          font-size: .84rem;
+          font-weight: 800;
+        }
+        .u1-auth-dark .u1-auth-link { color: #38de96; }
+        .u1-auth-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+        .u1-auth-primary {
+          width: 100%;
+          min-height: 56px;
+          margin-top: 22px;
+          border: 0;
+          border-radius: 14px;
+          background: var(--u1-purple);
+          color: #fff;
+          cursor: pointer;
+          font-family: 'Quicksand',sans-serif;
+          font-size: .93rem;
+          font-weight: 900;
+          box-shadow: 0 16px 32px rgba(72,33,235,.18);
+          transition: transform 180ms ease,box-shadow 180ms ease,opacity 180ms ease;
+        }
+        .u1-auth-primary:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 20px 38px rgba(72,33,235,.25); }
+        .u1-auth-primary:disabled { cursor: not-allowed; opacity: .46; box-shadow: none; }
+
+        .u1-auth-divider {
+          display: flex;
+          align-items: center;
+          gap: 14px;
+          margin: 28px 0 18px;
+          color: var(--u1-light-muted);
+          font-family: 'Quicksand',sans-serif;
+          font-size: .78rem;
+        }
+        .u1-auth-dark .u1-auth-divider { color: var(--u1-dark-muted); }
+        .u1-auth-divider::before,.u1-auth-divider::after { content: ''; flex: 1; height: 1px; background: var(--u1-light-border); }
+        .u1-auth-dark .u1-auth-divider::before,.u1-auth-dark .u1-auth-divider::after { background: var(--u1-dark-border); }
+
+        .u1-auth-socials { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+        .u1-auth-social {
+          min-height: 50px;
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          gap: 9px;
+          border: 1px solid var(--u1-light-border);
+          border-radius: 13px;
+          background: transparent;
+          color: var(--u1-light-muted);
+          cursor: not-allowed;
+          opacity: .46;
+          font-family: 'Quicksand',sans-serif;
+          font-size: .83rem;
+          font-weight: 800;
+        }
+        .u1-auth-dark .u1-auth-social { border-color: var(--u1-dark-border); color: var(--u1-dark-muted); }
+        .u1-auth-social-mark { display: inline-grid; width: 24px; height: 24px; place-items: center; border-radius: 8px; background: rgba(128,128,128,.08); font-size: .72rem; font-weight: 900; }
+
+        .u1-auth-message { margin: 14px 0 0; color: var(--u1-light-muted); font-family: 'Quicksand',sans-serif; font-size: .82rem; line-height: 1.6; }
+        .u1-auth-dark .u1-auth-message { color: var(--u1-dark-muted); }
+        .u1-auth-bottom { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--u1-light-border); color: var(--u1-light-muted); font-family: 'Quicksand',sans-serif; font-size: .86rem; text-align: center; }
+        .u1-auth-dark .u1-auth-bottom { border-color: var(--u1-dark-border); color: var(--u1-dark-muted); }
+
+        @media (max-width:980px) {
+          .u1-auth-page { grid-template-columns: 1fr; height: auto; min-height: 100vh; overflow: visible; }
+          .u1-auth-left,.u1-auth-right { height: auto; min-height: 100vh; overflow-y: visible; }
+          .u1-auth-left { min-height: auto; }
+        }
+
+        @media (max-width:620px) {
+          .u1-auth-left,.u1-auth-right { padding: 30px 20px; }
+          .u1-auth-left h1 { font-size: clamp(2.7rem,14vw,4.3rem); }
+          .u1-auth-footer { align-items: flex-start; flex-direction: column; }
+          .u1-auth-footer-copy { text-align: left; }
+          .u1-auth-socials { grid-template-columns: 1fr; }
         }
       `}</style>
 
-      <main className="login-page">
-        <section className="login-content">
+      <section className="u1-auth-left" aria-label="Role context">
+        <div className="u1-auth-left-inner">
+          <p className="u1-auth-motto">Your Role, Your Road!</p>
 
-          <div className="login-logo">
-            <span>GR</span>
-          </div>
-
-          <h1 className="login-heading">
-            Welcome Back
+          <h1>
+            We gladly welcome{' '}
+            <em>{roleInfo ? `you back, as a ${roleInfo.label}.` : 'you back.'}</em>
           </h1>
 
-          <p className="login-description">
-            Sign in to your GoldRoad{' '}
-            <span className="login-role">
-              {roleName}
-            </span>{' '}
-            account.
-          </p>
-
-          <form
-            className="login-form"
-            onSubmit={handleSubmit}
-          >
-            <div className="login-field">
-              <label
-                className="login-label"
-                htmlFor="email"
-              >
-                Email
-              </label>
-
-              <input
-                className="login-input"
-                id="email"
-                type="email"
-                placeholder="Enter your email"
-                value={email}
-                onChange={(event) =>
-                  setEmail(event.target.value)
-                }
-                required
-              />
-            </div>
-
-            <div className="login-field">
-              <label
-                className="login-label"
-                htmlFor="password"
-              >
-                Password
-              </label>
-
-              <input
-                className="login-input"
-                id="password"
-                type="password"
-                placeholder="Enter your password"
-                value={password}
-                onChange={(event) =>
-                  setPassword(event.target.value)
-                }
-                required
-              />
-            </div>
-
-            {error && (
-              <p className="login-error">
-                {error}
-              </p>
+          <div className="u1-auth-role-line">
+            {roleInfo ? (
+              <>
+                <span className="u1-auth-role-pill">{roleInfo.label}</span>
+                <p className="u1-auth-role-description">{roleInfo.sideTitle}</p>
+              </>
+            ) : (
+              <p className="u1-auth-role-description">Sign in to your existing U1 account.</p>
             )}
+          </div>
 
+          {roleInfo ? (
+            <details className="u1-auth-context">
+              <summary>
+                Quick Context...
+                <FiChevronDown aria-hidden="true" />
+              </summary>
+              <div className="u1-auth-context-content">
+                <ul>
+                  {roleInfo.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}
+                </ul>
+              </div>
+            </details>
+          ) : null}
+        </div>
+
+        <footer className="u1-auth-footer">
+          <button type="button" className="u1-auth-back" onClick={handleBack}>
+            <FiArrowLeft aria-hidden="true" />
+            Back
+          </button>
+          <span className="u1-auth-footer-copy">
+            © 2026 GoldRoad U1. One U1 ID · One role · One professional identity.
+          </span>
+        </footer>
+      </section>
+
+      <section className="u1-auth-right" aria-label="Log in">
+        <div className="u1-auth-right-inner">
+          <div className="u1-auth-toolbar">
             <button
-              className="login-button"
-              type="submit"
+              type="button"
+              className="u1-auth-theme"
+              onClick={toggleTheme}
+              aria-label={`Switch to ${isDark ? 'light' : 'dark'} theme`}
+              title={`Switch to ${isDark ? 'light' : 'dark'} theme`}
             >
-              Sign In
+              {isDark ? <FiSun /> : <FiMoon />}
             </button>
-          </form>
+          </div>
 
-          <p className="register-text">
-            Don't have a GoldRoad account?{' '}
-            <Link
-              className="register-link"
-              to={`/register?role=${role}`}
-            >
-              Create one
-            </Link>
-          </p>
+          <div className="u1-auth-main">
+            <p className="u1-auth-kicker">Sign in</p>
+            <h2>
+              Welcome <em>back.</em>
+            </h2>
+            <p className="u1-auth-subtitle">
+              Use your U1 ID or registered email and your password.
+            </p>
 
-          <p className="login-note">
-            Your work. Your market. Your GoldRoad.
-          </p>
+            {roleInfo ? (
+              <div className="u1-auth-role-badge">
+                <FiLock aria-hidden="true" />
+                Continuing as {roleInfo.label}
+              </div>
+            ) : null}
 
-        </section>
-      </main>
-    </>
+            <div className="u1-auth-divider">Other sign-in options</div>
+
+            <div className="u1-auth-socials">
+              <button type="button" className="u1-auth-social" disabled>
+                <span className="u1-auth-social-mark">G</span>
+                Continue with Google
+              </button>
+              <button type="button" className="u1-auth-social" disabled>
+                <span className="u1-auth-social-mark">M</span>
+                Continue with Microsoft
+              </button>
+            </div>
+
+            <form className="u1-auth-form" onSubmit={handleSubmit}>
+              <div className="u1-auth-field">
+                <label className="u1-auth-label" htmlFor="login-identifier">
+                  U1 ID or registered email
+                </label>
+                <input
+                  id="login-identifier"
+                  className="u1-auth-input"
+                  value={identifier}
+                  onChange={(event) => setIdentifier(event.target.value)}
+                  placeholder="U1 ID or name@email.com"
+                  autoComplete="username"
+                  required
+                />
+              </div>
+
+              <div className="u1-auth-field">
+                <label className="u1-auth-label" htmlFor="login-password">Password</label>
+                <div className="u1-auth-password-wrap">
+                  <input
+                    id="login-password"
+                    className="u1-auth-input"
+                    type={showPassword ? 'text' : 'password'}
+                    value={password}
+                    onChange={(event) => setPassword(event.target.value)}
+                    placeholder="Your password"
+                    autoComplete="current-password"
+                    required
+                  />
+                  <button
+                    type="button"
+                    className="u1-auth-password-toggle"
+                    onClick={() => setShowPassword((value) => !value)}
+                    aria-label={showPassword ? 'Hide password' : 'Show password'}
+                  >
+                    {showPassword ? <FiEyeOff /> : <FiEye />}
+                  </button>
+                </div>
+              </div>
+
+              <div className="u1-auth-inline">
+                <label className="u1-auth-check">
+                  <input
+                    type="checkbox"
+                    checked={rememberMe}
+                    onChange={(event) => setRememberMe(event.target.checked)}
+                  />
+                  Remember me
+                </label>
+                <button
+                  type="button"
+                  className="u1-auth-link"
+                  onClick={() => setMessage('Password recovery is not connected yet.')}
+                >
+                  Forgot password?
+                </button>
+              </div>
+
+              <button
+                type="submit"
+                className="u1-auth-primary"
+                disabled={!identifier.trim() || !password}
+              >
+                Sign in
+              </button>
+
+              {message ? <p className="u1-auth-message">{message}</p> : null}
+            </form>
+
+            <div className="u1-auth-bottom">
+              No account yet?{' '}
+              <button type="button" className="u1-auth-link" onClick={handleCreateAccount}>
+                Create one
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
   )
 }
-
-export default Login
