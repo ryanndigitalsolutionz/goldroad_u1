@@ -10,35 +10,21 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as LoginRouteImport } from './routes/login'
-import { Route as RegisterRouteImport } from './routes/register'
-import { Route as RoleSelectionRouteImport } from './routes/role-selection'
+import { Route as AnimationDemoRouteImport } from './routes/animation-demo'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 })
-const LoginRoute = LoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => rootRouteImport,
-})
-const RegisterRoute = RegisterRouteImport.update({
-  id: '/register',
-  path: '/register',
-  getParentRoute: () => rootRouteImport,
-})
-const RoleSelectionRoute = RoleSelectionRouteImport.update({
-  id: '/role-selection',
-  path: '/role-selection',
+const AnimationDemoRoute = AnimationDemoRouteImport.update({
+  id: '/animation-demo',
+  path: '/animation-demo',
   getParentRoute: () => rootRouteImport,
 })
 
 const rootRouteChildren = {
   IndexRoute: IndexRoute,
-  LoginRoute: LoginRoute,
-  RegisterRoute: RegisterRoute,
-  RoleSelectionRoute: RoleSelectionRoute,
+  AnimationDemoRoute: AnimationDemoRoute,
 }
 export const routeTree = rootRouteImport._addFileChildren(rootRouteChildren)

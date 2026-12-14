@@ -1,3 +1,4 @@
+
 import {
   createContext,
   useContext,
@@ -8,24 +9,57 @@ import {
 
 const ThemeContext = createContext(null)
 
+const STORAGE_KEY = 'goldroad-theme'
+
 function getSystemTheme() {
+  if (typeof window === 'undefined') return 'dark'
+
   return window.matchMedia('(prefers-color-scheme: dark)').matches
     ? 'dark'
     : 'light'
 }
 
-function getInitialTheme() {
-  const savedTheme = window.localStorage.getItem('goldroad-theme')
+function getInitialPreference() {
+  if (typeof window === 'undefined') return 'system'
 
-  if (savedTheme === 'dark' || savedTheme === 'light') {
-    return savedTheme
+  try {
+    const savedPreference = window.localStorage.getItem(STORAGE_KEY)
+
+    if (
+      savedPreference === 'dark' ||
+      savedPreference === 'light' ||
+      savedPreference === 'system'
+    ) {
+      return savedPreference
+    }
+  } catch {
+    return 'system'
   }
 
-  return getSystemTheme()
+  return 'system'
 }
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState(getInitialTheme)
+  const [preference, setPreference] = useState(getInitialPreference)
+  const [systemTheme, setSystemTheme] = useState(getSystemTheme)
+
+  const theme = preference === 'system' ? systemTheme : preference
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(
+      '(prefers-color-scheme: dark)'
+    )
+
+    const handleSystemChange = (event) => {
+      setSystemTheme(event.matches ? 'dark' : 'light')
+    }
+
+    mediaQuery.addEventListener('change', handleSystemChange)
+
+    return () => {
+      mediaQuery.removeEventListener('change', handleSystemChange)
+    }
+  }, [])
 
   useEffect(() => {
     const root = document.documentElement
@@ -37,8 +71,6 @@ export function ThemeProvider({ children }) {
       root.classList.remove('theme-changing')
     }, 650)
 
-    window.localStorage.setItem('goldroad-theme', theme)
-
     return () => {
       window.clearTimeout(timer)
       root.classList.remove('theme-changing')
@@ -46,38 +78,40 @@ export function ThemeProvider({ children }) {
   }, [theme])
 
   useEffect(() => {
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)')
+    try {
+      window.localStorage.setItem(STORAGE_KEY, preference)
+    } catch {
+      return
+    }
+  }, [preference])
 
-    function handleSystemThemeChange(event) {
-      const savedTheme = window.localStorage.getItem('goldroad-theme')
-
-      if (savedTheme !== 'dark' && savedTheme !== 'light') {
-        setTheme(event.matches ? 'dark' : 'light')
-      }
+  function setTheme(nextTheme) {
+    if (
+      nextTheme !== 'light' &&
+      nextTheme !== 'dark' &&
+      nextTheme !== 'system'
+    ) {
+      return
     }
 
-    mediaQuery.addEventListener('change', handleSystemThemeChange)
-
-    return () => {
-      mediaQuery.removeEventListener('change', handleSystemThemeChange)
-    }
-  }, [])
+    setPreference(nextTheme)
+  }
 
   function toggleTheme() {
-    setTheme((currentTheme) =>
-      currentTheme === 'dark' ? 'light' : 'dark',
-    )
+    setPreference(theme === 'dark' ? 'light' : 'dark')
   }
 
   const value = useMemo(
     () => ({
       theme,
+      preference,
       setTheme,
       toggleTheme,
       isDark: theme === 'dark',
       isLight: theme === 'light',
+      isSystem: preference === 'system',
     }),
-    [theme],
+    [theme, preference]
   )
 
   return (

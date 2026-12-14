@@ -1,20 +1,18 @@
+
 import { useEffect } from 'react'
 import { useNavigate } from '@tanstack/react-router'
-import LottieAnimation from '../../components/LottieAnimation'
+import LottieAnimation from '../../../components/shared/LottieAnimation'
+import welcomeAnimation from '../../../animations/Welcome.json'
 
 export default function Welcome() {
   const navigate = useNavigate()
 
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      navigate({
-        to: '/role-selection',
-      })
+    const timeout = setTimeout(() => {
+      navigate({ to: '/animation-demo' })
     }, 8220)
 
-    return () => {
-      window.clearTimeout(timer)
-    }
+    return () => clearTimeout(timeout)
   }, [navigate])
 
   return (
@@ -93,7 +91,7 @@ export default function Welcome() {
 
       <div className="welcome-animation-frame">
         <LottieAnimation
-          src="/assets/Welcome.json"
+          animationData={welcomeAnimation}
           autoplay
           loop={false}
         />

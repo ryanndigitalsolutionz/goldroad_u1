@@ -5,12 +5,13 @@ export default function LottieModal({
   isOpen,
   onClose,
   src,
+  animationData,
   title = 'GoldRoad U1',
   description = '',
+  loop = true,
+  speed = 1,
 }) {
-  if (!isOpen) {
-    return null
-  }
+  if (!isOpen) return null
 
   return (
     <div
@@ -19,9 +20,7 @@ export default function LottieModal({
       aria-modal="true"
       aria-label={title}
       onMouseDown={(event) => {
-        if (event.target === event.currentTarget) {
-          onClose()
-        }
+        if (event.target === event.currentTarget) onClose()
       }}
     >
       <section className="lottie-modal">
@@ -35,14 +34,19 @@ export default function LottieModal({
         </button>
 
         <div className="lottie-modal-animation">
-          <LottieAnimation src={src} autoplay loop />
+          <LottieAnimation
+            src={src}
+            animationData={animationData}
+            autoplay
+            loop={loop}
+            speed={speed}
+          />
         </div>
 
         <div className="lottie-modal-copy">
           <span>GOLDROAD U1</span>
           <h2>{title}</h2>
-
-          {description ? <p>{description}</p> : null}
+          {description && <p>{description}</p>}
         </div>
       </section>
     </div>

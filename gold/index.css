@@ -1,20 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-champagne: #fff4d6;
-  --color-white: #ffffff;
+  --color-gold: #D4A017;
+  --color-gold-light: #E8BD52;
+  --color-teal: #0D7377;
 
-  --color-gold-light: #f6d878;
-  --color-gold: #d4af37;
+  --color-background: #0A0A0F;
+  --color-card: #111118;
+  --color-muted: #1A1A24;
+  --color-muted-foreground: #8A8A9A;
 
-  --color-teal: #159a9c;
-
-  --color-purple: #241633;
-  --color-purple-deep: #160d21;
-
-  --color-ink: #17131a;
-  --color-muted: #6f6875;
-  --color-border: #e8dfcf;
+  --color-foreground: #F5F5F5;
+  --color-card-foreground: #F0EDE6;
+  --color-border: #2A2A38;
 
   --font-basic: "Basic", sans-serif;
   --font-quicksand: "Quicksand", sans-serif;
@@ -26,19 +24,61 @@
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 
-  --purple: #4821eb;
-  --teal: #38de96;
-  --gold: #e8ad2d;
-  --yellow: #fff53b;
+  color-scheme: dark;
+
+  --gold: #D4A017;
+  --gold-light: #E8BD52;
+  --teal: #0D7377;
+
+  --background: #0A0A0F;
+  --card: #111118;
+  --muted: #1A1A24;
+  --muted-foreground: #8A8A9A;
+
+  --foreground: #F5F5F5;
+  --card-foreground: #F0EDE6;
+  --border: #2A2A38;
+
+  --navbar-text: #F5F5F5;
+  --navbar-background: #0A0A0F;
+  --focus-ring: rgba(212, 160, 23, 0.65);
+
+  color: var(--foreground);
+  background: var(--background);
 }
 
 :root[data-theme="dark"] {
   color-scheme: dark;
+
+  --background: #0A0A0F;
+  --card: #111118;
+  --muted: #1A1A24;
+  --muted-foreground: #8A8A9A;
+
+  --foreground: #F5F5F5;
+  --card-foreground: #F0EDE6;
+  --border: #2A2A38;
+
+  --navbar-text: #F5F5F5;
+  --navbar-background: #0A0A0F;
 }
 
 :root[data-theme="light"] {
   color-scheme: light;
+
+  --background: #F7F7F5;
+  --card: #FFFFFF;
+  --muted: #EEEEEA;
+  --muted-foreground: #686875;
+
+  --foreground: #17171C;
+  --card-foreground: #17171C;
+  --border: #DADAE0;
+
+  --navbar-text: #17171C;
+  --navbar-background: #FFFFFF;
 }
 
 html {
@@ -46,7 +86,8 @@ html {
   min-width: 320px;
   min-height: 100%;
   margin: 0;
-  background: #160d21;
+  background: var(--background);
+  scroll-behavior: smooth;
 }
 
 body {
@@ -54,8 +95,11 @@ body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background: #160d21;
-  color: #ffffff;
+  background: var(--background);
+  color: var(--foreground);
+  transition:
+    background-color 650ms ease,
+    color 650ms ease;
 }
 
 html,
@@ -79,9 +123,16 @@ button {
   cursor: pointer;
 }
 
+button:disabled {
+  cursor: not-allowed;
+}
+
 button:focus-visible,
-a:focus-visible {
-  outline: 3px solid rgba(56, 222, 150, 0.5);
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--focus-ring);
   outline-offset: 3px;
 }
 
@@ -92,8 +143,357 @@ a:focus-visible {
 
 .theme-changing,
 .theme-changing body,
-.theme-changing #root {
+.theme-changing #root,
+.theme-changing * {
   transition:
     background-color 650ms ease,
-    color 650ms ease;
+    color 650ms ease,
+    border-color 650ms ease;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+/* Public Header */
+
+.goldroad-public-header {
+  position: relative;
+  z-index: 40;
+  width: 100%;
+  padding: 20px clamp(16px, 4vw, 76px);
+}
+
+.goldroad-navbar {
+  position: relative;
+  display: flex;
+  min-height: 88px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 10px 18px 10px 12px;
+  border: 1px solid rgba(42, 42, 56, 0.4);
+  border-radius: 999px;
+  background: linear-gradient(
+    105deg,
+    #0A0A0F 0%,
+    #111118 30%,
+    #E9E9E9 75%,
+    #FFFFFF 100%
+  );
+  color: #17171C;
+  transition:
+    background 650ms ease,
+    color 650ms ease,
+    border-color 650ms ease;
+}
+
+:root[data-theme="dark"] .goldroad-navbar {
+  background: #0A0A0F;
+  border-color: #2A2A38;
+  color: #F5F5F5;
+}
+
+.goldroad-navbar-brand {
+  display: flex;
+  flex: 0 0 245px;
+  height: 66px;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #0A0A0F;
+}
+
+.goldroad-navbar-brand img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transform: scale(1.25);
+}
+
+.goldroad-navbar-links {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2vw, 36px);
+}
+
+.goldroad-navbar-link {
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+
+.goldroad-navbar-link:hover {
+  color: var(--teal);
+}
+
+/* Dropdown */
+
+.goldroad-dropdown {
+  position: relative;
+}
+
+.goldroad-dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.goldroad-dropdown-trigger:hover,
+.goldroad-dropdown-trigger[aria-expanded="true"] {
+  background: rgba(128, 128, 128, 0.12);
+}
+
+.goldroad-dropdown-icon {
+  transition: transform 200ms ease;
+}
+
+.goldroad-dropdown-trigger[aria-expanded="true"] .goldroad-dropdown-icon {
+  transform: rotate(180deg);
+}
+
+.goldroad-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 50;
+  min-width: 280px;
+  padding-top: 12px;
+}
+
+.goldroad-dropdown-content {
+  overflow: hidden;
+  padding: 8px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--card);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+}
+
+.goldroad-dropdown-item {
+  display: block;
+  padding: 12px 14px;
+  border-radius: 12px;
+  color: var(--foreground);
+  text-decoration: none;
+  transition: background-color 200ms ease;
+}
+
+.goldroad-dropdown-item:hover {
+  background: var(--muted);
+}
+
+.goldroad-dropdown-item-title {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.goldroad-dropdown-item-description {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+/* Header CTA */
+
+.goldroad-navbar-cta,
+.goldroad-mobile-cta {
+  display: inline-flex;
+  min-height: 56px;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 24px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #0A0A0F;
+  font-weight: 700;
+  text-decoration: none;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+
+.goldroad-navbar-cta:hover,
+.goldroad-mobile-cta:hover {
+  background: var(--gold-light);
+}
+
+/* Mobile Navigation */
+
+.goldroad-mobile-toggle {
+  display: none;
+  width: 48px;
+  height: 48px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--card);
+  color: var(--foreground);
+}
+
+.goldroad-mobile-menu {
+  display: none;
+  gap: 20px;
+  margin-top: 12px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  background: var(--card);
+  color: var(--foreground);
+}
+
+.goldroad-mobile-menu section {
+  display: grid;
+  gap: 12px;
+}
+
+.goldroad-mobile-menu h3 {
+  margin: 0;
+  color: var(--gold);
+  font-size: 14px;
+}
+
+.goldroad-mobile-menu a {
+  color: var(--foreground);
+  text-decoration: none;
+}
+
+.goldroad-mobile-menu .goldroad-mobile-cta {
+  justify-self: start;
+  color: #0A0A0F;
+}
+
+/* Skeleton */
+
+.goldroad-skeleton {
+  display: block;
+  overflow: hidden;
+  background: var(--muted);
+  animation: goldroad-skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+.goldroad-skeleton-text {
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+}
+
+.goldroad-skeleton-circular {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.goldroad-skeleton-rectangular {
+  width: 100%;
+  height: 100px;
+  border-radius: 12px;
+}
+
+@keyframes goldroad-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .goldroad-navbar {
+    gap: 12px;
+  }
+
+  .goldroad-navbar-brand {
+    flex-basis: 200px;
+  }
+
+  .goldroad-navbar-links {
+    gap: 8px;
+  }
+
+  .goldroad-navbar-cta {
+    padding: 0 16px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .goldroad-public-header {
+    padding: 14px 16px;
+  }
+
+  .goldroad-navbar {
+    min-height: 76px;
+    padding: 8px 10px;
+  }
+
+  .goldroad-navbar-brand {
+    flex-basis: 210px;
+    height: 58px;
+  }
+
+  .goldroad-navbar-links,
+  .goldroad-navbar-cta {
+    display: none;
+  }
+
+  .goldroad-mobile-toggle {
+    display: flex;
+  }
+
+  .goldroad-mobile-menu {
+    display: grid;
+  }
+}
+
+.goldroad-dropdown-menu {
+  padding-top: 12px;
+}
+
+@media (max-width: 380px) {
+  .goldroad-navbar-brand {
+    flex-basis: 175px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
