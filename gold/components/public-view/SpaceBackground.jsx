@@ -1,4 +1,3 @@
-
 import { useEffect, useRef } from 'react'
 
 const BRAND_PARTICLES = ['#D4A017', '#0D7377']
@@ -25,7 +24,6 @@ export default function SpaceBackground({
     )
 
     let animationFrame = null
-    let ratio = 1
     let width = 0
     let height = 0
     let counter = 0
@@ -52,20 +50,21 @@ export default function SpaceBackground({
     }
 
     const resizeCanvas = () => {
-      ratio = window.innerHeight < 400 ? 0.6 : 1
-      width = canvas.clientWidth
-      height = canvas.clientHeight
+      const pixelRatio = Math.min(window.devicePixelRatio || 1, 2)
 
-      canvas.width = width * window.devicePixelRatio
-      canvas.height = height * window.devicePixelRatio
+      width = window.innerWidth
+      height = window.innerHeight
+
+      canvas.width = Math.round(width * pixelRatio)
+      canvas.height = Math.round(height * pixelRatio)
 
       context.setTransform(
-        ratio * window.devicePixelRatio,
+        pixelRatio,
         0,
         0,
-        -ratio * window.devicePixelRatio,
-        canvas.width / 2,
-        canvas.height / 2
+        -pixelRatio,
+        width * pixelRatio / 2,
+        height * pixelRatio / 2
       )
     }
 
@@ -94,8 +93,7 @@ export default function SpaceBackground({
     }
 
     const resetParticle = (particle) => {
-      const replacement = createParticle()
-      Object.assign(particle, replacement)
+      Object.assign(particle, createParticle())
     }
 
     const disappear = (particle) => {
@@ -123,11 +121,18 @@ export default function SpaceBackground({
     }
 
     const drawFrame = () => {
-      context.clearRect(
-        -canvas.width,
-        -canvas.height,
-        canvas.width * 2,
-        canvas.height * 2
+      context.setTransform(1, 0, 0, 1, 0, 0)
+      context.clearRect(0, 0, canvas.width, canvas.height)
+
+      const pixelRatio = Math.min(window.devicePixelRatio || 1, 2)
+
+      context.setTransform(
+        pixelRatio,
+        0,
+        0,
+        -pixelRatio,
+        width * pixelRatio / 2,
+        height * pixelRatio / 2
       )
 
       if (counter < particles.length) {
@@ -189,12 +194,13 @@ export default function SpaceBackground({
       aria-hidden="true"
       className={className}
       style={{
-        position: 'absolute',
-        inset: 0,
+        position: 'fixed',
+        top: 0,
+        left: 0,
+        width: '100vw',
+        height: '100vh',
         zIndex: 0,
         display: 'block',
-        width: '100%',
-        height: '100%',
         background: backgroundColor,
         pointerEvents: 'none',
       }}
