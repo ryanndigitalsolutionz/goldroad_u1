@@ -11,6 +11,8 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AnimationDemoRouteImport } from './routes/animation-demo'
+import { Route as DescribeYourSiteRouteImport } from './routes/describe-your-site'
+import { Route as HomeRouteImport } from './routes/home'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -22,9 +24,21 @@ const AnimationDemoRoute = AnimationDemoRouteImport.update({
   path: '/animation-demo',
   getParentRoute: () => rootRouteImport,
 })
+const DescribeYourSiteRoute = DescribeYourSiteRouteImport.update({
+  id: '/describe-your-site',
+  path: '/describe-your-site',
+  getParentRoute: () => rootRouteImport,
+})
+const HomeRoute = HomeRouteImport.update({
+  id: '/home',
+  path: '/home',
+  getParentRoute: () => rootRouteImport,
+})
 
 const rootRouteChildren = {
   IndexRoute: IndexRoute,
   AnimationDemoRoute: AnimationDemoRoute,
+  DescribeYourSiteRoute: DescribeYourSiteRoute,
+  HomeRoute: HomeRoute,
 }
 export const routeTree = rootRouteImport._addFileChildren(rootRouteChildren)

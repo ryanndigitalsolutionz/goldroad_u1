@@ -1,12 +1,12 @@
-import NavBar from '../../components/public-view/NavBar'
-import SpaceBackground from '../../components/public-view/SpaceBackground'
-import Footer from '../../components/public-view/Footer'
+import NavBar from '../components/public-view/NavBar'
+import SpaceBackground from '../components/public-view/SpaceBackground'
+import Footer from '../components/public-view/Footer'
 
-import HeroSection from './sections/HeroSection'
-import WhatWeOffer from './sections/WhatWeOffer'
-import WhyChooseUs from './sections/WhyChooseUs'
-import WhatToExpect from './sections/WhatToExpect'
-import FAQ from './sections/FAQ'
+import HeroSection from '../features/hero-page/sections/HeroSection'
+import WhatWeOffer from '../features/hero-page/sections/WhatWeOffer'
+import WhyChooseUs from '../features/hero-page/sections/WhyChooseUs'
+import WhatToExpect from '../features/hero-page/sections/WhatToExpect'
+import FAQ from '../features/hero-page/sections/FAQ'
 
 export default function AnimationDemo() {
   return (
