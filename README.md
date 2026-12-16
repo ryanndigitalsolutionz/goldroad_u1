@@ -1,11 +1,52 @@
 # GOLDROAD U1
-## Team Strategy & Operations Meeting
 
-**Meeting:** Google Meet  
-**Date:** Monday, 14 December 2026  
-**Time:** 11:00 PM  
-**Participants:** Founder and development collaborators  
-**Purpose:** Establish the team's operating structure, customer acquisition strategy, project delivery process and immediate development priorities.
+This is our ongoing route for our customers' navigation:
+
+```chart
+             PUBLIC WEBSITE
+                    |
+              HERO SECTION
+                    |
+             Describe your Site
+                    |
+                    ▼
+             DESCRIBE YOUR SITE
+                    |
+       +------------+------------+
+       |                         |
+  New Website              Existing Website
+       |                         |
+       +------------+------------+
+                    |
+             Select Services
+                    |
+             Describe Needs
+                    |
+             Submit Description
+                    |
+                    ▼
+              AUTHENTICATION
+                    |
+             Register / Login
+                    |
+                    ▼
+                ORDER
+                    |
+          Review Project Details
+                    |
+          Team Follow-up / Agreement
+                    |
+          Confirm Scope and Pricing
+                    |
+                    ▼
+             CUSTOMER WORKSPACE
+                    |
+             Project Dashboard
+                    |
+           Development Progress
+                    |
+          Maintenance / Requests
+```
 
 ---
 
