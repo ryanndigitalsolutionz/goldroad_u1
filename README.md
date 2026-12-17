@@ -19,6 +19,50 @@ The proposed sidebar navigation:
 5. **Requests & Support** — Revision requests, additional services, emergency requests and customer communication.
 6. **Account Settings** — Personal information, account preferences and security.
 
+```chart
+GOLDROAD U1                         Notifications  Account
+
+Good afternoon, Customer!
+
+YOUR WEBSITE
+┌──────────────────────────────────────────────┐
+│  My Business Website                         │
+│                                              │
+│  Status: IN DEVELOPMENT                      │
+│                                              │
+│  Your project is currently being developed.  │
+│  Next milestone: Website Design Review       │
+│                                              │
+│  [View Project]                              │
+└──────────────────────────────────────────────┘
+
+PROJECT PROGRESS
+  ✓ Project confirmed
+  ✓ Initial payment received
+  ✓ Planning completed
+  ● Development in progress
+  ○ Testing
+  ○ Deployment
+
+PAYMENT OVERVIEW
+┌───────────────────┐  ┌────────────────────┐
+│ Amount Paid       │  │ Outstanding        │
+│ KES XX,XXX        │  │ KES XX,XXX         │
+└───────────────────┘  └────────────────────┘
+
+NEXT PAYMENT
+Due: [Agreed date]
+Amount: KES XX,XXX
+
+RECENT ACTIVITY
+- Project planning completed.
+- Development started.
+- Your team updated the project.
+
+NEED HELP?
+[Contact Customer Care]
+```
+
 ## 3. Overview
 
 The first page customers see after signing in.
