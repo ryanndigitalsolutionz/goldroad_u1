@@ -1,817 +1,520 @@
-# GoldRoad U1 — Master Services Agreement (MSA)
-
->**Version:** 1.3.0  
->**Effective Date:** `[INSERT DATE]`
-
-## 1. Parties
-
-This Master Services Agreement ("**Agreement**") is entered into as of the Effective Date by and between:
-
-**GoldRoad U1**, a global remote SaaS platform and commercial services provider, with its principal business address at `[INSERT ADDRESS]` ("**GoldRoad**", "**we**", "**us**", or "**our**");
-
-and
-
-**`[CLIENT LEGAL NAME]`**, a `[company / organization / individual / other]` organized or operating under the laws of `[JURISDICTION]`, with its address at `[ADDRESS]` ("**Client**", "**you**", or "**your**").
-
-Each is a "**Party**" and together they are the "**Parties**".
-
-If a person accepts this Agreement for an entity, that person represents that they have authority to bind the entity.
-
-## 2. Purpose
-
-This Agreement establishes the general contractual framework under which GoldRoad may provide digital, commercial, creative, technical, marketing, advertising, strategic, professional, and related services to Client.
-
-Individual engagements will be described in one or more Statements of Work ("**SOWs**"), proposals, order forms, or other written service specifications accepted by both Parties.
-
-This Agreement establishes the reusable master relationship; an SOW or other accepted service document defines the applicable engagement.
-
-## 3. Current Service Scope
-
-For purposes of this Agreement, GoldRoad U1's active service scope is limited to the services expressly described in this Agreement and the applicable SOWs or other accepted service documents:
-
-1. **Freelancing** — facilitating professional skills, services, and production work.
-2. **Advertising** — enabling the creation, management, placement, distribution, or facilitation of advertising and promotional activity.
-
-Services or capabilities outside this scope are not included merely because they may be contemplated as part of GoldRoad U1's future development.
-
-GoldRoad may introduce additional services through a future revision of its contractual and service framework.
-
-## 4. GoldRoad U1 Platform Context
-
-GoldRoad U1 is designed as a global remote SaaS commercial platform currently supporting two principal activities:
-
-1. **Freelancing** — facilitating professional skills, services, and production work.
-2. **Advertising** — enabling the creation, management, placement, distribution, or facilitation of advertising and promotional activity.
-
-The exact GoldRoad role in an engagement depends on the applicable SOW, order, or other written service specification.
-
-This MSA alone does not make GoldRoad the direct service provider, platform operator, advertising publisher, financial institution, agent, or other intermediary of another Party unless a written agreement expressly establishes that role and the arrangement is legally permissible.
-
-## 5. Definitions
-
-### 5.1 Affiliate
-
-An entity that directly or indirectly controls, is controlled by, or is under common control with a Party.
-
-### 5.2 Business Day
-
-A day other than a Saturday, Sunday, or public holiday in the jurisdiction specified in the applicable SOW or, if none is specified, GoldRoad's principal operating jurisdiction.
-
-### 5.3 Client Materials
-
-Information, content, files, credentials, data, trademarks, specifications, documentation, or other materials supplied by or on behalf of Client.
-
-### 5.4 Confidential Information
-
-Non-public information disclosed by one Party to the other that is identified as confidential or reasonably should be understood to be confidential.
-
-### 5.5 Deliverables
-
-The work product expressly identified as deliverable to Client in an applicable SOW.
-
-### 5.6 GoldRoad Materials
-
-GoldRoad's pre-existing or independently developed software, systems, templates, processes, tools, methods, know-how, documentation, platform components, generic skills, and other materials not uniquely created for Client.
-
-### 5.7 Services
-
-The services GoldRoad agrees to provide under an applicable SOW or other accepted service document.
-
-### 5.8 SOW
-
-A Statement of Work executed or otherwise accepted by both Parties that references this Agreement.
-
-### 5.9 Third-Party Services
-
-Software, APIs, payment processors, hosting providers, advertising networks, cloud services, data sources, communications services, or other services supplied by parties other than GoldRoad.
-
-## 6. Agreement Structure
-
-### 6.1 Master Agreement
-
-This Agreement establishes the general contractual framework between the Parties.
-
-### 6.2 Statements of Work
-
-Each SOW should identify, as applicable:
-
-- project and objectives;
-- scope and exclusions;
-- deliverables;
-- milestones and schedule;
-- dependencies and responsibilities;
-- fees and payment schedule;
-- acceptance criteria;
-- revision limits;
-- Third-Party Services;
-- assumptions; and
-- project-specific terms.
-
-### 6.3 Order of Precedence
-
-If documents conflict:
-
-1. a signed amendment controls over this Agreement;
-2. the applicable SOW controls over this Agreement for that engagement; and
-3. this Agreement controls over informal proposals, emails, or project communications unless expressly incorporated.
-
-An SOW should not modify this Agreement unintentionally.
-
-## 7. Scope of Services
-
-GoldRoad will perform the Services described in each applicable SOW with reasonable professional care and skill.
-
-GoldRoad is not required to perform work that is:
-
-- outside the agreed scope;
-- dependent on information, access, or approvals not supplied by Client;
-- prohibited by law or applicable platform rules;
-- materially different from agreed assumptions; or
-- dependent on a Third-Party Service that is unavailable, discontinued, restricted, or materially changed.
-
-Additional work requires a written change, revised SOW, or other mutually accepted authorization where material.
-
-## 8. Changes and Client Delays
-
-Either Party may request a change to an SOW.
-
-A change may affect scope, price, timeline, staffing, deliverables, technical requirements, Third-Party Services, or dependencies.
-
-GoldRoad is not obligated to begin material out-of-scope work until the Parties agree on the change.
-
-If Client delays a project by failing to provide required information, access, materials, approvals, decisions, or other dependencies, the schedule may be adjusted. Reasonable additional costs caused by the delay may be charged if permitted by the SOW or approved through a change.
-
-## 9. Client Responsibilities
-
-Client will:
-
-1. provide accurate and timely information reasonably required for the Services;
-2. provide required access, credentials, assets, specifications, approvals, and decisions;
-3. ensure Client Materials may lawfully be used for the engagement;
-4. maintain appropriate backups of Client-controlled systems and materials;
-5. review Deliverables within the applicable review period;
-6. comply with applicable laws and Third-Party Service terms;
-7. obtain required permissions, licenses, consents, and authorizations relating to Client Materials; and
-8. notify GoldRoad of material changes affecting the engagement.
-
-Client remains responsible for the accuracy, legality, and completeness of Client Materials unless the SOW expressly assigns a specific verification responsibility to GoldRoad.
-
-## 10. GoldRoad Responsibilities
-
-GoldRoad will:
-
-1. perform agreed Services in accordance with the applicable SOW;
-2. communicate material project issues reasonably requiring Client attention;
-3. use reasonable measures to protect Client Confidential Information;
-4. identify material dependencies known to GoldRoad that may affect delivery; and
-5. use reasonable professional judgment in performing the Services.
-
-GoldRoad may use employees, contractors, Affiliates, and approved service providers to perform portions of the Services while remaining responsible for its contractual obligations.
-
-## 11. Third-Party Services
-
-GoldRoad may use Third-Party Services where necessary or useful.
-
-These may include payment processors, cloud infrastructure, hosting, content delivery, communications, advertising platforms, analytics, identity services, and other external APIs or software.
-
-Third-Party Services may have their own terms, pricing, availability, technical limitations, geographic restrictions, and compliance requirements.
-
-Unless an SOW states otherwise, GoldRoad does not guarantee uninterrupted availability, continued functionality, pricing, or future availability of a Third-Party Service.
-
-Where practical, GoldRoad may substitute a materially equivalent provider if the original becomes unavailable or unsuitable.
-
-## 12. Fees and Payment
-
-### 12.1 Fees
-
-Client will pay the fees specified in each SOW.
-
-Unless stated otherwise, fees are based on agreed scope and are not contingent on Client's revenue, traffic, conversion rate, or other business outcome.
-
-### 12.2 Payment Schedule
-
-The SOW will specify whether fees are prepaid, milestone-based, recurring, usage-based, payable upon acceptance, or subject to another schedule.
-
-### 12.3 Expenses
-
-Approved expenses and Third-Party Service charges may be billed separately where the SOW permits.
-
-### 12.4 Taxes
-
-Fees are exclusive of taxes, duties, levies, or similar governmental charges unless expressly stated otherwise.
-
-Each Party is responsible for taxes imposed on its own income, profits, personnel, or property. Transaction-specific tax treatment depends on the relevant jurisdiction, transaction structure, and legal status of the Parties.
-
-### 12.5 Late Payment
-
-For an overdue undisputed amount, GoldRoad may, after reasonable notice:
-
-- suspend affected Services;
-- delay Deliverables;
-- require advance payment for future work; or
-- pursue other lawful remedies.
-
-Any late-payment interest must be stated in the SOW or otherwise permitted by law.
-
-## 13. GoldRoad P-n Economy
-
-Where an applicable GoldRoad service uses GoldRoad's internal P-n utility, applicable platform pricing or SOW terms determine the amount consumed or payable.
-
-GoldRoad's current platform reference conversion is:
-
-> **6.5 P-n = USD 1**
-
-This conversion is a platform pricing reference and does not by itself create a bank deposit, electronic-money account, cryptocurrency, investment, security, or other regulated financial instrument.
-
-P-n may be subject to platform-specific purchase, subscription, usage, refund, or other applicable rules. This MSA does not grant Client any particular quantity of P-n unless an SOW or order expressly does so.
-
-## 14. Advertising Services
-
-Where an SOW includes advertising, GoldRoad may provide:
-
-- advertising strategy;
-- creative production;
-- image or poster advertisements;
-- video advertisements;
-- promotional placements;
-- campaign setup or management;
-- distribution through GoldRoad;
-- facilitation of external advertising platforms; and
-- reporting.
-
-Advertising performance is not guaranteed unless the SOW expressly creates a measurable performance commitment.
-
-Client is responsible for the legality and truthfulness of claims, offers, products, services, trademarks, and other Client-provided advertising content.
-
-GoldRoad may reject, pause, modify, or discontinue advertising content where reasonably necessary because of law, safety, platform rules, fraud concerns, payment restrictions, or other legitimate operational concerns.
-
-## 15. Freelancing and Professional Services
-
-Where GoldRoad provides or facilitates freelance or professional Services, the SOW will identify the work.
-
-Services may include:
-
-- creative and media production;
-- web development and information technology;
-- performance marketing and traffic generation;
-- copywriting and content;
-- strategy and branding;
-- research;
-- design;
-- technical implementation; or
-- other agreed professional Services.
-
-The SOW should identify whether GoldRoad is the direct service provider, facilitator, platform operator, or another expressly defined role.
-
-## 16. Intellectual Property
-
-### 16.1 Client Materials
-
-Client retains ownership of Client Materials.
-
-Client grants GoldRoad a non-exclusive, worldwide, limited license to use, reproduce, modify, transmit, store, and otherwise process Client Materials as reasonably necessary to perform the Services and operate the engagement.
-
-### 16.2 GoldRoad Materials
-
-GoldRoad retains all rights in GoldRoad Materials.
-
-Nothing transfers ownership of GoldRoad's pre-existing platform, software, systems, templates, processes, methods, know-how, tools, or reusable components.
-
-### 16.3 Deliverables
-
-Unless an SOW states otherwise and subject to full payment, Client receives the rights expressly specified in the SOW for the Deliverables.
-
-If the SOW is silent, Client receives a non-exclusive license to use the final Deliverables for its internal and commercial business purposes, while GoldRoad retains ownership of underlying GoldRoad Materials and reusable components.
-
-### 16.4 Third-Party Materials
-
-Third-Party Materials remain subject to their respective licenses and terms.
-
-### 16.5 Portfolio
-
-GoldRoad may not publicly disclose Client Confidential Information.
-
-GoldRoad may identify Client as a client or display non-confidential completed work in its portfolio only where permitted by the SOW or another written agreement.
-
-## 17. Confidentiality
-
-Each receiving Party will:
-
-- use Confidential Information only for the relationship;
-- protect it using reasonable safeguards;
-- disclose it only to persons who need it and are bound by appropriate confidentiality obligations; and
-- not intentionally misuse it.
-
-Confidential Information excludes information the receiving Party can demonstrate:
-
-- was already lawfully known without confidentiality obligations;
-- becomes public without breach;
-- is lawfully received from a third party without restriction; or
-- is independently developed without use of the disclosing Party's Confidential Information.
-
-A Party may disclose Confidential Information when legally required, provided that, where legally permitted, it gives reasonable notice and cooperates with lawful efforts to limit disclosure.
-
-Confidentiality survives termination for `[INSERT PERIOD]`, except for trade secrets or information that must remain protected longer under applicable law.
-
-## 18. Data Protection and Security
-
-Each Party will comply with applicable data-protection and privacy laws relevant to its role.
-
-Where GoldRoad processes personal data on Client's behalf, the Parties may enter into a separate data processing agreement where required.
-
-Client is responsible for determining whether its instructions, data, collection practices, and intended uses are lawful.
-
-GoldRoad will use reasonable administrative, technical, and organizational safeguards appropriate to the nature of the Services and information handled.
-
-Neither Party guarantees that any system can be completely secure.
-
-## 19. Credentials and Access
-
-Client will provide credentials and access through appropriate channels.
-
-GoldRoad will use access credentials only as reasonably necessary for the Services.
-
-GoldRoad may request replacement credentials if credentials are compromised, improperly shared, or otherwise unsafe.
-
-Client remains responsible for administrative control over Client-owned accounts unless an SOW expressly assigns account administration to GoldRoad.
-
-## 20. Warranties
-
-Each Party represents that it has authority to enter into this Agreement.
-
-GoldRoad warrants that it will perform Services with reasonable professional care and skill.
-
-Client warrants that it has the rights and permissions necessary for GoldRoad to use Client Materials and perform the Services as instructed.
-
-Except for express warranties in this Agreement or an SOW, the Services and Third-Party Services are provided without additional warranties to the maximum extent permitted by law.
-
-GoldRoad does not warrant that:
-
-- Services will produce a particular commercial result;
-- advertising will achieve a particular number of impressions, clicks, leads, sales, or conversions;
-- a Third-Party Service will remain available;
-- a search engine, social network, advertising network, payment provider, app store, or other third party will approve or maintain an account, advertisement, transaction, or integration; or
-- the Services will be completely uninterrupted or error-free.
-
-## 21. AI and Automated Tools
-
-Where GoldRoad uses artificial intelligence, automation, machine-assisted generation, or external AI services, the SOW may identify the tools and intended use.
-
-Unless expressly agreed otherwise:
-
-- Client remains responsible for reviewing business-critical outputs;
-- automated output may require human review;
-- GoldRoad does not represent that automated output is unique, error-free, or suitable for every purpose;
-- Third-Party AI Services may process data under their own terms; and
-- sensitive or regulated information should not be supplied to external AI services unless an appropriate basis has been established.
-
-## 22. Compliance and Acceptable Use
-
-Neither Party will knowingly use the Services to facilitate unlawful activity.
-
-Client will not instruct GoldRoad to:
-
-- violate applicable law;
-- infringe intellectual-property rights;
-- conduct fraudulent transactions;
-- distribute prohibited materials;
-- misuse payment systems;
-- compromise systems or accounts without authorization; or
-- circumvent legitimate access controls.
-
-GoldRoad may suspend or refuse work where it reasonably believes an instruction presents material legal, security, fraud, safety, or compliance risk.
-
-## 23. Restricted and High-Risk Activities
-
-Services, advertisements, transactions, jurisdictions, payment methods, or content may be restricted by law or by Third-Party Services.
-
-GoldRoad may impose additional verification, documentation, deposits, limitations, or rejection procedures where reasonably necessary.
-
-Special restrictions should be included in the applicable SOW, order, or platform terms where possible.
-
-## 24. Indemnification by Client
-
-To the extent permitted by law, Client will defend, indemnify, and hold harmless GoldRoad and its Affiliates, officers, employees, and contractors from third-party claims arising from:
-
-1. Client Materials infringing or allegedly infringing third-party rights;
-2. Client's unlawful products, services, instructions, or activities;
-3. Client's material breach of this Agreement or an SOW; or
-4. Client's violation of applicable law.
-
-This does not apply to the extent a claim results from GoldRoad's own material breach, negligence, willful misconduct, or unauthorized modification of Client Materials.
-
-## 25. Indemnification by GoldRoad
-
-To the extent permitted by law, GoldRoad will defend, indemnify, and hold harmless Client from a third-party claim that a Deliverable created solely by GoldRoad under an SOW directly infringes that third party's intellectual-property rights.
-
-This does not apply to claims arising from:
-
-- Client Materials;
-- Client instructions;
-- modifications not made by GoldRoad;
-- combination with materials not supplied by GoldRoad;
-- Third-Party Materials; or
-- use outside the agreed scope.
-
-## 26. Indemnification Procedure
-
-The indemnified Party will, to the extent legally permitted:
-
-1. promptly notify the indemnifying Party of the claim;
-2. provide reasonable cooperation; and
-3. allow reasonable control of the defense and settlement.
-
-The indemnifying Party may not settle a claim in a manner that admits fault by, imposes material obligations on, or restricts the rights of the indemnified Party without consent.
-
-## 27. Limitation of Liability
-
-To the maximum extent permitted by law, neither Party will be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for lost profits, revenue, goodwill, or business opportunities arising from this Agreement.
-
-Except for liabilities that cannot lawfully be limited, each Party's aggregate liability arising from an SOW should not exceed the fees paid or payable by Client under that SOW during the `[6 / 12]` months preceding the event giving rise to the claim.
-
-The Parties may agree to a different liability cap for a particular SOW.
-
-Nothing excludes liability that applicable law does not permit the Parties to exclude or limit.
-
-## 28. Insurance
-
-Where commercially appropriate, an SOW may require one or both Parties to maintain specified insurance.
-
-Unless an SOW states otherwise, this Agreement does not require a particular insurance policy.
-
-## 29. Term
-
-This Agreement begins on the Effective Date and continues until terminated.
-
-An SOW may have its own project term.
-
-Termination does not erase obligations accrued before termination.
-
-## 30. Termination for Convenience
-
-Either Party may terminate this Agreement for convenience by giving `[30]` days' written notice.
-
-Unless an SOW states otherwise, termination of the MSA does not automatically terminate an active SOW. Active SOWs continue until completed or separately terminated.
-
-## 31. Termination for Cause
-
-Either Party may terminate this Agreement or an affected SOW if the other Party materially breaches it and fails to cure the breach within `[15]` days after written notice.
-
-A shorter period may apply where the breach cannot reasonably be cured within that period or creates an urgent legal, security, fraud, safety, or compliance risk.
-
-Either Party may terminate immediately where permitted by law if the other Party becomes insolvent, ceases material business operations, or enters a comparable insolvency proceeding.
-
-## 32. Suspension
-
-GoldRoad may suspend affected Services where reasonably necessary because of:
-
-- overdue undisputed invoices;
-- security incidents;
-- suspected fraud;
-- unlawful activity;
-- platform abuse;
-- Third-Party Service restrictions;
-- material Client non-cooperation; or
-- legal or regulatory requirements.
-
-GoldRoad will use reasonable efforts to notify Client and restore affected Services when the issue is resolved.
-
-## 33. Effect of Termination
-
-Upon termination:
-
-1. Client will pay undisputed fees for Services performed up to the effective termination date;
-2. each Party will return or delete Confidential Information where reasonably requested, subject to legal retention requirements;
-3. licenses granted solely for the terminated engagement will end unless the SOW states otherwise; and
-4. provisions intended to survive termination remain effective.
-
-If Client terminates for GoldRoad's uncured material breach, prepaid amounts attributable to Services not performed should be handled as stated in the SOW or, if silent, equitably based on the unperformed portion.
-
-## 34. Refunds and Cancellations
-
-Refund eligibility depends on the applicable SOW, order, platform terms, Third-Party Service terms, and applicable law.
-
-Fees for completed Services, consumed usage, non-refundable Third-Party charges, and approved expenses may be non-refundable where legally permitted.
-
-Where a refund is due, GoldRoad may use the original payment method where practical.
-
-## 35. Force Majeure
-
-Neither Party will be liable for delay or failure caused by circumstances beyond its reasonable control, including natural disasters, war, terrorism, civil unrest, governmental action, major infrastructure failure, telecommunications failure, widespread cyber incidents, labor disruptions, epidemics or pandemics, payment-network failures, or material Third-Party Service outages.
-
-The affected Party will use reasonable efforts to mitigate the impact.
-
-Force majeure does not excuse payment obligations for Services already performed.
-
-## 36. Disputes
-
-The Parties will first attempt in good faith to resolve disputes through designated business representatives.
-
-If a dispute is not resolved within `[15]` Business Days after written escalation, the Parties may proceed to the dispute-resolution mechanism specified below or in the applicable SOW.
-
-**Governing law:** `[INSERT JURISDICTION]`
-
-**Venue / forum:** `[INSERT VENUE]`
-
-**Arbitration rules, if applicable:** `[INSERT RULES]`
-
-## 37. Notices
-
-Formal notices must be sent to the contact details below or those stated in the applicable SOW.
-
-### GoldRoad
-
-- Legal name: `[INSERT]`
-- Email: `[INSERT]`
-- Address: `[INSERT]`
-
-### Client
-
-- Legal name: `[INSERT]`
-- Email: `[INSERT]`
-- Address: `[INSERT]`
-
-Ordinary project communications may use agreed project channels.
-
-## 38. Electronic Signatures
-
-The Parties may execute this Agreement and SOWs electronically where permitted by law.
-
-Electronic signatures, approvals, and written electronic acceptance may be treated as binding to the extent legally valid.
-
-## 39. Assignment
-
-Neither Party may assign this Agreement in a manner that materially changes the other Party's obligations without prior written consent, except to an Affiliate or successor in connection with a merger, reorganization, or sale of substantially all relevant assets, provided the assignee assumes the applicable obligations.
-
-## 40. Independent Contractors
-
-The Parties are independent contractors.
-
-This Agreement does not create a partnership, joint venture, employment relationship, franchise, fiduciary relationship, or general agency relationship.
-
-Neither Party may bind the other except where expressly authorized in writing.
-
-## 41. Subcontractors
-
-GoldRoad may use qualified contractors, specialists, Affiliates, and service providers to perform Services.
-
-GoldRoad remains responsible for its contractual obligations, subject to this Agreement.
-
-## 42. Non-Solicitation
-
-If commercially necessary, the Parties may include a project-specific non-solicitation provision in an SOW.
-
-No broad non-solicitation restriction is created by this Agreement unless expressly inserted and legally enforceable.
-
-## 43. Non-Exclusivity
-
-Unless an SOW expressly states otherwise, the relationship is non-exclusive.
-
-GoldRoad may provide similar Services to other clients, including businesses in similar markets, provided it complies with confidentiality obligations.
-
-Client may obtain services from other providers.
-
-## 44. Open-Source and Licensed Software
-
-Open-source and separately licensed components remain subject to their applicable licenses.
-
-GoldRoad will not grant Client rights greater than those GoldRoad is legally permitted to grant.
-
-## 45. Client Content and Public Claims
-
-Client is responsible for the accuracy and substantiation of claims supplied for publication, advertising, campaigns, or other public-facing materials.
-
-GoldRoad may identify factual, legal, technical, or policy concerns, but Client remains responsible for final approval unless an SOW expressly assigns a compliance function to GoldRoad.
-
-## 46. External Platform Outcomes
-
-Where Services involve search engines, marketplaces, social platforms, advertising networks, app stores, or similar external systems, outcomes may be affected by algorithms, policies, competition, budgets, technical changes, account history, user behavior, and factors outside GoldRoad's control.
-
-GoldRoad may provide optimization and management Services but does not guarantee rankings, approvals, traffic, advertising performance, or revenue unless expressly stated in an SOW.
-
-## 47. Payment Processing
-
-GoldRoad may facilitate payments through multiple payment processors rather than depending on a single provider.
-
-Payment providers may impose identity verification, transaction limits, settlement periods, fees, reserves, prohibited-business rules, and other processing requirements.
-
-GoldRoad's internal transaction ledger may record provider, provider transaction identifier, amount, currency, fees, status, timestamps, buyer, seller, and related settlement information where relevant to the Service.
-
-The ledger is an internal commercial record and does not replace records required by payment providers, financial institutions, tax authorities, or law.
-
-## 48. Regulatory Requirements
-
-GoldRoad's global operation may involve different laws and regulatory requirements.
-
-An SOW or other applicable service document may impose additional requirements based on:
-
-- Client location;
-- industry;
-- payment method;
-- advertising channel; or
-- data location.
-
-Where a requirement cannot reasonably be satisfied, GoldRoad may decline or suspend the affected Service.
-
-## 49. Records
-
-Each Party should maintain commercially reasonable records relating to its obligations.
-
-GoldRoad may retain transaction, project, payment, security, compliance, and operational records for as long as reasonably necessary for legitimate business, legal, accounting, security, or dispute-resolution purposes.
-
-## 50. Audit and Verification
-
-Where an SOW involves material regulatory, financial, security, or compliance obligations, the Parties may agree to reasonable verification or audit procedures.
-
-Audit rights should be reasonably limited in scope, protect Confidential Information, avoid unreasonable disruption, occur during reasonable business hours, and comply with privacy and security requirements.
-
-## 51. Security Incidents
-
-Each Party will use reasonable measures to identify and respond to security incidents affecting information relevant to the engagement.
-
-Where legally required and reasonably known, a Party will notify the other of a material security incident affecting the other Party's data or systems.
-
-The Parties will reasonably cooperate in investigation, mitigation, and legally required notification.
-
-## 52. Business Continuity
-
-GoldRoad may maintain reasonable operational continuity measures appropriate to its Services.
-
-Client remains responsible for business continuity for Client-controlled systems, accounts, infrastructure, data, and operations unless an SOW expressly assigns those responsibilities to GoldRoad.
-
-## 53. Documentation and Handover
-
-Where an SOW includes documentation or handover, GoldRoad will provide the agreed materials at the agreed stage.
-
-Unless stated otherwise, GoldRoad is not required to provide internal proprietary tooling, source code, internal methodologies, GoldRoad credentials, or confidential Third-Party materials.
-
-## 54. Source Code and Technical Assets
-
-For custom software work, the SOW should explicitly state:
-
-- whether source code is delivered;
-- repository ownership;
-- deployment responsibilities;
-- hosting responsibilities;
-- third-party dependencies;
-- open-source components;
-- maintenance;
-- support period;
-- intellectual-property ownership; and
-- post-delivery access.
-
-No transfer of source-code ownership is implied merely because Client paid for development.
-
-## 55. Support and Maintenance
-
-Support and maintenance are included only where an SOW says so.
-
-An SOW should distinguish between bug fixes, maintenance, enhancements, feature development, monitoring, emergency support, and consulting.
-
-Out-of-scope requests may be billed separately.
-
-## 56. Service Levels
-
-If Client requires service-level commitments, the SOW must specify them.
-
-An SLA should identify, where applicable:
-
-- availability target;
-- support hours;
-- severity levels;
-- response times;
-- resolution targets;
-- maintenance windows;
-- exclusions; and
-- service credits or other remedies.
-
-No SLA is created merely by using the word "support."
-
-## 57. Acceptance of Deliverables
-
-Where an SOW includes an acceptance process, Client will review Deliverables against the agreed acceptance criteria.
-
-If Client identifies a material failure to meet those criteria, Client should provide reasonably specific written notice.
-
-GoldRoad will have a reasonable opportunity to correct an identified in-scope issue.
-
-If the SOW contains no acceptance procedure, Deliverables are considered accepted when Client materially uses them for their intended purpose or `[10]` Business Days after delivery, whichever occurs first, unless Client has notified GoldRoad of a material in-scope defect.
-
-## 58. Revisions
-
-Revision limits should be stated in the SOW.
-
-Where no revision limit is specified, GoldRoad will make reasonable corrections necessary to bring Deliverables into conformity with the agreed scope and acceptance criteria.
-
-New requirements, changed preferences, or material alterations to an approved direction may constitute additional work.
-
-## 59. Project Communications
-
-The Parties may use email, project-management systems, messaging platforms, meetings, or other agreed channels.
-
-Material commercial changes, approvals, scope changes, or contractual modifications should be recorded in writing and retained.
-
-## 60. Entire Agreement
-
-This Agreement and its incorporated SOWs constitute the agreement between the Parties concerning their subject matter and supersede prior discussions or understandings concerning that subject matter, except for documents expressly incorporated by reference.
-
-## 61. Amendments
-
-Amendments must be in writing and accepted by authorized representatives of both Parties.
-
-An SOW may amend specific provisions for its engagement only where it clearly identifies the intended modification.
-
-## 62. Severability
-
-If a provision is invalid or unenforceable, the remaining provisions remain effective to the maximum extent permitted by law.
-
-The Parties will seek a lawful replacement that most closely reflects the original commercial intent.
-
-## 63. Waiver
-
-Failure to enforce a provision is not a waiver of the right to enforce it later.
-
-Any waiver should be specific and documented in writing.
-
-## 64. Counterparts
-
-This Agreement may be executed in counterparts, each treated as an original and together constituting one agreement, where permitted by law.
-
-## 65. Survival
-
-The following survive termination to the extent applicable:
-
-- payment obligations;
-- confidentiality;
-- intellectual property;
-- data protection obligations;
-- indemnification;
-- limitations of liability;
-- dispute provisions;
-- record-retention obligations; and
-- provisions that by their nature should survive.
-
-## 66. Language
-
-The controlling language is `[ENGLISH / INSERT LANGUAGE]`.
-
-If translated, the Parties should specify which version controls in the event of conflict.
-
-## 67. Legal and Regulatory Review
-
-This Agreement must be customized for the governing jurisdiction before execution.
-
-The Parties should obtain appropriate legal review concerning, as applicable:
-
-- governing law;
-- enforceability;
-- business versus consumer classification;
-- tax treatment;
-- data protection;
-- intellectual property;
-- employment and contractor rules;
-- payment services;
-- advertising law; and
-- dispute resolution.
-
-## 68. Signatures
-
-By signing or validly accepting this Agreement, the Parties acknowledge that they have read and agreed to its terms.
-
-### GoldRoad U1
-
-**Legal Name:** `[INSERT]`
-
-**Authorized Representative:** `[INSERT]`
-
-**Title:** `[INSERT]`
-
-**Signature:**
-
-`____________________________________________`
-
-**Date:**
-
-`____________________________________________`
-
-### Client
-
-**Legal Name:** `[INSERT]`
-
-**Authorized Representative:** `[INSERT]`
-
-**Title:** `[INSERT]`
-
-**Signature:**
-
-`____________________________________________`
-
-**Date:**
-
-`____________________________________________`
+# GOLDROAD U1
+## MASTER SERVICES AGREEMENT (MSA)
+
+**Version:** 2.0.0  
+**Effective Date:** [INSERT DATE]  
+**Last Updated:** [INSERT DATE]
 
 ---
 
-***GoldRoad U1***
+## 1. PARTIES
 
-***Master Services Agreement***
+This Master Services Agreement ("Agreement" or "MSA") establishes the general terms governing the provision of services by:
+
+**GoldRoad U1**, operated by [INSERT REGISTERED LEGAL NAME], with its principal business address at [INSERT ADDRESS] ("GoldRoad", "we", "us" or "our");
+
+and
+
+**The customer**, being an individual, company, organisation or other legal entity that engages GoldRoad for services ("Client", "you" or "your").
+
+GoldRoad and the Client may individually be referred to as a "Party" and collectively as the "Parties".
+
+Where an individual accepts an agreement on behalf of an organisation, that individual represents that they have the authority to bind the organisation.
+
+## 2. PURPOSE AND APPLICATION
+
+2.1. This Agreement establishes the general contractual framework governing the relationship between GoldRoad and its Clients.
+
+2.2. GoldRoad provides digital services intended to help individuals and organisations establish, improve, maintain and manage their digital presence and operations.
+
+2.3. Specific engagements are documented through Statements of Work ("SOWs"). Each SOW describes an individual engagement and its agreed specifications, deliverables, responsibilities, pricing and other relevant conditions.
+
+2.4. This Agreement establishes the general terms applicable to those engagements. The applicable SOW establishes the specific obligations agreed upon for an individual engagement.
+
+2.5. Neither browsing GoldRoad's website nor creating a customer account, by itself, constitutes acceptance of a particular service engagement.
+
+2.6. A specific engagement becomes binding when the applicable SOW has been accepted by the Parties in the manner specified in that SOW.
+
+## 3. GOLDROAD U1 SERVICES
+
+GoldRoad may provide the following services:
+
+1. **Domain Registration and Hosting** — assistance with domain registration, configuration, renewal and related hosting arrangements.
+2. **Website Design and Hosting** — planning, designing, developing, deploying and hosting websites.
+3. **Graphic Design** — creating or improving visual brand materials and digital design assets.
+4. **SSL Certificates** — facilitating the acquisition, installation, configuration and renewal of SSL certificates.
+5. **Payment Microservices** — developing or integrating payment-related technical services and payment processing functionality.
+6. **Document Sorting** — organising, classifying and structuring scattered or disorganised digital documents.
+7. **Digital Automation** — designing and implementing automated digital workflows and processes.
+
+3.1. The exact services offered in an engagement are determined by the applicable SOW.
+
+3.2. A service being listed on GoldRoad's website does not mean it is automatically included in an engagement.
+
+3.3. GoldRoad may introduce, modify, expand or discontinue services as its business develops, subject to its existing contractual obligations.
+
+## 4. AGREEMENT STRUCTURE
+
+### 4.1. Master Services Agreement
+
+This MSA establishes the general terms governing the relationship between GoldRoad and the Client.
+
+### 4.2. Statements of Work
+
+An SOW documents an individual engagement and should identify, where applicable:
+
+- The project or service being commissioned.
+- The agreed scope of work.
+- Deliverables and specifications.
+- Project milestones and expected timelines.
+- Responsibilities of each Party.
+- Pricing and payment arrangements.
+- Third-party services or dependencies.
+- Revision arrangements.
+- Delivery and acceptance conditions.
+- Any engagement-specific terms.
+
+### 4.3. Individual Engagements
+
+Each accepted SOW constitutes a separate engagement under this MSA.
+
+An SOW applies only to the services and deliverables it expressly describes.
+
+An engagement does not automatically include additional services, features, maintenance, support or modifications that are not specified in its SOW.
+
+### 4.4. Order of Precedence
+
+Where contractual documents conflict, the following order applies:
+
+1. A written amendment expressly modifying the relevant provision.
+2. The applicable SOW, but only concerning the specific engagement.
+3. This MSA.
+4. Other written communications incorporated into the applicable agreement.
+
+An SOW may establish engagement-specific conditions without unintentionally changing the general terms of this MSA.
+
+## 5. DEFINITIONS
+
+For purposes of this Agreement:
+
+**Client Materials:** Information, content, documents, files, credentials, trademarks, data or other materials supplied by or on behalf of the Client.
+
+**Confidential Information:** Non-public information disclosed by one Party to another that is identified as confidential or should reasonably be understood to be confidential.
+
+**Deliverables:** The completed work products expressly identified in an applicable SOW.
+
+**GoldRoad Materials:** GoldRoad's pre-existing or independently developed tools, software, systems, templates, processes, methods, documentation, know-how and other proprietary materials.
+
+**Services:** The specific services GoldRoad agrees to provide under an accepted SOW.
+
+**SOW:** A Statement of Work describing an individual engagement between GoldRoad and the Client.
+
+**Third-Party Services:** Products, platforms, APIs, software, hosting infrastructure, payment processors, cloud services or other services provided by parties other than GoldRoad.
+
+**Business Day:** A day other than a Saturday, Sunday or public holiday in the jurisdiction applicable to the engagement.
+
+## 6. GOLDROAD'S RESPONSIBILITIES
+
+GoldRoad agrees to:
+
+6.1. Perform the Services described in the applicable SOW with reasonable professional care and skill.
+
+6.2. Make reasonable efforts to deliver the agreed Deliverables within the specified project schedule.
+
+6.3. Communicate material project developments, dependencies or issues requiring the Client's attention.
+
+6.4. Use reasonable measures to protect Client Materials and Confidential Information.
+
+6.5. Inform the Client of material circumstances reasonably known to GoldRoad that may affect the agreed delivery.
+
+6.6. Exercise reasonable professional judgment when performing the Services.
+
+6.7. Use employees, contractors, specialists or approved service providers where reasonably necessary to perform the Services.
+
+GoldRoad remains responsible for its contractual obligations even where it engages third parties to assist with delivery.
+
+## 7. CLIENT RESPONSIBILITIES
+
+The Client agrees to:
+
+7.1. Provide accurate and complete information reasonably required for the engagement.
+
+7.2. Supply the necessary materials, content, credentials, access permissions and approvals.
+
+7.3. Ensure that materials supplied to GoldRoad may lawfully be used for the agreed purposes.
+
+7.4. Review submitted Deliverables and provide feedback or approvals within the applicable review period.
+
+7.5. Respond reasonably promptly to requests for information, clarification or decisions.
+
+7.6. Maintain appropriate backups of information and systems under the Client's control.
+
+7.7. Comply with applicable laws and relevant third-party terms when using the Deliverables or Services.
+
+7.8. Notify GoldRoad of material changes that may affect the engagement.
+
+The Client remains responsible for the accuracy, legality and completeness of materials supplied to GoldRoad unless a specific verification responsibility is expressly included in the applicable SOW.
+
+## 8. SCOPE CHANGES AND ADDITIONAL WORK
+
+8.1. The agreed scope of an engagement is limited to the specifications documented in its SOW.
+
+8.2. Either Party may request changes to an engagement.
+
+8.3. A proposed change may affect deliverables, pricing, milestones, timelines, technical requirements, dependencies or other agreed conditions.
+
+8.4. GoldRoad is not obligated to undertake material additional work until the Parties have agreed to the change in writing.
+
+8.5. Where a change materially affects the original engagement, the Parties may document it through a revised SOW or written amendment.
+
+8.6. Requests for additional features, functionality, services or substantial alterations after approval may be treated as additional work.
+
+## 9. PROJECT DELAYS AND DEPENDENCIES
+
+9.1. Project schedules may depend on the timely provision of information, materials, access, approvals and decisions by the Client.
+
+9.2. Where the Client delays an engagement by failing to provide necessary dependencies, GoldRoad may reasonably adjust the delivery schedule.
+
+9.3. GoldRoad will communicate material delays reasonably requiring the Client's attention.
+
+9.4. Additional costs arising from Client-caused delays may only be charged where permitted by the applicable SOW or separately agreed in writing.
+
+9.5. GoldRoad is not responsible for delays caused by circumstances outside its reasonable control, including third-party service interruptions, infrastructure failures, governmental restrictions or events of force majeure.
+
+## 10. FEES AND PAYMENT
+
+10.1. The Client agrees to pay the fees specified in the applicable SOW.
+
+10.2. Payment arrangements may include advance payments, milestone payments, recurring charges or other mutually agreed schedules.
+
+10.3. The applicable SOW must identify the relevant payment amounts, currency, payment schedule and any applicable charges.
+
+10.4. Approved expenses and third-party charges may be billed separately where the SOW permits.
+
+10.5. Unless otherwise stated, fees do not include applicable taxes, duties or governmental charges.
+
+10.6. Each Party is responsible for taxes imposed on its own income, profits, personnel or property.
+
+10.7. If an undisputed payment becomes overdue, GoldRoad may provide reasonable notice and suspend affected Services or withhold outstanding Deliverables until the payment issue is resolved, subject to applicable law and the SOW.
+
+10.8. Any late-payment interest or additional collection charges must be expressly agreed or otherwise permitted by applicable law.
+
+10.9. Payment obligations remain subject to the cancellation, refund and other commercial conditions applicable to the engagement.
+
+## 11. THIRD-PARTY SERVICES
+
+11.1. GoldRoad may use third-party providers to deliver or support its Services.
+
+11.2. These providers may include:
+
+- Domain registrars.
+- Hosting and cloud infrastructure providers.
+- Payment processors.
+- SSL certificate authorities.
+- Software and API providers.
+- Communications and email providers.
+- External automation platforms.
+- Other infrastructure or technology providers.
+
+11.3. Third-Party Services may have independent terms, pricing, availability requirements, technical limitations and geographic restrictions.
+
+11.4. The Client may be required to accept third-party terms or establish an account with a provider where necessary.
+
+11.5. GoldRoad does not control the independent operations, policies, pricing or infrastructure of third-party providers.
+
+11.6. GoldRoad is not responsible for third-party failures or changes outside its reasonable control. However, this does not exclude responsibility for GoldRoad's own acts, omissions or contractual obligations.
+
+11.7. Where a third-party service becomes unavailable or unsuitable, GoldRoad may propose a reasonable alternative. Any material change affecting the agreed engagement must be communicated to the Client.
+
+## 12. INTELLECTUAL PROPERTY
+
+12.1. Each Party retains ownership of intellectual property it owned or developed independently before the engagement.
+
+12.2. GoldRoad retains ownership of its GoldRoad Materials, including pre-existing tools, reusable components, frameworks, templates, methods, internal systems and general know-how.
+
+12.3. The ownership and licensing arrangements for Deliverables created specifically for the Client must be specified in the applicable SOW.
+
+12.4. Unless the SOW expressly provides otherwise, payment alone does not automatically transfer ownership of GoldRoad's pre-existing materials, internal tools or proprietary systems.
+
+12.5. Where Deliverables incorporate third-party software, open-source components, stock assets or separately licensed materials, those components remain subject to their applicable licences and terms.
+
+12.6. Each Party agrees not to knowingly infringe the intellectual property rights of the other Party or third parties.
+
+12.7. GoldRoad may reuse general knowledge, skills, experience and techniques developed during an engagement, provided it does not disclose the Client's Confidential Information or reproduce Client-owned materials without permission.
+
+## 13. CONFIDENTIALITY
+
+13.1. Each Party may receive Confidential Information belonging to the other Party during an engagement.
+
+13.2. The receiving Party agrees to:
+
+- Use Confidential Information only for purposes connected with the relevant engagement.
+- Take reasonable steps to protect it against unauthorised access, disclosure or use.
+- Restrict access to individuals who reasonably require it.
+- Avoid disclosing it to unauthorised third parties.
+
+13.3. Confidentiality obligations do not apply to information that the receiving Party can reasonably demonstrate:
+
+- Was already lawfully known to it.
+- Became publicly available without breach of this Agreement.
+- Was independently developed without using the Confidential Information.
+- Was lawfully received from another source without confidentiality restrictions.
+- Must be disclosed by law or a competent authority.
+
+13.4. Where legally permitted, a Party required to disclose Confidential Information will provide reasonable notice to the other Party.
+
+13.5. These confidentiality obligations continue after an engagement ends for as long as the information remains confidential, subject to applicable law.
+
+## 14. DATA PROTECTION AND INFORMATION SECURITY
+
+14.1. Each Party will comply with applicable data protection and privacy laws relevant to its activities under this Agreement.
+
+14.2. GoldRoad will use reasonable technical and organisational measures appropriate to protect personal information and Client Materials handled during an engagement.
+
+14.3. The Client is responsible for ensuring it has the necessary rights, permissions and lawful basis to provide personal information or other data to GoldRoad for the agreed Services.
+
+14.4. GoldRoad may process information reasonably necessary to:
+
+- Deliver the agreed Services.
+- Communicate with the Client.
+- Manage projects and customer accounts.
+- Process and reconcile payments.
+- Maintain security and prevent misuse.
+- Meet legal and regulatory obligations.
+- Resolve disputes and maintain appropriate business records.
+
+14.5. GoldRoad may use third-party service providers to support these activities, subject to applicable legal and contractual requirements.
+
+14.6. The Parties will reasonably cooperate where necessary to address a security incident affecting information relevant to an engagement.
+
+14.7. Further details concerning personal information are provided in GoldRoad's Privacy Policy.
+
+14.8. Where an engagement involves material or specialised data-processing responsibilities, the Parties may agree to additional written data-processing terms.
+
+## 15. WARRANTIES AND REPRESENTATIONS
+
+15.1. Each Party represents that it has the legal capacity and authority to enter into the relevant agreement.
+
+15.2. GoldRoad will perform the Services with reasonable professional care and skill.
+
+15.3. The Client represents that it has the necessary rights and permissions to provide Client Materials for the agreed engagement.
+
+15.4. GoldRoad does not guarantee specific commercial outcomes, including revenue, customer acquisition, search rankings, traffic, conversion rates or business growth, unless an applicable SOW expressly establishes a measurable commitment.
+
+15.5. Where Services depend on external platforms, APIs, hosting providers, payment processors or other third parties, GoldRoad cannot guarantee uninterrupted operation or continued availability of those external services.
+
+15.6. Nothing in this Agreement excludes warranties or rights that cannot lawfully be excluded under applicable law.
+
+## 16. LIMITATION OF LIABILITY
+
+16.1. Each Party remains responsible for its own acts, omissions and contractual obligations.
+
+16.2. Neither Party will be liable to the other for indirect or consequential losses, including loss of anticipated profits, business opportunities, goodwill or expected savings, to the extent such exclusion is permitted by applicable law.
+
+16.3. Neither Party will be liable for losses caused by circumstances outside its reasonable control, except to the extent arising from its own breach or negligence.
+
+16.4. Any financial cap on liability must be expressly stated in the applicable SOW or agreed in a written amendment.
+
+16.5. Nothing in this Agreement limits or excludes liability where such limitation or exclusion is prohibited by law, including liability arising from fraud or other matters that cannot lawfully be limited.
+
+16.6. The Parties should ensure that any engagement-specific liability allocation is proportionate to the nature, value and risks of the Services.
+
+## 17. INDEMNIFICATION
+
+17.1. Each Party remains responsible for claims arising from its own unlawful conduct, infringement, negligence or material breach of its contractual obligations, subject to applicable law.
+
+17.2. The Client is responsible for claims arising from Client Materials where the claim results from the Client's lack of rights, permissions or lawful authority to provide or use those materials.
+
+17.3. GoldRoad is responsible for claims arising from its own unauthorised use of third-party materials or its own infringement of third-party rights, subject to applicable law.
+
+17.4. A Party seeking indemnification must:
+
+- Notify the other Party reasonably promptly.
+- Provide reasonable information and cooperation.
+- Allow the responsible Party reasonable participation in the defence or resolution.
+
+17.5. No settlement may impose an admission of liability or material obligation on the other Party without its written consent.
+
+## 18. SUSPENSION AND TERMINATION
+
+18.1. An individual engagement may be suspended or terminated in accordance with its SOW.
+
+18.2. Either Party may terminate an engagement where the other Party materially breaches its obligations and fails to remedy the breach within a reasonable period after receiving written notice.
+
+18.3. GoldRoad may suspend affected Services where reasonably necessary because of:
+
+- Serious security concerns.
+- Suspected fraud or unlawful activity.
+- Material misuse of the Services.
+- Non-payment of undisputed amounts after reasonable notice.
+- Third-party restrictions or service discontinuation.
+- Legal or regulatory requirements.
+
+18.4. Where reasonably possible, GoldRoad will notify the Client before suspending Services and explain the reason.
+
+18.5. Termination of an individual engagement does not automatically terminate other active engagements unless the Parties agree otherwise or the circumstances justify broader termination.
+
+18.6. On termination, the Client remains responsible for fees properly due for Services performed and approved expenses incurred up to the effective termination date, subject to the applicable SOW and law.
+
+18.7. Any refund, handover, access removal or transition obligations will be governed by the applicable SOW and applicable law.
+
+18.8. Termination does not remove rights or obligations that accrued before termination.
+
+## 19. FORCE MAJEURE
+
+19.1. Neither Party will be responsible for failure or delay caused by circumstances beyond its reasonable control.
+
+19.2. Such circumstances may include natural disasters, severe infrastructure failures, widespread internet or telecommunications outages, war, civil unrest, governmental restrictions, epidemics, labour disruptions or major third-party service failures.
+
+19.3. The affected Party will notify the other Party within a reasonable period where practicable.
+
+19.4. The Parties will make reasonable efforts to minimise the effects of the event and resume affected obligations.
+
+19.5. If the event continues for an extended period and materially prevents performance, either Party may seek to terminate the affected engagement in accordance with the SOW or applicable law.
+
+## 20. RELATIONSHIP OF THE PARTIES
+
+20.1. GoldRoad acts as an independent service provider.
+
+20.2. Nothing in this Agreement creates a partnership, joint venture, employment relationship, franchise, fiduciary relationship or general agency between the Parties.
+
+20.3. Neither Party may bind the other Party or make commitments on its behalf without express written authority.
+
+20.4. GoldRoad may engage employees, contractors and service providers to fulfil its obligations.
+
+## 21. NON-EXCLUSIVITY
+
+21.1. Unless expressly agreed otherwise in writing, the relationship between GoldRoad and the Client is non-exclusive.
+
+21.2. GoldRoad may provide similar services to other customers, including customers operating in similar industries.
+
+21.3. GoldRoad must continue to respect its confidentiality and intellectual property obligations.
+
+21.4. The Client remains free to engage other service providers.
+
+## 22. RECORDS AND COMMUNICATIONS
+
+22.1. The Parties may communicate through email, the GoldRoad customer workspace, project-management systems, meetings or other mutually accepted channels.
+
+22.2. Material project decisions, approvals, scope changes, commercial agreements and contractual amendments should be recorded in writing.
+
+22.3. Each Party should maintain reasonable records relating to its contractual obligations.
+
+22.4. GoldRoad may retain project, payment, security and operational records for legitimate business, legal, accounting, security or dispute-resolution purposes, subject to applicable data protection requirements.
+
+## 23. DISPUTE RESOLUTION
+
+23.1. The Parties will first attempt to resolve disputes through good-faith discussions.
+
+23.2. A Party raising a dispute should provide reasonable written details of the issue.
+
+23.3. The Parties will make reasonable efforts to reach an amicable resolution before commencing formal proceedings, where appropriate.
+
+23.4. Nothing in this section prevents either Party from seeking urgent legal relief where necessary.
+
+23.5. The governing law and jurisdiction applicable to this Agreement must be specified before execution.
+
+## 24. GOVERNING LAW
+
+24.1. This Agreement and any dispute arising from it will be governed by the laws of **[INSERT GOVERNING JURISDICTION]**.
+
+24.2. The courts of **[INSERT COURT JURISDICTION]** will have jurisdiction over disputes arising under this Agreement, subject to any mandatory legal rights or procedures.
+
+## 25. NOTICES
+
+25.1. Formal notices under this Agreement must be sent through the contact details designated by the Parties.
+
+25.2. GoldRoad's official notice address:
+
+**Legal Name:** [INSERT]  
+**Email:** [INSERT]  
+**Physical Address:** [INSERT]
+
+25.3. The Client's notice details will be those recorded in the applicable SOW or otherwise provided in writing.
+
+25.4. Each Party is responsible for keeping its notice details reasonably current.
+
+## 26. AMENDMENTS
+
+26.1. This Agreement may be amended through a written document accepted by both Parties.
+
+26.2. An SOW may establish engagement-specific terms and may modify a provision of this MSA for that engagement only where the intended modification is clearly identified.
+
+26.3. Informal discussions do not amend this Agreement unless the Parties expressly record and accept the change in writing.
+
+## 27. SEVERABILITY
+
+If any provision of this Agreement is held invalid or unenforceable, the remaining provisions will continue to apply to the maximum extent permitted by law.
+
+The Parties will seek a lawful replacement provision that most closely reflects the original intention.
+
+## 28. WAIVER
+
+A failure or delay by either Party to enforce a provision does not constitute a waiver of that provision or any other right.
+
+A waiver must be specific and documented in writing.
+
+## 29. ASSIGNMENT
+
+Neither Party may transfer its rights or obligations under this Agreement in a manner that materially affects the other Party without prior written consent, except where permitted by applicable law or expressly agreed in writing.
+
+## 30. ENTIRE AGREEMENT
+
+30.1. This MSA, together with the applicable SOWs and expressly incorporated documents, constitutes the agreement between the Parties concerning its subject matter.
+
+30.2. It supersedes prior discussions and understandings concerning the same subject matter, except for documents expressly incorporated into the relevant agreement.
+
+30.3. Each SOW remains an individual engagement governed by this MSA unless expressly stated otherwise.
+
+## 31. ELECTRONIC ACCEPTANCE AND SIGNATURES
+
+31.1. The Parties may execute this Agreement and applicable SOWs electronically where legally recognised.
+
+31.2. Electronic signatures and other valid electronic acceptance methods may have the same legal effect as handwritten signatures where permitted by applicable law.
+
+31.3. Each Party agrees to retain a copy of the accepted contractual documents.
+
+## 32. SURVIVAL
+
+Provisions concerning payment obligations, confidentiality, intellectual property, data protection, liability, indemnification, dispute resolution, record retention and any other provisions that by their nature should continue will survive termination to the extent applicable.
+
+## 33. LANGUAGE
+
+This Agreement is written in English.
+
+Where a translation is provided, the Parties should specify which language version controls in the event of inconsistency.
+
+## 34. EXECUTION
+
+This Agreement establishes the general contractual framework between GoldRoad and the Client.
+
+The Parties acknowledge that individual service engagements will be documented separately through applicable SOWs.
+
+### GOLDROAD U1
+
+**Registered Legal Name:** [INSERT]
+
+**Authorised Representative:** [INSERT]
+
+**Position:** [INSERT]
+
+**Signature:** ______________________________
+
+**Date:** ______________________________
+
+### CLIENT
+
+**Legal Name:** [INSERT]
+
+**Authorised Representative:** [INSERT]
+
+**Position:** [INSERT]
+
+**Signature:** ______________________________
+
+**Date:** ______________________________
+
+---
+
+**GOLDROAD U1**  
+*Your Digital Presence, Built Right!*
