@@ -9,7 +9,7 @@ export default function Welcome() {
 
   useEffect(() => {
     const timeout = setTimeout(() => {
-      navigate({ to: '/animation-demo' })
+      navigate({ to: '/home' })
     }, 8220)
 
     return () => clearTimeout(timeout)
