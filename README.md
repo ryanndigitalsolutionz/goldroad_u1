@@ -1,296 +1,135 @@
-# GOLDROAD U1
+# GoldRoad U1
+## Remaining Development Work
 
-This is our ongoing route for our customers' navigation:
-
-```chart
-             PUBLIC WEBSITE
-                    |
-              HERO SECTION
-                    |
-             Describe your Site
-                    |
-                    ▼
-             DESCRIBE YOUR SITE
-                    |
-       +------------+------------+
-       |                         |
-  New Website              Existing Website
-       |                         |
-       +------------+------------+
-                    |
-             Select Services
-                    |
-             Describe Needs
-                    |
-             Submit Description
-                    |
-                    ▼
-              AUTHENTICATION
-                    |
-             Register / Login
-                    |
-                    ▼
-                ORDER
-                    |
-          Review Project Details
-                    |
-          Team Follow-up / Agreement
-                    |
-          Confirm Scope and Pricing
-                    |
-                    ▼
-             CUSTOMER WORKSPACE
-                    |
-             Project Dashboard
-                    |
-           Development Progress
-                    |
-          Maintenance / Requests
-```
+**Purpose:** Outline the outstanding frontend, backend and operational work required to complete GoldRoad U1 V1.
 
 ---
 
-# 1. What Is GoldRoad U1?
+## 1. Frontend Development
 
-### Our identity
+### Completed / Established
+- Public landing page and homepage.
+- Welcome page and navigation.
+- Website requirements builder (`DescribeSite.jsx`).
+- Five expandable requirements categories.
+- Direct Send and WhatsApp submission options (backend submission still pending).
+- Shared UI components and theme management.
+- Animation reference route.
 
-**GoldRoad U1 — Your Digital Presence, Built Right!**
+### Remaining
+- [ ] Animation JSON gallery under `/animation-demo`.
+- [ ] Customer agreement review and signature page.
+- [ ] Payment plan and checkout page.
+- [ ] Customer registration and onboarding flow.
+- [ ] Customer dashboard.
+- [ ] Internal team dashboard.
+- [ ] Customer project and website management pages.
+- [ ] Payment history and billing interface.
+- [ ] Customer support and revision request interface.
+- [ ] Responsive design review and UI refinement.
+- [ ] Apply the GoldRoad U1 typography system: Quicksand, Pixelify Sans and Borel.
 
-GoldRoad U1 is a retainer-based Web Management Platform and digital services business.
+## 2. Customer Dashboard
 
-Our purpose is to help businesses establish, improve and maintain their online presence through website development, digital infrastructure, business systems and ongoing technical support.
+Design a workspace where customers can:
 
-We do not simply build websites and walk away.
+- View project information and current status.
+- Track development milestones.
+- Review agreed website pages and features.
+- View upcoming tasks and required actions.
+- Monitor payments, balances and due dates.
+- Access agreements and receipts.
+- Submit revisions and support requests.
+- Manage their completed website, hosting and maintenance.
 
-We aim to establish long-term service relationships with customers who need a reliable technical team.
+The dashboard should adapt to developing projects and already-delivered websites.
 
-### Our seven services
+## 3. Internal Team Dashboard
 
-1. Domain Registration and Hosting
-2. Website Design and Hosting
-3. Graphic Design
-4. SSL Certificates
-5. Payment Microservices
-6. Document Sorting
-7. Digital Automation
+Build an operational workspace for managing:
 
-### How the platform should behave
+- Customer enquiries.
+- Project assessments and proposals.
+- Active projects and assigned team members.
+- Agreements and signatures.
+- Payment schedules and outstanding balances.
+- Development tasks and milestones.
+- Customer accounts.
+- Websites, domains and hosting.
+- Maintenance, renewals and support requests.
 
-GoldRoad U1 has three major experiences:
+## 4. Backend Development
 
-**A. Public Website**
-- Visitors explore GoldRoad U1 without registering.
-- Visitors learn about our services, team and previous projects.
-- Visitors can submit general enquiries.
+Implement the backend infrastructure for:
 
-**B. Service Discovery and Ordering**
-- Customers explore available services and capabilities.
-- Customers describe their website or business requirements.
-- Customers select the services relevant to their project.
-- An order is submitted for our team to review.
-- Pricing and payment arrangements are discussed before development begins.
+- Customer registration, authentication and email verification.
+- Enquiry submission and storage.
+- Customer and project records.
+- Project requirements and approved scope.
+- Agreements and signature records.
+- Payment plans and transaction verification.
+- Milestone and task tracking.
+- Customer requests and notifications.
+- Website and maintenance records.
+- Dashboard data and permissions.
 
-**C. Customer Workspace**
-- Customers track development progress.
-- Customers review project updates and deliverables.
-- Customers manage maintenance requests.
-- Account owners can invite other people to collaborate.
-- Customers communicate with our team.
+Integrate the existing M-Pesa microservice and Paystack payment channels where appropriate.
 
----
+## 5. Agreements & Payments
 
-# 2. What Customers Are We Looking For?
+Implement the agreement workflow:
 
-Our target customers are individuals and organisations that need professional digital services but lack the necessary technical resources.
+1. Team assesses the enquiry.
+2. Team establishes scope and pricing.
+3. Project-specific agreement is prepared.
+4. Customer receives a secure email invitation.
+5. Customer reviews and signs.
+6. Customer views the agreed payment plan.
+7. Customer pays the first milestone.
+8. Customer completes registration and onboarding.
 
-### Primary customer groups
+Relevant documents:
+- MSA — Master Services Agreement.
+- SOW — Statement of Work.
+- SLA — Service Level Agreement.
 
-| Customer group | What they need |
-|---|---|
-| Solopreneurs | A professional online identity and website |
-| Startups | Website development and digital infrastructure |
-| Local SMEs | Better online reach, customer engagement and business systems |
-| Established businesses | Website upgrades, maintenance and automation |
-| Formal organisations | Reliable development and ongoing technical support |
+Payment methods to support where available:
+- M-Pesa.
+- Airtel Money.
+- Card.
+- Google Pay.
 
-### What makes a good customer?
+## 6. Business Operations
 
-We should prioritise customers who:
+Establish procedures for:
 
-- Have a clear business or organisational purpose.
-- Understand the value of maintaining their digital infrastructure.
-- Are willing to communicate and collaborate.
-- Have realistic project expectations.
-- Can agree to a defined project scope and payment arrangement.
-- May require continued website management after development.
+- Enquiry handling and response times.
+- Project feasibility and pricing approval.
+- Team responsibilities and project assignment.
+- Development and quality assurance.
+- Customer reviews and approvals.
+- Payment reminders and tracking.
+- Domain and hosting renewals.
+- Maintenance and emergency support.
 
-### Customer acquisition discussion
+## 7. Team Decisions & Immediate Priorities
 
-Topics to debate:
+The team needs to agree on:
 
-- How do we reach our first customers?
-- Which businesses should we approach directly?
-- Should we prioritise local businesses?
-- How do we use our portfolio to establish credibility?
-- What makes a visitor trust us enough to submit an enquiry?
-- How do we encourage existing customers to return?
-
----
-
-# 3. How Will We Complete Customer Projects?
-
-We need a consistent delivery process so that every customer receives organised work.
-
-### Proposed delivery workflow
-
-**Stage 1 — Customer Enquiry**
-
-The customer describes their business, website requirements and desired services.
-
-**Stage 2 — Project Assessment**
-
-Our team reviews the requirements, identifies necessary features and infrastructure, and discusses the scope with the customer.
-
-**Stage 3 — Agreement**
-
-We communicate:
-- Project scope.
-- Expected deliverables.
-- Development milestones.
-- Project cost.
-- Payment arrangement.
-- Relevant service and maintenance terms.
-
-Development only begins after the customer approves the agreed terms.
-
-**Stage 4 — Development**
-
-The team works according to the agreed milestones.
-
-Customers receive progress updates and opportunities to review relevant deliverables.
-
-**Stage 5 — Delivery**
-
-The completed website or service is reviewed, tested and handed over according to the agreed scope.
-
-**Stage 6 — Continued Management**
-
-Customers can maintain an ongoing relationship with GoldRoad U1 through website maintenance, infrastructure support and additional services.
-
-### Important discussion
-
-- How do we divide frontend and backend responsibilities?
-- Who reviews completed work?
-- How do we handle customer-requested changes?
-- How do we handle emergency requests?
-- How do we communicate delays?
-- What happens when a project exceeds its original scope?
+1. Customer dashboard layout.
+2. Internal dashboard layout.
+3. Project statuses and milestone definitions.
+4. Payment schedules and workspace activation conditions.
+5. Backend architecture and data relationships.
+6. Team responsibilities and implementation schedule.
+7. V1 scope and launch priorities.
 
 ---
 
-# 4. Remaining Work and Immediate Priorities
+## V1 Objective
 
-Our immediate objective is to publish the GoldRoad U1 public website and begin customer acquisition.
+GoldRoad U1 should provide one connected platform where customers can request digital services, review agreements, make payments, monitor projects and manage their websites.
 
-### Current development structure
+Internally, the team should be able to manage enquiries, projects, agreements, payments, delivery and ongoing customer relationships.
 
-**Public Website**
-- Navigation.
-- Hero section.
-- What We Offer.
-- Why Choose Us.
-- What to Expect.
-- FAQ.
-- Footer.
-- Theme switching.
-
-**Customer and Service Infrastructure**
-- Service discovery.
-- Website/project description flow.
-- Customer registration and authentication.
-- Order submission.
-- Customer workspace.
-- Project progress tracking.
-- Maintenance and support requests.
-
-**Business Operations**
-- Contact forms.
-- Professional email communication.
-- Customer follow-up.
-- Project agreements.
-- Invoicing and payment arrangements.
-
-### Immediate priorities to discuss
-
-1. What must be completed before publication?
-2. What can temporarily operate through manual team follow-up?
-3. Which unfinished features can safely wait?
-4. Who owns each remaining task?
-5. What must be tested before the website goes public?
-
----
-
-# 5. What Happens After the Five-Day Deadline?
-
-Publishing V1 is the beginning of operations, not the end of development.
-
-### Post-launch development
-
-Potential priorities:
-
-- Customer authentication and workspace improvements.
-- Automated project progress updates.
-- Service configuration and ordering improvements.
-- Maintenance request management.
-- Customer collaboration and invitations.
-- Better administrative tools.
-- Additional portfolio demonstrations.
-- Improved customer communication.
-- Search and service discovery improvements.
-
-### Operational priorities
-
-- Acquire the first customers.
-- Collect customer feedback.
-- Improve the service delivery process.
-- Document completed projects.
-- Establish customer retention practices.
-- Review the team's workload and performance.
-
-**Discussion:** Which features are essential for V1, and which should be scheduled for subsequent releases?
-
----
-
-# 6. Time, Work Coordination and Compensation
-
-This is one of the most important discussions.
-
-We need an arrangement that recognises everyone's contribution while protecting the sustainability of GoldRoad U1.
-
-### A. Team responsibilities
-
-Proposed starting structure:
-
-| Position | Primary responsibilities |
-|---|---|
-| Founder / Product Lead | Product direction, architecture, backend development, integrations and business operations |
-| Frontend Collaborator | Frontend styling, animations and assigned interface development |
-| Backend Collaborator | Backend development, APIs and assigned server-side functionality |
-
-These are proposed responsibilities, not final restrictions. We should agree on ownership and collaboration boundaries.
-
-### B. Work coordination
-
-Discuss:
-
-- Working hours and availability.
-- Weekly progress meetings.
-- Task assignment and deadlines.
-- Git branches and pull requests.
-- Code reviews and testing.
-- Communication channels.
-- How blockers and disagreements are handled.
-
-### C. Compensation
-
-No percentages should be assumed before this discussion
+**Development priority: Finalise the frontend blueprint, establish the backend foundations, then connect the customer and internal workspaces to real operational data.**
