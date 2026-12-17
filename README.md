@@ -143,15 +143,6 @@ Display:
 - Transaction history.
 - Payment receipts.
 
-Supported payment methods may include:
-
-- M-Pesa.
-- Airtel Money.
-- Debit/Credit Cards.
-- Google Pay, where eligible.
-
-Payment statuses must reflect verified payment-provider responses.
-
 ## 7. Requests & Support
 
 Allow customers to communicate with GoldRoad U1.
