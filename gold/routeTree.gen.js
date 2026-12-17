@@ -13,6 +13,12 @@ import { Route as IndexRouteImport } from './routes/index'
 import { Route as AnimationDemoRouteImport } from './routes/animation-demo'
 import { Route as DescribeYourSiteRouteImport } from './routes/describe-your-site'
 import { Route as HomeRouteImport } from './routes/home'
+import { Route as WorkspaceRouteImport } from './routes/workspace'
+import { Route as WorkspaceIndexRouteImport } from './routes/workspace.index'
+import { Route as WorkspacePaymentsRouteImport } from './routes/workspace.payments'
+import { Route as WorkspaceProjectsRouteImport } from './routes/workspace.projects'
+import { Route as WorkspaceRequestsRouteImport } from './routes/workspace.requests'
+import { Route as WorkspaceSettingsRouteImport } from './routes/workspace.settings'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -34,11 +40,54 @@ const HomeRoute = HomeRouteImport.update({
   path: '/home',
   getParentRoute: () => rootRouteImport,
 })
+const WorkspaceRoute = WorkspaceRouteImport.update({
+  id: '/workspace',
+  path: '/workspace',
+  getParentRoute: () => rootRouteImport,
+})
+const WorkspaceIndexRoute = WorkspaceIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => WorkspaceRoute,
+})
+const WorkspacePaymentsRoute = WorkspacePaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => WorkspaceRoute,
+})
+const WorkspaceProjectsRoute = WorkspaceProjectsRouteImport.update({
+  id: '/projects',
+  path: '/projects',
+  getParentRoute: () => WorkspaceRoute,
+})
+const WorkspaceRequestsRoute = WorkspaceRequestsRouteImport.update({
+  id: '/requests',
+  path: '/requests',
+  getParentRoute: () => WorkspaceRoute,
+})
+const WorkspaceSettingsRoute = WorkspaceSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => WorkspaceRoute,
+})
+
+const WorkspaceRouteChildren = {
+  WorkspacePaymentsRoute: WorkspacePaymentsRoute,
+  WorkspaceProjectsRoute: WorkspaceProjectsRoute,
+  WorkspaceRequestsRoute: WorkspaceRequestsRoute,
+  WorkspaceSettingsRoute: WorkspaceSettingsRoute,
+  WorkspaceIndexRoute: WorkspaceIndexRoute,
+}
+
+const WorkspaceRouteWithChildren = WorkspaceRoute._addFileChildren(
+  WorkspaceRouteChildren,
+)
 
 const rootRouteChildren = {
   IndexRoute: IndexRoute,
   AnimationDemoRoute: AnimationDemoRoute,
   DescribeYourSiteRoute: DescribeYourSiteRoute,
   HomeRoute: HomeRoute,
+  WorkspaceRoute: WorkspaceRouteWithChildren,
 }
 export const routeTree = rootRouteImport._addFileChildren(rootRouteChildren)
