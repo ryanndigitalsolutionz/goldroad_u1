@@ -1,135 +1,202 @@
-# GoldRoad U1
-## Remaining Development Work
+# GoldRoad U1 — Customer Dashboard
 
-**Purpose:** Outline the outstanding frontend, backend and operational work required to complete GoldRoad U1 V1.
+## 1. Purpose
 
----
+The Customer Dashboard is the customer's personal workspace within GoldRoad U1.
 
-## 1. Frontend Development
+It allows customers to monitor website development, review agreed requirements, track payments, communicate with the team and manage their existing websites.
 
-### Completed / Established
-- Public landing page and homepage.
-- Welcome page and navigation.
-- Website requirements builder (`DescribeSite.jsx`).
-- Five expandable requirements categories.
-- Direct Send and WhatsApp submission options (backend submission still pending).
-- Shared UI components and theme management.
-- Animation reference route.
+The dashboard becomes available after customer registration and satisfaction of the agreed workspace activation requirements.
 
-### Remaining
-- [ ] Animation JSON gallery under `/animation-demo`.
-- [ ] Customer agreement review and signature page.
-- [ ] Payment plan and checkout page.
-- [ ] Customer registration and onboarding flow.
-- [ ] Customer dashboard.
-- [ ] Internal team dashboard.
-- [ ] Customer project and website management pages.
-- [ ] Payment history and billing interface.
-- [ ] Customer support and revision request interface.
-- [ ] Responsive design review and UI refinement.
-- [ ] Apply the GoldRoad U1 typography system: Quicksand, Pixelify Sans and Borel.
+## 2. Dashboard Navigation
 
-## 2. Customer Dashboard
+The proposed sidebar navigation:
 
-Design a workspace where customers can:
+1. **Overview** — Project summary and important updates.
+2. **My Projects** — Project details, requirements and development progress.
+3. **My Website** — Website information, pages, features and management.
+4. **Payments** — Payment plans, upcoming instalments, outstanding balances and receipts.
+5. **Requests & Support** — Revision requests, additional services, emergency requests and customer communication.
+6. **Account Settings** — Personal information, account preferences and security.
 
-- View project information and current status.
-- Track development milestones.
-- Review agreed website pages and features.
-- View upcoming tasks and required actions.
-- Monitor payments, balances and due dates.
-- Access agreements and receipts.
-- Submit revisions and support requests.
-- Manage their completed website, hosting and maintenance.
+## 3. Overview
 
-The dashboard should adapt to developing projects and already-delivered websites.
+The first page customers see after signing in.
 
-## 3. Internal Team Dashboard
+Display:
 
-Build an operational workspace for managing:
+- Welcome message.
+- Active project name and reference ID.
+- Project status.
+- Development progress.
+- Current milestone.
+- Expected delivery date.
+- Upcoming payment, if applicable.
+- Recent team updates.
+- Pending customer actions.
 
-- Customer enquiries.
-- Project assessments and proposals.
-- Active projects and assigned team members.
-- Agreements and signatures.
-- Payment schedules and outstanding balances.
-- Development tasks and milestones.
-- Customer accounts.
-- Websites, domains and hosting.
-- Maintenance, renewals and support requests.
+The most important information should be immediately visible without navigating elsewhere.
 
-## 4. Backend Development
+## 4. My Projects
 
-Implement the backend infrastructure for:
+Displays the customer's projects and their respective states.
 
-- Customer registration, authentication and email verification.
-- Enquiry submission and storage.
-- Customer and project records.
-- Project requirements and approved scope.
-- Agreements and signature records.
-- Payment plans and transaction verification.
-- Milestone and task tracking.
-- Customer requests and notifications.
-- Website and maintenance records.
-- Dashboard data and permissions.
+Each project should contain:
 
-Integrate the existing M-Pesa microservice and Paystack payment channels where appropriate.
+- Project description.
+- Approved website requirements.
+- Agreed deliverables.
+- Assigned services.
+- Project start and expected completion dates.
+- Current status.
+- Development milestones.
 
-## 5. Agreements & Payments
+### Project Progress
 
-Implement the agreement workflow:
+Use a visual timeline:
 
-1. Team assesses the enquiry.
-2. Team establishes scope and pricing.
-3. Project-specific agreement is prepared.
-4. Customer receives a secure email invitation.
-5. Customer reviews and signs.
-6. Customer views the agreed payment plan.
-7. Customer pays the first milestone.
-8. Customer completes registration and onboarding.
+1. Project Description
+2. Assessment
+3. Agreement
+4. Initial Payment
+5. Design
+6. Development
+7. Testing & Quality Assurance
+8. Customer Review
+9. Final Delivery
 
-Relevant documents:
-- MSA — Master Services Agreement.
-- SOW — Statement of Work.
-- SLA — Service Level Agreement.
+Customers should be able to view milestone descriptions, completed activities, current activities and upcoming actions.
 
-Payment methods to support where available:
+Only approved project requirements should be presented as committed deliverables.
+
+## 5. My Website
+
+Displays information about the customer's website.
+
+Include:
+
+- Website address.
+- Website pages and features.
+- Domain information.
+- Hosting status.
+- SSL status.
+- Website availability.
+- Maintenance information.
+
+Customers with completed websites should be able to monitor their existing digital presence rather than only seeing development progress.
+
+## 6. Payments
+
+Provide a central payment and billing interface.
+
+Display:
+
+- Total agreed project cost.
+- Amount paid.
+- Outstanding balance.
+- Upcoming payment milestones.
+- Payment due dates.
+- Transaction history.
+- Payment receipts.
+
+Supported payment methods may include:
+
 - M-Pesa.
 - Airtel Money.
-- Card.
-- Google Pay.
+- Debit/Credit Cards.
+- Google Pay, where eligible.
 
-## 6. Business Operations
+Payment statuses must reflect verified payment-provider responses.
 
-Establish procedures for:
+## 7. Requests & Support
 
-- Enquiry handling and response times.
-- Project feasibility and pricing approval.
-- Team responsibilities and project assignment.
-- Development and quality assurance.
-- Customer reviews and approvals.
-- Payment reminders and tracking.
-- Domain and hosting renewals.
-- Maintenance and emergency support.
+Allow customers to communicate with GoldRoad U1.
 
-## 7. Team Decisions & Immediate Priorities
+Available request types:
 
-The team needs to agree on:
+- Website revisions.
+- Emergency assistance.
+- Additional services.
+- Maintenance requests.
+- General enquiries.
 
-1. Customer dashboard layout.
-2. Internal dashboard layout.
-3. Project statuses and milestone definitions.
-4. Payment schedules and workspace activation conditions.
-5. Backend architecture and data relationships.
-6. Team responsibilities and implementation schedule.
-7. V1 scope and launch priorities.
+Requests should have identifiable references and statuses so customers can follow their progress.
+
+Real-time communication can be introduced later.
+
+## 8. Account Settings
+
+Customers should be able to manage:
+
+- Personal information.
+- Email address.
+- Password.
+- Contact information.
+- Account security.
+- Notification preferences.
+
+## 9. Dashboard Adaptability
+
+The dashboard must accommodate two primary customer situations.
+
+### A. Website Under Development
+
+Prioritise:
+
+- Project progress.
+- Milestones.
+- Approved requirements.
+- Pending approvals.
+- Team updates.
+- Payment schedules.
+
+### B. Existing Website
+
+Prioritise:
+
+- Website availability.
+- Domain and hosting.
+- SSL status.
+- Maintenance.
+- Renewal dates.
+- Support requests.
+- Additional services.
+
+The dashboard should adapt its overview to the customer's current relationship with GoldRoad U1.
+
+## 10. Design Principles
+
+- Maintain GoldRoad U1's dark/light theme support.
+- Use the official brand typography and colour palette.
+- Keep navigation simple and consistent.
+- Prioritise important information.
+- Use clear project statuses and visual progress indicators.
+- Avoid unnecessary analytics and decorative statistics.
+- Make customer actions easy to identify.
+- Ensure responsive layouts across desktop and mobile.
+
+## 11. Backend Considerations
+
+The dashboard will eventually consume data from:
+
+- Customer accounts.
+- Projects.
+- Project requirements.
+- Development milestones.
+- Tasks and activities.
+- Agreements.
+- Payment plans.
+- Transactions.
+- Customer requests.
+- Websites and domains.
+- Maintenance schedules.
+
+Project status, payment status and website status must remain separate.
+
+The dashboard should display actual recorded progress rather than fabricated percentages or manually assumed payment states.
 
 ---
 
-## V1 Objective
+**GoldRoad U1**
 
-GoldRoad U1 should provide one connected platform where customers can request digital services, review agreements, make payments, monitor projects and manage their websites.
-
-Internally, the team should be able to manage enquiries, projects, agreements, payments, delivery and ongoing customer relationships.
-
-**Development priority: Finalise the frontend blueprint, establish the backend foundations, then connect the customer and internal workspaces to real operational data.**
+*Your Digital Presence, Built Right!*
