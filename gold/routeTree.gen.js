@@ -19,6 +19,7 @@ import { Route as WorkspacePaymentsRouteImport } from './routes/workspace.paymen
 import { Route as WorkspaceProjectsRouteImport } from './routes/workspace.projects'
 import { Route as WorkspaceRequestsRouteImport } from './routes/workspace.requests'
 import { Route as WorkspaceSettingsRouteImport } from './routes/workspace.settings'
+import { Route as WorkspaceWebsiteRouteImport } from './routes/workspace.website'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -70,12 +71,18 @@ const WorkspaceSettingsRoute = WorkspaceSettingsRouteImport.update({
   path: '/settings',
   getParentRoute: () => WorkspaceRoute,
 })
+const WorkspaceWebsiteRoute = WorkspaceWebsiteRouteImport.update({
+  id: '/website',
+  path: '/website',
+  getParentRoute: () => WorkspaceRoute,
+})
 
 const WorkspaceRouteChildren = {
   WorkspacePaymentsRoute: WorkspacePaymentsRoute,
   WorkspaceProjectsRoute: WorkspaceProjectsRoute,
   WorkspaceRequestsRoute: WorkspaceRequestsRoute,
   WorkspaceSettingsRoute: WorkspaceSettingsRoute,
+  WorkspaceWebsiteRoute: WorkspaceWebsiteRoute,
   WorkspaceIndexRoute: WorkspaceIndexRoute,
 }
 
