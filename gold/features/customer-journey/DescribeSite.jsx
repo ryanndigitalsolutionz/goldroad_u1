@@ -10,6 +10,9 @@ import {
 import NavBar from '../../components/public-view/NavBar'
 import Footer from '../../components/public-view/Footer'
 
+const WHATSAPP_NUMBER = '254740063099'
+const REQUESTS_STORAGE_KEY = 'goldroad_requests'
+
 const categories = [
   {
     title: 'Pages Your Visitors Will See',
@@ -92,6 +95,7 @@ export default function DescribeSite() {
   const [selected, setSelected] = useState({})
   const [form, setForm] = useState(initialForm)
   const [notice, setNotice] = useState('')
+  const [sendToWhatsapp, setSendToWhatsapp] = useState(false)
 
   const selectedCount = useMemo(
     () => Object.values(selected).filter(Boolean).length,
@@ -181,21 +185,67 @@ export default function DescribeSite() {
     return true
   }
 
-  const handleWhatsApp = () => {
+  const handleDirectSend = () => {
     setNotice('')
 
     if (!validateForm()) return
 
-    const message = encodeURIComponent(buildMessage())
-    window.open(
-      `https://wa.me/254115796760?text=${message}`,
-      '_blank',
-      'noopener,noreferrer'
-    )
-  }
+    const requestPayload = {
+      id: `REQ-${Date.now()}`,
+      name: form.name.trim(),
+      email: form.email.trim(),
+      phone: form.phone.trim(),
+      country: form.country.trim(),
+      organisation: form.organisation.trim(),
+      subject: form.subject.trim(),
+      message: form.message.trim(),
+      requirements: selectedItems.map(({ name, category }) => ({
+        name,
+        category,
+      })),
+      sendToWhatsapp,
+      status: 'pending',
+      createdAt: new Date().toISOString(),
+    }
 
-  const handleDirectSend = () => {
-    setNotice('Direct submission will be available once the GoldRoad U1 backend is connected.')
+    try {
+      const existingRequests = JSON.parse(
+        localStorage.getItem(REQUESTS_STORAGE_KEY) || '[]'
+      )
+
+      const updatedRequests = Array.isArray(existingRequests)
+        ? [requestPayload, ...existingRequests]
+        : [requestPayload]
+
+      localStorage.setItem(
+        REQUESTS_STORAGE_KEY,
+        JSON.stringify(updatedRequests)
+      )
+    } catch {
+      setNotice(
+        'We could not save your request locally. Please try sending via WhatsApp instead.'
+      )
+      return
+    }
+
+    if (sendToWhatsapp) {
+      const message = encodeURIComponent(buildMessage())
+      window.open(
+        `https://wa.me/${WHATSAPP_NUMBER}?text=${message}`,
+        '_blank',
+        'noopener,noreferrer'
+      )
+    }
+
+    setForm(initialForm)
+    setSelected({})
+    setSendToWhatsapp(false)
+
+    setNotice(
+      sendToWhatsapp
+        ? 'Your request has been sent to the admin dashboard and opened in WhatsApp.'
+        : 'Your request has been sent to the admin dashboard.'
+    )
   }
 
   return (
@@ -442,6 +492,22 @@ export default function DescribeSite() {
               </div>
             )}
 
+            <label className="whatsapp-option">
+              <input
+                type="checkbox"
+                checked={sendToWhatsapp}
+                onChange={event => setSendToWhatsapp(event.target.checked)}
+              />
+
+              <span className="whatsapp-option-check">
+                {sendToWhatsapp && <LuCheck />}
+              </span>
+
+              <LuMessageCircle />
+
+              <span>Send also to WhatsApp</span>
+            </label>
+
             <div className="submission-actions">
               <button
                 type="button"
@@ -450,15 +516,6 @@ export default function DescribeSite() {
               >
                 <LuSend />
                 Direct Send
-              </button>
-
-              <button
-                type="button"
-                className="submission-button whatsapp-button"
-                onClick={handleWhatsApp}
-              >
-                <LuMessageCircle />
-                WhatsApp Us
               </button>
             </div>
 
@@ -875,11 +932,68 @@ export default function DescribeSite() {
           line-height: 1.5;
         }
 
+        .whatsapp-option {
+          display: flex;
+          align-items: center;
+          gap: 12px;
+          margin-top: 28px;
+          padding: 15px 16px;
+          border: 1px solid var(--ds-border);
+          border-radius: 11px;
+          background: var(--ds-bg);
+          color: var(--ds-card-text);
+          font-size: 14px;
+          font-weight: 600;
+          cursor: pointer;
+          user-select: none;
+          transition: border-color 180ms ease;
+        }
+
+        .whatsapp-option:hover {
+          border-color: var(--ds-gold);
+        }
+
+        .whatsapp-option input {
+          position: absolute;
+          width: 1px;
+          height: 1px;
+          opacity: 0;
+        }
+
+        .whatsapp-option-check {
+          display: grid;
+          width: 19px;
+          height: 19px;
+          flex-shrink: 0;
+          place-items: center;
+          border: 1px solid var(--ds-muted-text);
+          border-radius: 5px;
+          color: #fff;
+          font-size: 13px;
+          transition: border-color 180ms ease, background 180ms ease;
+        }
+
+        .whatsapp-option input:checked + .whatsapp-option-check {
+          border-color: var(--ds-gold);
+          background: var(--ds-gold);
+        }
+
+        .whatsapp-option input:focus-visible + .whatsapp-option-check {
+          outline: 2px solid var(--ds-gold);
+          outline-offset: 2px;
+        }
+
+        .whatsapp-option > svg {
+          flex-shrink: 0;
+          color: #168B58;
+          font-size: 18px;
+        }
+
         .submission-actions {
           display: grid;
-          grid-template-columns: repeat(2, minmax(0, 1fr));
+          grid-template-columns: 1fr;
           gap: 14px;
-          margin-top: 28px;
+          margin-top: 14px;
         }
 
         .submission-button {
@@ -910,15 +1024,6 @@ export default function DescribeSite() {
         .direct-button:hover {
           color: var(--ds-bg);
           background: var(--ds-gold);
-        }
-
-        .whatsapp-button {
-          color: #fff;
-          background: #168B58;
-        }
-
-        .whatsapp-button:hover {
-          background: #107449;
         }
 
         .submission-note {
