@@ -1,155 +1,209 @@
-# GoldRoad U1 — Terms of Service
+# GOLDROAD U1
 
-**Version:** 0.1  
-**Effective Date:** [Insert Date]
+## TERMS OF SERVICE
 
-## 1. Introduction
+**Version:** 1.0
+**Effective Date:** [INSERT DATE]
+**Last Updated:** [INSERT DATE]
 
-These Terms of Service govern access to and use of GoldRoad U1.
+### 1. INTRODUCTION
 
-GoldRoad U1 is a global remote SaaS and commercial platform currently providing freelancing and advertising functionality.
+Welcome to GoldRoad U1.
 
-These Terms establish the general rules governing users, accounts, platform use, user conduct, and access to GoldRoad U1 services.
+These Terms of Service ("Terms") govern access to and use of the GoldRoad U1 website, customer workspace and associated digital services.
 
-Service-specific conditions may apply in addition to these Terms.
+By accessing or using our platform, you agree to comply with these Terms.
 
-## 2. Eligibility
+If you do not agree with these Terms, you should discontinue using the platform.
 
-To use GoldRoad U1, an individual must:
+### 2. ABOUT GOLDROAD U1
 
-- be at least eighteen (18) years of age;
-- possess a valid National Identity Card, Passport, or Alien Identification Card;
-- maintain an active email address capable of receiving GoldRoad U1 communications; and
-- provide accurate information required for account creation or verification.
+GoldRoad U1 provides digital services intended to help individuals and businesses establish, improve and manage their digital presence and operations.
 
-Additional information may be required for particular services or transactions.
+Our services include:
 
-Tax-related information is handled through the applicable GoldRoad U1 tax-information process.
+- Domain Registration and Hosting.
+- Website Design and Hosting.
+- Graphic Design.
+- SSL Certificates.
+- Payment Microservices.
+- Document Sorting.
+- Digital Automation.
 
-## 3. Accounts and Identity
+Specific services are provided according to separately agreed project specifications and applicable contractual documents.
 
-Users must provide accurate information when creating and maintaining an account.
+### 3. ELIGIBILITY AND ACCOUNTS
 
-Users must not impersonate another person or create an account using materially false identity information.
+3.1. You must provide accurate information when creating or maintaining a GoldRoad U1 account.
 
-GoldRoad U1 may require identity verification before allowing access to particular functionality or services.
+3.2. You are responsible for maintaining the confidentiality of your account credentials.
 
-Users are responsible for maintaining reasonable control over their account credentials and must report suspected unauthorized access through the appropriate GoldRoad U1 channel.
+3.3. You must not impersonate another person or provide misleading identity information.
 
-## 4. Platform Use
+3.4. You are responsible for activities conducted through your account, except where unauthorised access results from circumstances for which GoldRoad is responsible.
 
-Users may use GoldRoad U1 only for legitimate purposes and in accordance with these Terms and applicable service-specific policies.
+3.5. You should notify GoldRoad promptly if you suspect unauthorised access to your account.
 
-Users must not:
+3.6. GoldRoad may request additional information where reasonably necessary to verify account ownership or protect platform security.
 
-- unlawfully use the platform;
-- interfere with GoldRoad U1 systems or security;
-- gain unauthorized access to accounts, systems, or data;
-- manipulate platform records or transaction systems;
-- misuse P-n, subscriptions, refunds, ratings, or eligibility mechanisms;
-- submit materially false or misleading information;
-- distribute malicious software or harmful code;
-- infringe another person's rights; or
-- otherwise materially abuse the platform.
+### 4. ACCEPTABLE USE
 
-## 5. Freelancing
+You agree not to use GoldRoad U1 to:
 
-GoldRoad U1 may facilitate connections and transactions between clients and freelancers.
+- Conduct fraudulent, deceptive or unlawful activities.
+- Attempt to access another user's account or information without permission.
+- Interfere with the security, availability or functionality of the platform.
+- Distribute malicious software or harmful content.
+- Exploit vulnerabilities or bypass access restrictions.
+- Submit false, misleading or unauthorised project information.
+- Infringe intellectual property, privacy or other legal rights.
+- Abuse communication channels or harass members of the team.
 
-Clients may define job requirements, prerequisites, freelancer level, time limits, and proposed amounts.
+GoldRoad may investigate suspected misuse and take reasonable measures to protect the platform and its users.
 
-Freelancers may negotiate price, time, and scope.
+### 5. PROJECT OFFERS AND CUSTOMER ENGAGEMENTS
 
-Accepted transaction terms may be used as the objective basis for evaluating compliance with the agreed transaction.
+5.1. Visitors may explore GoldRoad U1 and submit project enquiries or offers through the available public channels.
 
-GoldRoad U1 may review complaints using available evidence, including agreed scope, deadlines, payment, accepted transaction terms, and relevant platform records.
+5.2. Submitting a project offer does not automatically establish a service agreement.
 
-GoldRoad U1 does not guarantee freelancer competence, subjective quality, job availability, project success, revenue, or business results.
+5.3. GoldRoad may review submitted project information, request clarification and discuss proposed services, pricing and delivery expectations.
 
-Additional freelancing rules may apply.
+5.4. Individual engagements are documented through Statements of Work (SOWs) and governed by the applicable Master Services Agreement (MSA).
 
-## 6. Advertising
+5.5. Customers should review the applicable contractual documents before accepting an engagement.
 
-GoldRoad U1 may provide advertising and promotional services.
+5.6. GoldRoad reserves the right to decline project offers that fall outside its capabilities, operational capacity or acceptable use requirements.
 
-Advertising formats may include image advertisements, promotional posters, popup advertisements, timed advertisements, video advertisements, and external distribution or publishing.
+### 6. CUSTOMER WORKSPACE
 
-Advertising may be subject to eligibility, content, payment, approval, publishing, rating, and other requirements.
+6.1. The customer workspace provides access to project information and relevant account services.
 
-Advertisers are responsible for the accuracy and legality of submitted advertising content.
+6.2. Available functionality may include:
 
-GoldRoad U1 does not guarantee impressions, clicks, leads, sales, conversions, audience size, engagement, rankings, or revenue unless expressly stated otherwise.
+- Project details and development progress.
+- Project milestones and delivery updates.
+- Payment information.
+- Requests and support communications.
+- Account and security settings.
+- Project resources and delivered components.
 
-The detailed conditions governing advertising are contained in the GoldRoad U1 Advertising Terms.
+6.3. Access to specific workspace features depends on the customer's account and active engagements.
 
-## 7. P-n and Subscriptions
+6.4. Customers must not attempt to access projects, documents or information belonging to other customers.
 
-P-n is an internal GoldRoad U1 platform utility.
+6.5. Workspace information should not be redistributed or disclosed without appropriate authorisation.
 
-P-n purchases, refunds, and subscription bundles are governed by the GoldRoad U1 P-n Purchase and Subscription Policy.
+### 7. PAYMENTS AND COMMERCIAL ARRANGEMENTS
 
-Subscription bundles and custom P-n purchases are separate transaction categories.
+7.1. Payments for GoldRoad services are governed by the applicable SOW and relevant commercial terms.
 
-## 8. User Content and Intellectual Property
+7.2. Customers must fulfil payment obligations associated with accepted engagements.
 
-Users remain responsible for content they submit to GoldRoad U1 and must have the rights and permissions necessary to use that content.
+7.3. GoldRoad may restrict affected services or workspace functionality where reasonably necessary because of unresolved payment obligations, subject to applicable agreements and law.
 
-GoldRoad U1 may process submitted content to the extent reasonably necessary to operate the platform and provide applicable services.
+7.4. Any applicable refunds, cancellations or additional charges are governed by the relevant contractual documents and applicable law.
 
-Ownership of user-created content is not transferred to GoldRoad U1 merely because it is submitted through the platform, except where another applicable agreement expressly provides otherwise.
+7.5. GoldRoad does not request that customers disclose passwords, payment PINs or other sensitive authentication credentials through ordinary project communications.
 
-## 9. Platform Administration
+### 8. INTELLECTUAL PROPERTY
 
-GoldRoad U1 may review activity, complaints, submissions, transactions, and account behavior for the purpose of operating and protecting the platform.
+8.1. GoldRoad U1's website, branding, original interface designs, platform components and other proprietary materials remain the property of their respective owners.
 
-Where appropriate, GoldRoad U1 may issue warnings, restrict functionality, deduct applicable P-n, suspend accounts, remove privileges, or terminate access.
+8.2. Customers may not reproduce, distribute, modify or commercially exploit GoldRoad-owned materials without appropriate permission.
 
-Temporary restrictions may be applied while a matter is being reviewed.
+8.3. Ownership and permitted use of project-specific deliverables are determined by the applicable SOW and MSA.
 
-## 10. Third-Party Services
+8.4. Third-party software, services and materials remain subject to their respective licences and terms.
 
-GoldRoad U1 may use third-party services for payment processing, hosting, infrastructure, media, communications, advertising distribution, authentication, or other functionality.
+### 9. THIRD-PARTY SERVICES
 
-Third-party services may have their own terms, limitations, availability, and requirements.
+9.1. GoldRoad may integrate or rely on external services, platforms, APIs and infrastructure providers.
 
-## 11. Platform Availability and Local Data
+9.2. These services may have independent terms, privacy policies, availability conditions and charges.
 
-GoldRoad U1 may make selected application functionality and previously available information accessible through locally stored data.
+9.3. GoldRoad does not control the independent operations of third-party providers.
 
-Locally stored information may become outdated.
+9.4. Users may be required to comply with relevant third-party terms when accessing integrated services.
 
-Server-side GoldRoad U1 records remain authoritative for transactions, P-n, payments, account state, contractual obligations, and other information requiring current authority.
+### 10. PLATFORM AVAILABILITY
 
-## 12. Suspension and Termination
+10.1. GoldRoad will make reasonable efforts to maintain the availability and functionality of its platform.
 
-GoldRoad U1 may suspend or terminate access where permitted by these Terms or applicable service rules.
+10.2. Temporary interruptions may occur because of maintenance, infrastructure issues, security incidents or external service failures.
 
-Grounds may include serious or repeated violations, platform abuse, security concerns, payment or P-n misuse, unlawful activity, or materially misleading account information.
+10.3. GoldRoad may modify, update or discontinue platform features where reasonably necessary for operational, technical or security reasons.
 
-Suspension or termination does not automatically erase historical records that GoldRoad U1 is entitled or required to retain.
+10.4. GoldRoad will make reasonable efforts to communicate material interruptions or changes affecting customers.
 
-## 13. Complaints and Support
+### 11. ACCOUNT RESTRICTIONS AND TERMINATION
 
-Users may submit complaints, refund-related concerns, account issues, abuse reports, or other support requests through designated GoldRoad U1 channels.
+11.1. GoldRoad may restrict, suspend or terminate access to an account where reasonably necessary because of:
 
-GoldRoad U1 may review relevant platform and transaction records when handling a complaint.
+- Serious violations of these Terms.
+- Suspected fraudulent or unlawful activity.
+- Security threats or unauthorised access.
+- Abuse of the platform.
+- Legal or regulatory requirements.
 
-## 14. Changes to the Platform
+11.2. Where reasonably possible, GoldRoad will notify the affected customer and explain the reason for the restriction.
 
-GoldRoad U1 may modify, add, restrict, suspend, or discontinue platform functionality as the service evolves.
+11.3. Account suspension does not automatically cancel an existing service engagement.
 
-## 15. Changes to These Terms
+11.4. Outstanding project obligations, payments and deliverables remain governed by the applicable SOW and MSA.
 
-GoldRoad U1 may update these Terms from time to time.
+11.5. Customers may request account closure through the available account or support channels, subject to outstanding contractual obligations and applicable record-retention requirements.
 
-Where appropriate, users may be notified of material changes through available platform or communication channels.
+### 12. PRIVACY AND DATA PROTECTION
 
-## 16. Contact
+GoldRoad handles personal information in accordance with its Privacy Policy and applicable data protection laws.
 
-Questions concerning these Terms may be submitted through the designated GoldRoad U1 contact and support channels.
+By using the platform, you acknowledge that certain information may be processed as necessary to provide account functionality, manage engagements, communicate with customers, maintain security and fulfil legal obligations.
+
+Please consult the GoldRoad U1 Privacy Policy for further information.
+
+### 13. DISCLAIMERS
+
+13.1. The platform is provided subject to its available functionality and operational limitations.
+
+13.2. GoldRoad does not guarantee uninterrupted access or that every feature will always operate without errors.
+
+13.3. Information presented on the public website is general information about GoldRoad's services and does not constitute a confirmed project offer or service agreement.
+
+13.4. Nothing in these Terms excludes rights or responsibilities that cannot legally be excluded.
+
+### 14. LIMITATION OF LIABILITY
+
+GoldRoad remains responsible for its own obligations under applicable agreements and laws.
+
+To the extent permitted by law, GoldRoad will not be responsible for indirect losses arising solely from the use or temporary unavailability of the platform.
+
+Nothing in these Terms excludes liability that cannot lawfully be limited or excluded.
+
+### 15. CHANGES TO THESE TERMS
+
+GoldRoad may update these Terms as its platform, services and operations develop.
+
+Material changes will be communicated through appropriate channels.
+
+The latest published version will identify its effective date and version number.
+
+Changes to these Terms do not automatically modify existing project agreements unless agreed by the Parties or otherwise permitted by applicable law.
+
+### 16. GOVERNING LAW
+
+These Terms are governed by the laws of [INSERT JURISDICTION], subject to applicable mandatory legal requirements.
+
+Disputes should first be addressed through reasonable communication between the affected parties. Where necessary, either party may pursue remedies available under applicable law.
+
+### 17. CONTACT
+
+For questions, concerns or requests relating to these Terms, contact GoldRoad U1 through its official communication channels.
+
+**Official Website:** [https://goldroadu1.co.ke](https://goldroadu1.co.ke)
+**Email:** [info.tech\@goldroadu1.co.ke]
 
 ---
 
-***GoldRoad U1***
-
-***Terms of Service***
+**GOLDROAD U1**
+*Your Digital Presence, Built Right!*
