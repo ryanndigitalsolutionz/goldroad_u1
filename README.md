@@ -1,237 +1,245 @@
-# GoldRoad U1 — Customer Dashboard
+# GoldRoad U1 — Admin Workspace
 
-## 1. Purpose
+## Overview
 
-The Customer Dashboard is the customer's personal workspace within GoldRoad U1.
+The Admin Workspace is the internal operational control centre for GoldRoad U1. It allows administrators to manage customers, oversee projects, monitor payments, handle support requests, coordinate the team, and configure platform operations.
 
-It allows customers to monitor website development, review agreed requirements, track payments, communicate with the team and manage their existing websites.
+The admin experience is separate from the customer workspace.
 
-The dashboard becomes available after customer registration and satisfaction of the agreed workspace activation requirements.
+## 1. Overview
+**Suggested page:** `Overview.jsx`
 
-## 2. Dashboard Navigation
+The main admin dashboard.
 
-The proposed sidebar navigation:
+Features:
+- Total customers
+- New registrations
+- Active projects
+- Projects awaiting review or approval
+- Projects in development
+- Outstanding payments
+- Recent transactions
+- Pending customer requests
+- Recent team activity
+- Items requiring administrative attention
 
-1. **Overview** — Project summary and important updates.
-2. **My Projects** — Project details, requirements and development progress.
-3. **My Website** — Website information, pages, features and management.
-4. **Payments** — Payment plans, upcoming instalments, outstanding balances and receipts.
-5. **Requests & Support** — Revision requests, additional services, emergency requests and customer communication.
-6. **Account Settings** — Personal information, account preferences and security.
+## 2. Customers
+**Suggested page:** `Customers.jsx`
 
-```chart
-GOLDROAD U1                         Notifications  Account
+A central directory for customer account management.
 
-Good afternoon, Customer!
+Features:
+- Customer directory
+- Customer profiles and contact information
+- Customer project history
+- Payment history
+- Customer requests and conversations
+- Account status
+- Account access management
 
-YOUR WEBSITE
-┌──────────────────────────────────────────────┐
-│  My Business Website                         │
-│                                              │
-│  Status: IN DEVELOPMENT                      │
-│                                              │
-│  Your project is currently being developed.  │
-│  Next milestone: Website Design Review       │
-│                                              │
-│  [View Project]                              │
-└──────────────────────────────────────────────┘
+Each customer profile should provide access to their associated projects, payments, and support history.
 
-PROJECT PROGRESS
-  ✓ Project confirmed
-  ✓ Initial payment received
-  ✓ Planning completed
-  ● Development in progress
-  ○ Testing
-  ○ Deployment
+## 3. Projects
+**Suggested page:** `Projects.jsx`
 
-PAYMENT OVERVIEW
-┌───────────────────┐  ┌────────────────────┐
-│ Amount Paid       │  │ Outstanding        │
-│ KES XX,XXX        │  │ KES XX,XXX         │
-└───────────────────┘  └────────────────────┘
+The central project management area.
 
-NEXT PAYMENT
-Due: [Agreed date]
-Amount: KES XX,XXX
+Features:
+- Submitted project offers
+- Projects awaiting assessment
+- Projects awaiting customer agreement
+- Active projects
+- Project specifications
+- Assigned services
+- Project milestones and deadlines
+- Project progress
+- Assigned team members
+- Completed projects
+- Cancelled projects
 
-RECENT ACTIVITY
-- Project planning completed.
-- Development started.
-- Your team updated the project.
+Administrative actions:
+- Review project submissions
+- Configure project specifications
+- Set project fees and payment arrangements
+- Prepare and issue Statements of Work (SOWs)
+- Update milestones and progress
+- Assign team members
+- Mark projects as completed
 
-NEED HELP?
-[Contact Customer Care]
-```
+## 4. Payments
+**Suggested page:** `Payments.jsx`
 
-## 3. Overview
+Financial monitoring and payment administration.
 
-The first page customers see after signing in.
+Features:
+- Total revenue received
+- Outstanding balances
+- Upcoming milestone payments
+- Payment records and transaction references
+- Refund requests
+- Payment status by project
+- Annual maintenance payments
+- Transaction history
 
-Display:
+Payment tracking must reflect the payment arrangement agreed upon in each project's SOW.
 
-- Welcome message.
-- Active project name and reference ID.
-- Project status.
-- Development progress.
-- Current milestone.
-- Expected delivery date.
-- Upcoming payment, if applicable.
-- Recent team updates.
-- Pending customer actions.
+## 5. Requests & Support
+**Suggested page:** `RequestsSupport.jsx`
 
-The most important information should be immediately visible without navigating elsewhere.
+A central inbox for customer-submitted requests.
 
-## 4. My Projects
+Request categories:
+- Emergency assistance
+- Website maintenance
+- Revision requests
+- General enquiries
+- Technical support
+- Additional project requests
 
-Displays the customer's projects and their respective states.
+Administrative actions:
+- Review incoming requests
+- Assign requests to team members
+- Respond to customers
+- Update request status
+- Track resolution progress
+- Close completed requests
 
-Each project should contain:
+## 6. Team Management
+**Suggested page:** `TeamManagement.jsx`
 
-- Project description.
-- Approved website requirements.
-- Agreed deliverables.
-- Assigned services.
-- Project start and expected completion dates.
-- Current status.
-- Development milestones.
+Internal team coordination and management.
 
-### Project Progress
+Features:
+- Team member directory
+- Team member profiles
+- Project assignments
+- Task assignments
+- Workload monitoring
+- Task progress tracking
+- Team permissions
 
-Use a visual timeline:
+## 7. Services
+**Suggested page:** `Services.jsx`
 
-1. Project Description
-2. Assessment
-3. Agreement
-4. Initial Payment
-5. Design
-6. Development
-7. Testing & Quality Assurance
-8. Customer Review
-9. Final Delivery
+Management of GoldRoad U1's service catalogue.
 
-Customers should be able to view milestone descriptions, completed activities, current activities and upcoming actions.
+The seven official services:
 
-Only approved project requirements should be presented as committed deliverables.
+1. Domain Registration/Hosting
+2. Website Design/Hosting
+3. Graphic Design
+4. SSL Certificates
+5. Payment Microservices
+6. Document Sorting
+7. Digital Automation
 
-## 5. My Website
+Features:
+- View available services
+- Manage service descriptions
+- Manage service availability
+- Configure service-specific requirements
+- Maintain service catalogue information
 
-Displays information about the customer's website.
+## 8. Administration
+**Suggested page:** `Administration.jsx`
 
-Include:
+Platform-wide administrative configuration.
 
-- Website address.
-- Website pages and features.
-- Domain information.
-- Hosting status.
-- SSL status.
-- Website availability.
-- Maintenance information.
+Features:
+- Admin accounts
+- Administrative permissions
+- Project configuration
+- Payment configuration
+- Notification settings
+- Platform settings
+- Activity logs
+- Audit records
 
-Customers with completed websites should be able to monitor their existing digital presence rather than only seeing development progress.
+## 9. Admin Account
+**Suggested page:** `AdminAccount.jsx`
 
-## 6. Payments
+Personal account management for administrators.
 
-Provide a central payment and billing interface.
-
-Display:
-
-- Total agreed project cost.
-- Amount paid.
-- Outstanding balance.
-- Upcoming payment milestones.
-- Payment due dates.
-- Transaction history.
-- Payment receipts.
-
-## 7. Requests & Support
-
-Allow customers to communicate with GoldRoad U1.
-
-Available request types:
-
-- Website revisions.
-- Emergency assistance.
-- Additional services.
-- Maintenance requests.
-- General enquiries.
-
-Requests should have identifiable references and statuses so customers can follow their progress.
-
-Real-time communication can be introduced later.
-
-## 8. Account Settings
-
-Customers should be able to manage:
-
-- Personal information.
-- Email address.
-- Password.
-- Contact information.
-- Account security.
-- Notification preferences.
-
-## 9. Dashboard Adaptability
-
-The dashboard must accommodate two primary customer situations.
-
-### A. Website Under Development
-
-Prioritise:
-
-- Project progress.
-- Milestones.
-- Approved requirements.
-- Pending approvals.
-- Team updates.
-- Payment schedules.
-
-### B. Existing Website
-
-Prioritise:
-
-- Website availability.
-- Domain and hosting.
-- SSL status.
-- Maintenance.
-- Renewal dates.
-- Support requests.
-- Additional services.
-
-The dashboard should adapt its overview to the customer's current relationship with GoldRoad U1.
-
-## 10. Design Principles
-
-- Maintain GoldRoad U1's dark/light theme support.
-- Use the official brand typography and colour palette.
-- Keep navigation simple and consistent.
-- Prioritise important information.
-- Use clear project statuses and visual progress indicators.
-- Avoid unnecessary analytics and decorative statistics.
-- Make customer actions easy to identify.
-- Ensure responsive layouts across desktop and mobile.
-
-## 11. Backend Considerations
-
-The dashboard will eventually consume data from:
-
-- Customer accounts.
-- Projects.
-- Project requirements.
-- Development milestones.
-- Tasks and activities.
-- Agreements.
-- Payment plans.
-- Transactions.
-- Customer requests.
-- Websites and domains.
-- Maintenance schedules.
-
-Project status, payment status and website status must remain separate.
-
-The dashboard should display actual recorded progress rather than fabricated percentages or manually assumed payment states.
+Features:
+- Personal information
+- Contact information
+- Account security
+- Password management
+- Notification preferences
+- Sign out
 
 ---
 
-**GoldRoad U1**
+## Suggested Folder Structure
 
-*Your Digital Presence, Built Right!*
+```text
+admin/
+├── components/
+│   ├── Sidebar.jsx
+│   ├── Navbar.jsx
+│   ├── AdminLayout.jsx
+│   └── ...
+│
+├── features/
+│   ├── overview/
+│   │   └── Overview.jsx
+│   ├── customers/
+│   │   ├── Customers.jsx
+│   │   └── ...
+│   ├── projects/
+│   │   ├── Projects.jsx
+│   │   └── ...
+│   ├── payments/
+│   │   ├── Payments.jsx
+│   │   └── ...
+│   ├── requests-support/
+│   │   ├── RequestsSupport.jsx
+│   │   └── ...
+│   ├── team-management/
+│   │   ├── TeamManagement.jsx
+│   │   └── ...
+│   ├── services/
+│   │   ├── Services.jsx
+│   │   └── ...
+│   ├── administration/
+│   │   ├── Administration.jsx
+│   │   └── ...
+│   └── account/
+│       ├── AdminAccount.jsx
+│       └── ...
+│
+└── routes/
+    ├── admin.jsx
+    ├── admin.index.jsx
+    ├── admin.customers.jsx
+    ├── admin.projects.jsx
+    ├── admin.payments.jsx
+    ├── admin.requests.jsx
+    ├── admin.team.jsx
+    ├── admin.services.jsx
+    ├── admin.administration.jsx
+    └── admin.account.jsx
+```
+
+## Navigation Order
+
+1. Overview
+2. Customers
+3. Projects
+4. Payments
+5. Requests & Support
+6. Team Management
+7. Services
+8. Administration
+9. Admin Account
+
+## Development Notes
+
+- The admin workspace must remain separate from the customer workspace.
+- Reusable interface elements belong in `components/`.
+- Actual admin pages and their supporting components belong in `features/`.
+- Route definitions belong in `routes/`.
+- Admin permissions must determine which administrative actions each account can perform.
+- Customer-facing information should remain consistent between the customer and admin workspaces.
+- Backend integrations will replace illustrative/mock data as the relevant services become available.
+- Do not expose administrative controls or internal records to customer accounts.
