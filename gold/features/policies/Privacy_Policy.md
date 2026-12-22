@@ -1,276 +1,237 @@
-# GoldRoad U1 — Privacy Policy
+# GOLDROAD U1
+## PRIVACY POLICY
 
-**Version:** 0.1  
-**Effective Date:** [Insert Date]
+**Version:** 1.0  
+**Effective Date:** [INSERT DATE]  
+**Last Updated:** [INSERT DATE]
 
-## 1. Introduction
+### 1. INTRODUCTION
 
-This Privacy Policy explains how GoldRoad U1 collects, uses, stores, and protects personal information when users access or use GoldRoad U1 and its related services.
+GoldRoad U1 ("GoldRoad", "we", "us" or "our") respects the privacy of individuals who visit our website, create customer accounts, submit project offers or engage our services.
 
-GoldRoad U1 is designed to provide a unified account identity across its platform and related tools.
+This Privacy Policy explains how we collect, use, store, disclose and protect personal information when you interact with GoldRoad U1.
 
-The information collected is limited to what GoldRoad U1 reasonably requires to provide its services, maintain accounts, process transactions, support users, protect the platform, and operate connected GoldRoad U1 services.
+We aim to handle personal information responsibly, transparently and in accordance with applicable data protection laws, including Kenya's Data Protection Act, 2019.
 
-## 2. Information We Collect
+By using our website or services, you acknowledge that your information may be handled as described in this Policy.
 
-### 2.1 Account Information
+### 2. INFORMATION WE COLLECT
 
-When creating or using a GoldRoad U1 account, GoldRoad U1 may collect:
+Depending on how you interact with GoldRoad, we may collect the following categories of information.
 
-- email address;
-- phone number;
-- profile information; and
-- the information necessary to create and maintain the user's GoldRoad U1 account.
+**2.1. Personal and Account Information**
 
-### 2.2 U1 ID
+- Full name.
+- Email address.
+- Account credentials and authentication information.
+- Business or organisation name, where applicable.
+- Other information voluntarily provided through your account.
 
-GoldRoad U1 assigns an individual account a unique **U1 ID**.
+**2.2. Project Information**
 
-The U1 ID is used to identify and synchronize the user's account across applicable GoldRoad U1 services and tools.
+When you submit a project offer or commission our services, we may collect:
 
-Where related GoldRoad U1 tools are connected to the user's account, the U1 ID may be used to associate the user's account and permitted information across those services.
+- Project titles and descriptions.
+- Project specifications and requirements.
+- Business information.
+- Website addresses and domain information.
+- Design references and supplied materials.
+- Project files, documents and other relevant resources.
+- Communication and approval records.
 
-A U1 ID does not by itself disclose the user's identity to other users.
+**2.3. Payment Information**
 
-### 2.3 Identity Verification Information
+We may collect payment-related information necessary to manage transactions, including:
 
-GoldRoad U1 may collect additional identity information where account eligibility, service access, security, or another legitimate platform requirement requires verification.
+- Payment amounts and transaction references.
+- Payment status and history.
+- Invoices and receipts.
+- Relevant billing information.
 
-This may include information from an accepted identity document or other verification information requested by GoldRoad U1.
+Payments may be processed through external payment providers. We do not intentionally collect or store customers' sensitive payment authentication credentials, such as M-Pesa PINs.
 
-### 2.4 Transaction Information
+**2.4. Technical and Usage Information**
 
-When users purchase P-n, subscriptions, advertising services, or other applicable services, GoldRoad U1 may record information concerning the transaction, including:
+When you access our website or customer workspace, certain technical information may be collected, including:
 
-- transaction identifiers;
-- purchased services or bundles;
-- amounts;
-- currency;
-- P-n activity;
-- transaction status;
-- refund activity; and
-- relevant dates and timestamps.
+- IP addresses.
+- Browser and device information.
+- Operating system information.
+- Access logs and timestamps.
+- Website interaction and diagnostic information.
+- Security-related events.
 
-Payment processing may be performed through third-party payment providers.
+**2.5. Communications**
 
-GoldRoad U1 maintains its own transaction records for transactions conducted through its platform.
+We may retain information exchanged through customer support, project discussions, email and other official communication channels.
 
-### 2.5 Service and Usage Information
+### 3. HOW WE USE YOUR INFORMATION
 
-GoldRoad U1 may collect information generated through the use of its services, including information concerning:
+GoldRoad uses personal information for legitimate business and operational purposes, including:
 
-- services requested or used;
-- advertising activity;
-- freelancing activity;
-- account activity;
-- platform interactions;
-- support requests; and
-- security or enforcement events.
+- Creating and managing customer accounts.
+- Reviewing project offers and service enquiries.
+- Preparing Statements of Work.
+- Communicating with customers.
+- Coordinating project development and maintenance.
+- Tracking milestones and delivery progress.
+- Managing payments, invoices and receipts.
+- Providing customer support.
+- Maintaining platform security.
+- Detecting fraudulent or unauthorised activities.
+- Meeting applicable legal, accounting and regulatory obligations.
 
-### 2.6 Device and Technical Information
+We do not intend to collect information unrelated to these purposes.
 
-GoldRoad U1 may process technical information reasonably necessary to operate, secure, and maintain the platform.
+### 4. PROJECT MATERIALS AND CUSTOMER INFORMATION
 
-This may include information such as:
+4.1. Customers may provide GoldRoad with documents, website content, business information, credentials, design materials and other resources necessary for their projects.
 
-- device or browser information;
-- IP address;
-- network information;
-- session information;
-- timestamps;
-- diagnostic information; and
-- security-related information.
+4.2. We use these materials only as reasonably necessary to perform the agreed services and fulfil our contractual responsibilities.
 
-The exact information collected depends on the functionality being used.
+4.3. Access to project information is restricted to authorised individuals who require it for their assigned responsibilities.
 
-## 3. How We Use Information
+4.4. Customers should not submit sensitive personal information unless it is genuinely necessary for the agreed service.
 
-GoldRoad U1 may use personal information to:
+4.5. Where a project requires GoldRoad to process personal information on behalf of a customer, the relevant processing responsibilities may be established through additional contractual arrangements.
 
-- create and maintain user accounts;
-- provide GoldRoad U1 services;
-- assign and maintain U1 IDs;
-- synchronize permitted account information across connected GoldRoad U1 services;
-- process purchases and transactions;
-- administer P-n and subscriptions;
-- provide advertising and freelancing functionality;
-- communicate with users;
-- respond to support requests;
-- verify accounts and identities where required;
-- protect the platform and users;
-- detect and investigate misuse or suspicious activity;
-- maintain transaction and operational records;
-- improve the reliability and functionality of GoldRoad U1; and
-- comply with applicable legal or regulatory requirements.
+### 5. HOW WE SHARE INFORMATION
 
-## 4. Account Synchronization
+GoldRoad does not sell customers' personal information.
 
-GoldRoad U1 may use the U1 ID as a common account identifier across GoldRoad U1 services.
+We may share relevant information with:
 
-This allows a user to maintain a consistent account identity where multiple GoldRoad U1 tools are connected.
+**5.1. Team Members and Authorised Personnel**
 
-Connected services will receive only the information reasonably necessary for the functionality being provided.
+Information may be accessed by authorised members of the GoldRoad team where necessary to perform their responsibilities.
 
-A user's information is not automatically shared with every GoldRoad U1 service merely because both services are owned or operated under GoldRoad U1.
+**5.2. Technology and Infrastructure Providers**
 
-## 5. O.M.L.I and Sage-Guide
+We may rely on external providers for:
 
-O.M.L.I and Sage-Guide may operate as separate GoldRoad U1 tools or applications where made available.
+- Website hosting and deployment.
+- Domain management.
+- Email services.
+- Cloud infrastructure.
+- Database services.
+- Authentication.
+- Communications.
+- Security and technical monitoring.
 
-Where a user connects such a service to their GoldRoad U1 account, GoldRoad U1 may use the user's U1 ID and other permitted account information to provide account synchronization and related functionality.
+**5.3. Payment Providers**
 
-The information shared with a connected service depends on the functionality that service provides.
+Relevant payment information may be shared with payment processors to facilitate transactions, confirm payments and manage refunds.
 
-## 6. P-n and Subscription Information
+**5.4. Legal and Regulatory Authorities**
 
-GoldRoad U1 records information necessary to administer P-n purchases, P-n usage, subscriptions, and related transactions.
+Information may be disclosed where required by applicable law, a valid legal request or a competent authority.
 
-P-n transaction information may be associated with the user's U1 ID so that GoldRoad U1 can maintain the user's applicable balance, transaction history, service usage, and refund records.
+We seek to limit disclosures to information reasonably necessary for the relevant purpose.
 
-Specific rules governing P-n purchases and subscriptions are described in the GoldRoad U1 P-n Purchase and Subscription Policy.
+### 6. INTERNATIONAL DATA PROCESSING
 
-## 7. Advertising and Freelancing Information
+Some technology providers used by GoldRoad may store or process information outside Kenya.
 
-Information submitted or generated through GoldRoad U1 advertising and freelancing services may be processed to provide those services.
+Where personal information is transferred internationally, GoldRoad will take appropriate steps to ensure that applicable data protection requirements and safeguards are respected.
 
-This may include information relating to:
+The location of a service provider's infrastructure may depend on the provider and the services being used.
 
-- advertising submissions;
-- advertising campaigns;
-- freelance jobs;
-- proposals;
-- accepted transaction terms;
-- communications concerning a service; and
-- transaction or service status.
+### 7. DATA STORAGE AND RETENTION
 
-Users remain responsible for information and content they submit through the platform.
+7.1. GoldRoad retains personal information only for as long as reasonably necessary for the purposes for which it was collected, subject to applicable legal obligations.
 
-## 8. Communications
+7.2. Account information may be retained while an account remains active.
 
-GoldRoad U1 may use the user's email address, phone number, or other permitted communication channels to provide:
+7.3. Project records, contractual documents, payment records and relevant communications may be retained for legitimate business, accounting, security or dispute-resolution purposes.
 
-- account communications;
-- service updates;
-- transaction notifications;
-- security notifications;
-- support responses;
-- important changes to GoldRoad U1 services or policies; and
-- other communications necessary to operate the platform.
+7.4. Information that is no longer required will be securely deleted, anonymised or otherwise disposed of where appropriate.
 
-## 9. Information Sharing
+7.5. Certain records may need to be retained even after a customer closes their account.
 
-GoldRoad U1 may share personal information where reasonably necessary to provide services or operate the platform.
+### 8. ACCOUNT DELETION
 
-Recipients may include:
+8.1. Customers may request deletion of their GoldRoad U1 accounts.
 
-- payment providers;
-- hosting and infrastructure providers;
-- communications providers;
-- media or content-processing providers;
-- advertising or publishing providers;
-- authentication or identity-verification providers;
-- security and technical service providers; and
-- other service providers acting on behalf of GoldRoad U1.
+8.2. Account deletion may affect access to the customer workspace and its associated features.
 
-GoldRoad U1 does not sell a user's personal information merely because the information is processed by a service provider.
+8.3. Where an account has an ongoing development or maintenance engagement, deletion may result in the suspension of the affected engagement because the workspace and its communication facilities are no longer available.
 
-## 10. Connected GoldRoad U1 Services
+8.4. GoldRoad will coordinate applicable project handover arrangements, including providing completed project source code and resources where required by the relevant agreement.
 
-Where a user chooses to use a connected GoldRoad U1 service, information may be shared between applicable GoldRoad U1 systems as necessary to provide the requested functionality.
+8.5. Account deletion does not automatically erase contractual, payment or other records that GoldRoad is legally required or otherwise permitted to retain.
 
-Such sharing remains subject to this Privacy Policy and the applicable service terms.
+8.6. Requests relating to personal information may be submitted through our official email address.
 
-## 11. Data Retention
+### 9. DATA SECURITY
 
-GoldRoad U1 may retain personal information for as long as reasonably necessary for the purposes described in this Privacy Policy.
+GoldRoad takes reasonable technical and organisational measures to protect personal information against:
 
-Retention periods may depend on the type of information and its purpose, including:
+- Unauthorised access.
+- Accidental disclosure.
+- Loss or destruction.
+- Unauthorised alteration.
+- Misuse or unlawful processing.
 
-- account administration;
-- transaction records;
-- security records;
-- support history;
-- contractual relationships; and
-- operational or legal requirements.
+These measures may include access restrictions, authentication controls, secure communications, appropriate storage practices and other safeguards.
 
-Different categories of information may therefore be retained for different periods.
+However, no internet-based system or electronic storage method can be guaranteed to be completely secure.
 
-## 12. Data Security
+Where a personal data breach occurs, GoldRoad will respond in accordance with applicable legal requirements.
 
-GoldRoad U1 uses reasonable technical, organizational, and administrative measures intended to protect personal information against unauthorized access, loss, misuse, alteration, or disclosure.
+### 10. YOUR DATA PROTECTION RIGHTS
 
-No information system can be guaranteed to be completely secure.
+Subject to applicable law, individuals may have the right to:
 
-Users are also responsible for maintaining reasonable security over their account credentials and devices.
+- Be informed about how their personal information is used.
+- Request access to their personal information.
+- Request correction of inaccurate or misleading information.
+- Object to certain forms of processing.
+- Request deletion of personal information where legally applicable.
+- Exercise other rights available under applicable data protection legislation.
 
-## 13. Local Storage and Offline Functionality
+Requests may be submitted to GoldRoad using the contact details provided below.
 
-GoldRoad U1 may store selected information locally on a user's device to support functionality such as preferences, previously available content, saved items, drafts, or offline access.
+We may request reasonable information to verify the identity or authority of the person making a request.
 
-Local storage may use browser or application technologies such as cookies, session storage, IndexedDB, or the Cache API where implemented.
+### 11. COOKIES AND SIMILAR TECHNOLOGIES
 
-Locally stored information may become outdated.
+GoldRoad's website may use cookies or similar technologies to support website functionality, maintain sessions, remember preferences and improve security.
 
-Server-side GoldRoad U1 records remain authoritative for account information, transactions, P-n, payments, and other information requiring current platform authority.
+Where analytics or other optional tracking technologies are introduced, their use will be handled in accordance with applicable consent and privacy requirements.
 
-Additional details concerning cookies, sessions, and local storage are provided in the GoldRoad U1 Cookies, Sessions & Local Storage Policy.
+Users may manage cookies through their browser settings, although disabling certain cookies may affect website functionality.
 
-## 14. User Rights and Choices
+### 12. THIRD-PARTY WEBSITES
 
-Users may contact GoldRoad U1 concerning their personal information, account information, or applicable privacy rights.
+Our website or services may contain links to external websites and platforms.
 
-Depending on the user's circumstances and applicable requirements, GoldRoad U1 may provide mechanisms to:
+These external services operate independently and may have their own privacy policies and data-handling practices.
 
-- access account information;
-- correct inaccurate information;
-- request deletion where applicable;
-- manage account information; or
-- raise concerns regarding the processing of personal information.
+GoldRoad is not responsible for the independent privacy practices of external providers.
 
-Some information may need to be retained where GoldRoad U1 has a legitimate operational, security, contractual, or other applicable reason to retain it.
+Customers should review the relevant privacy policies when using those services.
 
-## 15. Account Closure
+### 13. CHANGES TO THIS POLICY
 
-Where a user closes or terminates a GoldRoad U1 account, GoldRoad U1 may deactivate the account while retaining certain information as reasonably necessary for transaction history, security, dispute resolution, operational continuity, or other applicable purposes.
+GoldRoad may update this Privacy Policy as its services, technology and operations develop.
 
-Account closure does not automatically erase historical transaction records.
+Material changes will be communicated through appropriate channels.
 
-## 16. Third-Party Services
+The latest published version will display its effective date and version number.
 
-GoldRoad U1 may use third-party services to operate portions of the platform.
+### 14. CONTACT AND PRIVACY REQUESTS
 
-Third parties may process information in accordance with their own privacy policies and applicable agreements.
+For privacy-related enquiries, access requests, correction requests, deletion requests or other data protection concerns, contact:
 
-GoldRoad U1 may change or replace third-party providers as its services evolve.
+**GoldRoad U1**
 
-## 17. International Processing
+**Email:** info.tech@goldroadu1.co.ke
 
-GoldRoad U1 may use service providers or infrastructure located in jurisdictions other than the user's location.
+**Website:** https://goldroadu1.co.ke
 
-Where personal information is processed across jurisdictions, GoldRoad U1 will apply the safeguards and requirements applicable to the relevant processing.
-
-## 18. Children
-
-GoldRoad U1 is intended for users who satisfy the minimum eligibility requirements established in the GoldRoad U1 Terms of Service.
-
-GoldRoad U1 does not intentionally design ordinary account access for individuals who do not meet those requirements.
-
-## 19. Changes to This Privacy Policy
-
-GoldRoad U1 may update this Privacy Policy as its services, technology, and data practices evolve.
-
-Where appropriate, GoldRoad U1 may provide notice of material changes through available platform or communication channels.
-
-The effective date shown at the beginning of this Privacy Policy identifies the current version.
-
-## 20. Contact
-
-Questions, requests, or concerns concerning privacy or personal information may be submitted through the designated GoldRoad U1 privacy or support contact channels.
-
-The applicable contact information will be made available through the GoldRoad U1 platform.
+We will review requests and respond in accordance with applicable legal requirements.
 
 ---
 
-***GoldRoad U1***
-
-***Privacy Policy***
+**GOLDROAD U1**  
+*Your Digital Presence, Built Right!*
