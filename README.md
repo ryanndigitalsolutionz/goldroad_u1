@@ -7,7 +7,6 @@ The Admin Workspace is the internal operational control centre for GoldRoad U1. 
 The admin experience is separate from the customer workspace.
 
 ## 1. Overview
-**Suggested page:** `Overview.jsx`
 
 The main admin dashboard.
 
@@ -24,7 +23,6 @@ Features:
 - Items requiring administrative attention
 
 ## 2. Customers
-**Suggested page:** `Customers.jsx`
 
 A central directory for customer account management.
 
@@ -40,7 +38,6 @@ Features:
 Each customer profile should provide access to their associated projects, payments, and support history.
 
 ## 3. Projects
-**Suggested page:** `Projects.jsx`
 
 The central project management area.
 
@@ -67,7 +64,6 @@ Administrative actions:
 - Mark projects as completed
 
 ## 4. Payments
-**Suggested page:** `Payments.jsx`
 
 Financial monitoring and payment administration.
 
@@ -84,7 +80,6 @@ Features:
 Payment tracking must reflect the payment arrangement agreed upon in each project's SOW.
 
 ## 5. Requests & Support
-**Suggested page:** `RequestsSupport.jsx`
 
 A central inbox for customer-submitted requests.
 
@@ -105,7 +100,6 @@ Administrative actions:
 - Close completed requests
 
 ## 6. Team Management
-**Suggested page:** `TeamManagement.jsx`
 
 Internal team coordination and management.
 
@@ -119,7 +113,6 @@ Features:
 - Team permissions
 
 ## 7. Services
-**Suggested page:** `Services.jsx`
 
 Management of GoldRoad U1's service catalogue.
 
@@ -141,7 +134,6 @@ Features:
 - Maintain service catalogue information
 
 ## 8. Administration
-**Suggested page:** `Administration.jsx`
 
 Platform-wide administrative configuration.
 
@@ -156,7 +148,6 @@ Features:
 - Audit records
 
 ## 9. Admin Account
-**Suggested page:** `AdminAccount.jsx`
 
 Personal account management for administrators.
 
@@ -169,57 +160,6 @@ Features:
 - Sign out
 
 ---
-
-## Suggested Folder Structure
-
-```text
-admin/
-├── components/
-│   ├── Sidebar.jsx
-│   ├── Navbar.jsx
-│   ├── AdminLayout.jsx
-│   └── ...
-│
-├── features/
-│   ├── overview/
-│   │   └── Overview.jsx
-│   ├── customers/
-│   │   ├── Customers.jsx
-│   │   └── ...
-│   ├── projects/
-│   │   ├── Projects.jsx
-│   │   └── ...
-│   ├── payments/
-│   │   ├── Payments.jsx
-│   │   └── ...
-│   ├── requests-support/
-│   │   ├── RequestsSupport.jsx
-│   │   └── ...
-│   ├── team-management/
-│   │   ├── TeamManagement.jsx
-│   │   └── ...
-│   ├── services/
-│   │   ├── Services.jsx
-│   │   └── ...
-│   ├── administration/
-│   │   ├── Administration.jsx
-│   │   └── ...
-│   └── account/
-│       ├── AdminAccount.jsx
-│       └── ...
-│
-└── routes/
-    ├── admin.jsx
-    ├── admin.index.jsx
-    ├── admin.customers.jsx
-    ├── admin.projects.jsx
-    ├── admin.payments.jsx
-    ├── admin.requests.jsx
-    ├── admin.team.jsx
-    ├── admin.services.jsx
-    ├── admin.administration.jsx
-    └── admin.account.jsx
-```
 
 ## Navigation Order
 
