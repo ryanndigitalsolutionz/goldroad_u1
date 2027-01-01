@@ -1,163 +1,188 @@
-# GoldRoad U1 — Terms & Conditions
+# GOLDROAD U1
+## TERMS & CONDITIONS
 
-**Version:** 0.1  
-**Effective Date:** [Insert Date]
+**Version:** 1.0  
+**Effective Date:** [INSERT DATE]  
+**Last Updated:** [INSERT DATE]
 
-## 1. Purpose
+### 1. INTRODUCTION
 
-These Terms & Conditions establish general conditions applicable to transactions and services provided through GoldRoad U1.
+These Terms & Conditions ("Terms") govern the commercial arrangements between GoldRoad U1 ("GoldRoad", "we", "us" or "our") and customers purchasing or commissioning our services ("Client", "you" or "your").
 
-They apply together with the GoldRoad U1 Terms of Service and any service-specific policy or agreement applicable to a transaction.
+They apply alongside the GoldRoad U1 Master Services Agreement (MSA) and the applicable Statement of Work (SOW).
 
-## 2. Transaction Terms
+The SOW establishes the specific services, specifications, pricing and payment arrangements agreed upon for each engagement.
 
-Before completing a transaction, GoldRoad U1 may present information including:
+### 2. SERVICE REQUESTS AND AGREEMENTS
 
-- the service or transaction being requested;
-- applicable price;
-- applicable P-n requirement;
-- duration or timing;
-- eligibility requirements;
-- applicable limitations; and
-- other relevant conditions.
+2.1. Customers may submit project offers or service enquiries through the GoldRoad U1 website.
 
-The information presented for the transaction may form part of its transaction record.
+2.2. Submitting an offer does not automatically establish a commercial agreement.
 
-## 3. Pricing
+2.3. GoldRoad's team will review the proposed requirements and discuss relevant specifications, pricing, timelines and other necessary arrangements with the customer.
 
-GoldRoad U1 may establish different prices or P-n requirements for different services, plans, advertising formats, or transaction types.
+2.4. Once the details have been agreed upon, GoldRoad prepares a corresponding SOW for the customer's review.
 
-GoldRoad U1 may change future pricing and service economics as the platform evolves.
+2.5. An engagement becomes binding when the SOW is accepted by the Parties.
 
-Completed transactions remain subject to the terms applicable to those transactions, including applicable refund or cancellation rules.
+2.6. Work outside the agreed specifications requires additional agreement before it is undertaken.
 
-## 4. Payment
+### 3. PRICING AND QUOTATIONS
 
-GoldRoad U1 may use third-party payment providers to process payments.
+3.1. Prices are determined according to the nature, complexity and requirements of each engagement.
 
-GoldRoad U1 may consider a transaction paid when the corresponding payment has been successfully confirmed.
+3.2. GoldRoad will communicate the agreed project fee before the customer accepts the applicable SOW.
 
-Unconfirmed payments may prevent a service from being delivered or activated.
+3.3. Unless otherwise stated, quotations apply only to the specifications and services for which they were prepared.
 
-## 5. Service Conditions
+3.4. Changes to the project scope may result in additional charges.
 
-A service may require:
+3.5. Any additional charges must be communicated and agreed upon before the corresponding additional work begins.
 
-- payment;
-- eligibility;
-- verification;
-- required information;
-- submitted materials;
-- approval;
-- technical availability; or
-- other specified conditions.
+### 4. PAYMENT ARRANGEMENTS
 
-GoldRoad U1 may delay, refuse, restrict, or suspend a service where its applicable requirements have not been satisfied.
+Payment arrangements are established individually in the applicable SOW.
 
-## 6. User Responsibilities
+For website development projects, GoldRoad's standard arrangement is:
 
-Users are responsible for:
+- **50% initial payment:** Payable before development begins.
+- **25% intermediate payment:** Payable at the agreed development milestone.
+- **25% final payment:** Payable before final handover.
 
-- reviewing applicable transaction information before purchase or submission;
-- providing accurate information;
-- providing materials required to perform a service;
-- having the necessary rights and permissions for submitted materials; and
-- complying with applicable GoldRoad U1 policies.
+For annual website maintenance, the agreed annual fee is payable upfront for the specified service period.
 
-## 7. Service-Specific Terms
+The applicable SOW identifies the actual payment amounts, due conditions and any agreed variations.
 
-Additional conditions may apply to particular services.
+Customers are responsible for fulfilling their payment obligations within the agreed timeframes.
 
-These may include:
+### 5. PAYMENT DELAYS
 
-- P-n Purchase and Subscription Policy;
-- Advertising Terms;
-- Freelancing rules;
-- MSA;
-- SOW; or
-- other applicable service documentation.
+5.1. GoldRoad may issue payment reminders where an agreed payment becomes overdue.
 
-Where a service-specific document establishes a condition specifically applicable to that service, that document governs the relevant matter.
+5.2. Where an outstanding payment remains unresolved, GoldRoad may suspend affected development or maintenance activities after providing reasonable notice.
 
-## 8. Cancellations and Refunds
+5.3. Work may resume once the payment issue has been resolved.
 
-Cancellation and refund treatment depends on the transaction type.
+5.4. Delays caused by outstanding payments may affect the original project timeline.
 
-P-n purchase refunds are governed by the P-n Purchase and Subscription Policy.
+5.5. GoldRoad will not impose arbitrary penalties or charges that were not previously agreed upon or otherwise permitted by law.
 
-Advertising refunds or cancellations are governed by the applicable Advertising Terms where provided.
+### 6. PROJECT CANCELLATION AND WITHDRAWAL
 
-Other service transactions may have their own applicable conditions.
+6.1. Customers may decline a proposed engagement before accepting its SOW without entering into that engagement.
 
-## 9. Transaction Records
+6.2. Once an SOW has been accepted, cancellation or withdrawal is governed by the applicable SOW and MSA.
 
-GoldRoad U1 may maintain records concerning transactions, including:
+6.3. Where a customer requests cancellation after development has begun, GoldRoad may account for work already completed, payments received and agreed expenses.
 
-- transaction identifiers;
-- dates and times;
-- purchased services;
-- amounts;
-- P-n activity;
-- payment status;
-- refund activity; and
-- applicable transaction conditions.
+6.4. Any applicable refund or outstanding payment will be determined according to the engagement's agreed conditions and applicable law.
 
-These records may be used to establish the status and history of a transaction.
+6.5. GoldRoad may suspend or terminate an engagement where the customer materially fails to fulfil agreed responsibilities, subject to the applicable contractual terms.
 
-## 10. Transaction History
+### 7. PROJECT DELIVERY AND HANDOVER
 
-A transaction may become superseded by a later transaction without being removed from historical records.
+7.1. GoldRoad will deliver the agreed project according to the specifications established in the SOW.
 
-Historical records may be retained to establish the chronological history and status of transactions.
+7.2. Final handover takes place subject to fulfilment of the applicable payment and delivery conditions.
 
-## 11. Service Changes
+7.3. Upon completion and fulfilment of the agreed payment obligations, GoldRoad will transfer the completed project to the customer, including the applicable source code, project resources and operational control.
 
-GoldRoad U1 may modify, replace, restrict, suspend, or discontinue services as the platform develops.
+7.4. The customer will receive the agreed deliverables and relevant access information required to operate the completed project.
 
-Existing transactions will be handled according to their applicable conditions.
+7.5. Third-party software, services, licensed components and infrastructure remain subject to their respective ownership and licensing conditions.
 
-## 12. Third-Party Services
+7.6. Any exclusions or special handover arrangements must be communicated and agreed upon in the SOW.
 
-GoldRoad U1 may rely on third-party services for aspects of payment processing, infrastructure, advertising distribution, media processing, communications, or other functionality.
+### 8. WEBSITE MAINTENANCE
 
-Third-party services may have their own conditions, pricing, availability, limitations, and requirements.
+8.1. Website development and website maintenance are separate services.
 
-## 13. Commercial Agreements
+8.2. Completion and handover of a website do not automatically establish an ongoing maintenance arrangement.
 
-Formal business relationships may additionally be governed by a Master Services Agreement, Statement of Work, order form, or another written agreement.
+8.3. GoldRoad retains maintenance access only where the customer has commissioned and agreed to maintenance services.
 
-The MSA establishes the general contractual framework for the relevant relationship.
+8.4. Annual maintenance fees are payable upfront for the agreed service period.
 
-An SOW or other applicable service document may establish the specific scope, deliverables, schedule, pricing, dependencies, acceptance requirements, and project-specific conditions.
+8.5. The maintenance scope, duration and applicable responsibilities will be documented in the relevant SOW or renewal agreement.
 
-## 14. Transaction Review
+8.6. Maintenance arrangements do not automatically transfer ownership of the customer's website or platform back to GoldRoad.
 
-GoldRoad U1 may review unusual or repeated transaction activity where reasonably necessary to protect the platform, transactions, users, or payment systems.
+### 9. CUSTOMER DEPARTURE AND DISCONNECTION
 
-Review may result in temporary restrictions, additional verification, or other measures permitted by applicable GoldRoad U1 policies.
+9.1. Customers may choose to discontinue GoldRoad's maintenance or other ongoing services.
 
-## 15. Relationship With the Terms of Service
+9.2. Where a customer decides to leave GoldRoad, the team will coordinate the appropriate project handover.
 
-These Terms & Conditions supplement the GoldRoad U1 Terms of Service.
+9.3. GoldRoad will provide the applicable project source code and resources belonging to the customer.
 
-The Terms of Service govern general platform use and user conduct.
+9.4. GoldRoad will disconnect its own operational tools, integrations and access used to manage the customer's platform, as appropriate.
 
-These Terms & Conditions govern general transaction and service conditions.
+9.5. Third-party services and accounts owned or independently subscribed to by the customer remain subject to their respective providers' conditions.
 
-Service-specific policies and formal agreements provide additional terms where applicable.
+9.6. Any outstanding contractual or payment obligations must be addressed according to the applicable agreement.
 
-## 16. Changes to These Terms & Conditions
+### 10. ACCOUNT DELETION
 
-GoldRoad U1 may update these Terms & Conditions as its services and transaction systems evolve.
+10.1. Customers may request deletion of their GoldRoad U1 accounts.
 
-Where appropriate, users may be notified of material changes through available platform or communication channels.
+10.2. Where an account has an ongoing development or maintenance engagement, deletion may result in the suspension of the affected engagement because the customer workspace and its communication facilities will no longer be available.
 
-## 17. Contact
+10.3. GoldRoad will coordinate the appropriate handover of completed project work and source code where applicable.
 
-Questions concerning these Terms & Conditions may be submitted through the designated GoldRoad U1 contact and support channels.
+10.4. Deleting an account does not automatically cancel outstanding contractual or payment obligations.
+
+10.5. Certain records may be retained where required by law or reasonably necessary for legitimate business, accounting or dispute-resolution purposes, subject to applicable data protection requirements.
+
+### 11. THIRD-PARTY COSTS AND SERVICES
+
+11.1. Certain projects may require third-party services, including domain registration, hosting, SSL certificates, payment processing, software licences or external APIs.
+
+11.2. Such services may carry independent charges and renewal requirements.
+
+11.3. Where third-party costs are necessary, GoldRoad will communicate the applicable charges and arrangements.
+
+11.4. Customers remain subject to the terms and conditions of relevant third-party providers.
+
+11.5. GoldRoad is not responsible for independent pricing changes, interruptions or discontinued services originating from third-party providers.
+
+### 12. REFUNDS
+
+12.1. Refund requests will be considered according to the applicable SOW, the nature of the services provided and applicable law.
+
+12.2. Payments covering work already completed or services already delivered are not automatically refundable.
+
+12.3. Where an engagement is cancelled, the Parties will account for completed work, applicable expenses and payments already received.
+
+12.4. Nothing in these Terms removes refund rights or consumer protections that cannot legally be excluded.
+
+### 13. COMMUNICATION AND DISPUTES
+
+13.1. Customers may communicate with GoldRoad through the customer workspace or official communication channels.
+
+13.2. Commercial disagreements should first be addressed through direct communication.
+
+13.3. Where a disagreement cannot be resolved informally, either Party may pursue the remedies available under applicable law.
+
+### 14. CHANGES TO THESE TERMS
+
+GoldRoad may update these Terms as its services and operations develop.
+
+Material changes will be communicated through appropriate channels.
+
+Updates will not automatically alter existing SOWs or agreed engagements unless the Parties agree to the changes or applicable law permits otherwise.
+
+### 15. GOVERNING LAW
+
+These Terms are governed by the laws of [INSERT JURISDICTION], subject to applicable mandatory legal requirements.
+
+### 16. CONTACT
+
+For questions or commercial enquiries, contact GoldRoad U1 through:
+
+**Website:** https://goldroadu1.co.ke  
+**Email:** info.tech@goldroadu1.co.ke
 
 ---
 
-***GoldRoad U1***
-
-***Terms & Conditions***
+**GOLDROAD U1**  
+*Your Digital Presence, Built Right!*
