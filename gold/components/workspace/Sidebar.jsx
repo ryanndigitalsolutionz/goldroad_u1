@@ -1,3 +1,4 @@
+
 import { Link, useRouterState } from '@tanstack/react-router'
 import {
   LuLayoutDashboard,
@@ -31,15 +32,32 @@ const navigation = [
   },
 ]
 
-export default function Sidebar() {
+export default function Sidebar({ customer = {} }) {
   const pathname = useRouterState({
     select: (state) => state.location.pathname,
   })
 
+  const displayName = customer.name || 'Your Account'
+  const customerId = customer.id || 'Customer workspace'
+
+  const initials = displayName
+    .split(' ')
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0].toUpperCase())
+    .join('')
+
   const isActive = (item) => {
-    if (item.exact) return pathname === item.path
+    if (item.exact) {
+      return pathname === item.path || pathname === `${item.path}/`
+    }
+
     return pathname === item.path || pathname.startsWith(`${item.path}/`)
   }
+
+  const settingsActive =
+    pathname === '/workspace/settings' ||
+    pathname.startsWith('/workspace/settings/')
 
   return (
     <>
@@ -52,7 +70,9 @@ export default function Sidebar() {
           flex-shrink: 0;
           width: 260px;
           height: 100vh;
-          padding: 25px 17px 18px;
+          min-height: 0;
+          padding: 22px 15px 17px;
+          overflow-y: auto;
           background: var(--sidebar-background);
           color: var(--sidebar-foreground);
           transition: background 200ms ease, color 200ms ease;
@@ -78,30 +98,26 @@ export default function Sidebar() {
 
         .workspace-sidebar-brand {
           display: flex;
-          flex-direction: column;
-          gap: 5px;
-          padding: 5px 12px 30px;
+          align-items: center;
+          justify-content: center;
+          padding: 3px 5px 25px;
+          border-bottom: 1px solid var(--sidebar-divider);
         }
 
-        .workspace-sidebar-brand h2 {
-          margin: 0;
-          color: var(--sidebar-foreground);
-          font-size: 19px;
-          font-weight: 700;
-          letter-spacing: -0.4px;
-        }
-
-        .workspace-sidebar-brand span {
-          color: var(--sidebar-muted);
-          font-size: 12px;
-          font-weight: 600;
-          letter-spacing: 0.5px;
+        .workspace-sidebar-brand img {
+          display: block;
+          width: 100%;
+          max-width: 230px;
+          height: 76px;
+          object-fit: contain;
+          border-radius: 999px;
         }
 
         .workspace-sidebar-navigation {
           display: flex;
           flex-direction: column;
           gap: 7px;
+          padding-top: 25px;
         }
 
         .workspace-sidebar-link {
@@ -111,12 +127,16 @@ export default function Sidebar() {
           width: 100%;
           min-height: 47px;
           padding: 0 13px;
+          border: 0;
           border-radius: 9px;
+          background: transparent;
           color: var(--sidebar-foreground);
+          font-family: inherit;
           font-size: 14px;
           font-weight: 550;
+          text-align: left;
           text-decoration: none;
-          transition: background 160ms ease;
+          transition: background 160ms ease, color 160ms ease;
         }
 
         .workspace-sidebar-link:hover {
@@ -134,18 +154,72 @@ export default function Sidebar() {
 
         .workspace-sidebar-bottom {
           margin-top: auto;
-          padding-top: 14px;
+          padding-top: 15px;
           border-top: 1px solid var(--sidebar-divider);
+        }
+
+        .workspace-sidebar-customer {
+          display: flex;
+          align-items: center;
+          gap: 10px;
+          min-width: 0;
+          padding: 12px 9px 5px;
+        }
+
+        .workspace-sidebar-avatar {
+          display: grid;
+          place-items: center;
+          width: 39px;
+          height: 39px;
+          flex-shrink: 0;
+          border: 1px solid var(--sidebar-divider);
+          border-radius: 50%;
+          background: var(--sidebar-hover);
+          color: var(--sidebar-foreground);
+          font-size: 12px;
+          font-weight: 750;
+        }
+
+        .workspace-sidebar-customer-info {
+          min-width: 0;
+        }
+
+        .workspace-sidebar-customer-info strong {
+          display: block;
+          overflow: hidden;
+          color: var(--sidebar-foreground);
+          font-size: 12px;
+          font-weight: 700;
+          text-overflow: ellipsis;
+          white-space: nowrap;
+        }
+
+        .workspace-sidebar-customer-info span {
+          display: block;
+          margin-top: 4px;
+          overflow: hidden;
+          color: var(--sidebar-muted);
+          font-size: 10px;
+          text-overflow: ellipsis;
+          white-space: nowrap;
         }
 
         @media (max-width: 640px) {
           .workspace-sidebar {
             width: 215px;
-            padding: 20px 11px 14px;
+            padding: 18px 11px 14px;
           }
 
           .workspace-sidebar-brand {
-            padding-left: 10px;
+            padding: 3px 2px 20px;
+          }
+
+          .workspace-sidebar-brand img {
+            height: 65px;
+          }
+
+          .workspace-sidebar-navigation {
+            padding-top: 20px;
           }
 
           .workspace-sidebar-link {
@@ -158,8 +232,10 @@ export default function Sidebar() {
 
       <aside className="workspace-sidebar">
         <div className="workspace-sidebar-brand">
-          <h2>GoldRoad U1</h2>
-          <span>CUSTOMER WORKSPACE</span>
+          <img
+            src="/logo/favicon.png"
+            alt="GoldRoad U1"
+          />
         </div>
 
         <nav
@@ -174,9 +250,7 @@ export default function Sidebar() {
               <Link
                 key={item.path}
                 to={item.path}
-                className={`workspace-sidebar-link ${
-                  active ? 'active' : ''
-                }`}
+                className={`workspace-sidebar-link ${active ? 'active' : ''}`}
                 aria-current={active ? 'page' : undefined}
               >
                 <Icon size={20} strokeWidth={1.8} />
@@ -189,16 +263,23 @@ export default function Sidebar() {
         <div className="workspace-sidebar-bottom">
           <Link
             to="/workspace/settings"
-            className={`workspace-sidebar-link ${
-              pathname === '/workspace/settings' ? 'active' : ''
-            }`}
-            aria-current={
-              pathname === '/workspace/settings' ? 'page' : undefined
-            }
+            className={`workspace-sidebar-link ${settingsActive ? 'active' : ''}`}
+            aria-current={settingsActive ? 'page' : undefined}
           >
             <LuSettings size={20} strokeWidth={1.8} />
             <span>Account Settings</span>
           </Link>
+
+          <div className="workspace-sidebar-customer">
+            <div className="workspace-sidebar-avatar">
+              {initials || 'CU'}
+            </div>
+
+            <div className="workspace-sidebar-customer-info">
+              <strong>{displayName}</strong>
+              <span>{customerId}</span>
+            </div>
+          </div>
         </div>
       </aside>
     </>
