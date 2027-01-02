@@ -1,75 +1,152 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import {
-  LuFolderKanban,
   LuGlobe,
-  LuArrowUpRight,
-  LuCalendarDays,
+  LuFolderKanban,
   LuCheck,
   LuCircleDot,
   LuClock,
   LuWrench,
+  LuShieldCheck,
+  LuExternalLink,
+  LuChevronDown,
+  LuChevronUp,
 } from 'react-icons/lu'
+import { useProjectContext } from './Workspace'
 
-const projects = [
+const developmentProjects = [
   {
-    id: 'GRU-2026-001',
-    name: 'Business Website Development',
-    description: 'Design and development of a professional business website.',
-    type: 'Website Development',
+    id: 'GRU-2026-0142',
+    name: 'Kamau & Sons Hardware — Online Store',
+    description: 'An online store with product catalogue, M-Pesa checkout and an admin area for stock updates.',
     status: 'In Development',
-    progress: 65,
-    start: 'December 2, 2026',
-    delivery: 'December 28, 2026',
-    services: ['Website Design', 'Hosting', 'Domain Registration', 'SSL'],
+    progress: 55,
+    start: 'November 3, 2026',
+    delivery: 'January 29, 2027',
+    services: [
+      'Website Design & Hosting',
+      'Domain Registration & Hosting',
+      'SSL Certificates',
+      'Payment Microservices',
+    ],
     milestones: [
-      ['Project Description', 'completed'],
+      ['Project description', 'completed'],
       ['Assessment', 'completed'],
       ['Agreement', 'completed'],
-      ['Initial Payment', 'completed'],
-      ['Design', 'completed'],
-      ['Development', 'current'],
+      ['Initial payment', 'completed'],
+      ['Design', 'current'],
+      ['Development', 'upcoming'],
       ['Testing & Quality Assurance', 'upcoming'],
-      ['Customer Review', 'upcoming'],
-      ['Final Delivery', 'upcoming'],
+      ['Customer review', 'upcoming'],
+      ['Final delivery', 'upcoming'],
     ],
   },
   {
-    id: 'GRU-2026-002',
-    name: 'Website Maintenance',
-    description: 'Ongoing website maintenance and technical support.',
-    type: 'Maintenance',
-    status: 'Active',
-    progress: 100,
-    start: 'November 15, 2026',
-    delivery: 'Ongoing',
-    services: ['Website Maintenance', 'SSL Monitoring', 'Technical Support'],
+    id: 'GRU-2026-0161',
+    name: 'Personal Brand Website',
+    description: 'A professional website showcasing services, experience and portfolio work.',
+    status: 'In Development',
+    progress: 25,
+    start: 'December 10, 2026',
+    delivery: 'February 15, 2027',
+    services: [
+      'Website Design & Hosting',
+      'Domain Registration & Hosting',
+    ],
     milestones: [
-      ['Project Description', 'completed'],
+      ['Project description', 'completed'],
       ['Assessment', 'completed'],
       ['Agreement', 'completed'],
-      ['Maintenance Setup', 'completed'],
-      ['Ongoing Maintenance', 'current'],
+      ['Initial payment', 'completed'],
+      ['Design', 'current'],
+      ['Development', 'upcoming'],
+      ['Testing & Quality Assurance', 'upcoming'],
+      ['Customer review', 'upcoming'],
+      ['Final delivery', 'upcoming'],
     ],
   },
 ]
 
-const milestoneDescriptions = {
-  'Project Description': 'Your project requirements were submitted.',
+const existingProjects = [
+  {
+    id: 'GRU-2026-0108',
+    name: 'Anika Initiative — Organisation Website',
+    description: 'An operational organisation website with ongoing technical maintenance.',
+    status: 'Active',
+    progress: 100,
+    start: 'November 15, 2026',
+    delivery: 'Ongoing',
+    services: [
+      'Website Maintenance',
+      'SSL Monitoring',
+      'Technical Support',
+    ],
+    websiteUrl: 'https://anikainitiative.com',
+    milestones: [
+      ['Project description', 'completed'],
+      ['Assessment', 'completed'],
+      ['Agreement', 'completed'],
+      ['Initial payment', 'completed'],
+      ['Website handover', 'completed'],
+      ['Maintenance activation', 'completed'],
+      ['Ongoing maintenance', 'current'],
+    ],
+  },
+  {
+    id: 'GRU-2026-0117',
+    name: 'Business Website — Maintenance',
+    description: 'Ongoing website updates, security checks and technical assistance.',
+    status: 'Active',
+    progress: 100,
+    start: 'December 1, 2026',
+    delivery: 'Ongoing',
+    services: [
+      'Website Maintenance',
+      'SSL Certificates',
+      'Digital Automation',
+    ],
+    websiteUrl: 'https://example.com',
+    milestones: [
+      ['Project description', 'completed'],
+      ['Assessment', 'completed'],
+      ['Agreement', 'completed'],
+      ['Initial payment', 'completed'],
+      ['Maintenance setup', 'completed'],
+      ['Ongoing maintenance', 'current'],
+    ],
+  },
+]
+
+const descriptions = {
+  'Project description': 'Your project requirements were submitted.',
   Assessment: 'The team reviewed the submitted requirements.',
   Agreement: 'The project scope and terms were agreed upon.',
-  'Initial Payment': 'The initial payment was received.',
-  Design: 'The approved design was completed.',
+  'Initial payment': 'The initial payment was received and verified.',
+  Design: 'The approved design is being prepared.',
   Development: 'The team is implementing the approved requirements.',
   'Testing & Quality Assurance': 'The project will undergo technical testing.',
-  'Customer Review': 'You will be invited to review the completed work.',
-  'Final Delivery': 'The agreed deliverables will be handed over.',
-  'Maintenance Setup': 'Your maintenance arrangement was configured.',
-  'Ongoing Maintenance': 'Your website is under ongoing maintenance.',
+  'Customer review': 'You will be invited to review the completed work.',
+  'Final delivery': 'The agreed deliverables will be handed over.',
+  'Website handover': 'Your website was handed over.',
+  'Maintenance activation': 'Your maintenance arrangement was activated.',
+  'Maintenance setup': 'Your maintenance service was configured.',
+  'Ongoing maintenance': 'Your website is under ongoing maintenance.',
 }
 
 export default function MyProjects() {
-  const [selectedProject, setSelectedProject] = useState(projects[0])
+  const { projectContext } = useProjectContext()
+  const isExisting = projectContext === 'existing'
+  const projects = isExisting ? existingProjects : developmentProjects
+
+  const [selectedProjectId, setSelectedProjectId] = useState(projects[0].id)
   const [showTimeline, setShowTimeline] = useState(true)
+
+  useEffect(() => {
+    setSelectedProjectId(projects[0].id)
+    setShowTimeline(true)
+  }, [projectContext])
+
+  const selectedProject =
+    projects.find((project) => project.id === selectedProjectId) || projects[0]
 
   return (
     <>
@@ -77,7 +154,7 @@ export default function MyProjects() {
         .my-projects {
           display: flex;
           flex-direction: column;
-          gap: 25px;
+          gap: 24px;
           max-width: 1440px;
           margin: 0 auto;
         }
@@ -85,8 +162,9 @@ export default function MyProjects() {
         .mp-heading h2 {
           margin: 0;
           color: var(--foreground);
-          font-size: 25px;
+          font-size: 27px;
           font-weight: 700;
+          letter-spacing: -.7px;
         }
 
         .mp-heading p {
@@ -105,27 +183,33 @@ export default function MyProjects() {
         .mp-project-card,
         .mp-detail-card {
           border: 1px solid var(--border);
-          border-radius: 13px;
+          border-radius: 15px;
           background: var(--card);
         }
 
         .mp-project-card {
-          padding: 19px;
+          display: block;
+          width: 100%;
+          padding: 20px;
+          color: inherit;
+          text-align: left;
           cursor: pointer;
-          transition: border-color 160ms ease;
+          transition: border-color 160ms ease, background 160ms ease;
         }
 
-        .mp-project-card:hover,
+        .mp-project-card:hover {
+          border-color: var(--teal);
+        }
+
         .mp-project-card.selected {
-          border-color: var(--accent);
+          border-color: var(--gold);
+          background: color-mix(in srgb, var(--card) 94%, var(--gold));
         }
 
-        [data-theme="dark"] .my-projects {
-          --accent: #D4A017;
-        }
-
-        [data-theme="light"] .my-projects {
-          --accent: #0D7377;
+        .mp-project-card:focus-visible,
+        .mp-timeline-toggle:focus-visible {
+          outline: 2px solid var(--gold);
+          outline-offset: 3px;
         }
 
         .mp-project-card-top {
@@ -136,28 +220,29 @@ export default function MyProjects() {
 
         .mp-project-icon {
           display: grid;
-          width: 40px;
-          height: 40px;
+          width: 42px;
+          height: 42px;
           place-items: center;
-          border-radius: 10px;
+          border-radius: 11px;
           background: var(--muted);
           color: var(--foreground);
         }
 
         .mp-status {
           align-self: flex-start;
-          padding: 6px 10px;
+          padding: 7px 11px;
           border-radius: 30px;
           background: var(--muted);
-          color: var(--accent);
+          color: var(--gold);
           font-size: 11px;
           font-weight: 650;
         }
 
         .mp-project-card h3 {
-          margin: 17px 0 6px;
+          margin: 17px 0 7px;
           color: var(--card-foreground);
           font-size: 16px;
+          line-height: 1.4;
         }
 
         .mp-project-card p {
@@ -169,19 +254,19 @@ export default function MyProjects() {
 
         .mp-project-reference {
           display: block;
-          margin-top: 12px;
+          margin-top: 13px;
           color: var(--muted-foreground);
           font-size: 11px;
         }
 
         .mp-progress {
-          margin-top: 17px;
+          margin-top: 18px;
         }
 
         .mp-progress-top {
           display: flex;
           justify-content: space-between;
-          margin-bottom: 8px;
+          margin-bottom: 9px;
           color: var(--muted-foreground);
           font-size: 12px;
         }
@@ -200,11 +285,11 @@ export default function MyProjects() {
         .mp-progress-fill {
           height: 100%;
           border-radius: inherit;
-          background: var(--accent);
+          background: var(--teal);
         }
 
         .mp-detail-card {
-          padding: 23px;
+          padding: 25px;
         }
 
         .mp-detail-heading {
@@ -218,7 +303,8 @@ export default function MyProjects() {
         .mp-detail-heading h3 {
           margin: 0;
           color: var(--card-foreground);
-          font-size: 19px;
+          font-size: 20px;
+          line-height: 1.4;
         }
 
         .mp-detail-heading p {
@@ -227,8 +313,35 @@ export default function MyProjects() {
           font-size: 12px;
         }
 
+        .mp-project-description {
+          margin: 20px 0 0;
+          color: var(--card-foreground);
+          font-size: 13px;
+          line-height: 1.7;
+        }
+
+        .mp-project-meta {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 18px;
+          margin-top: 22px;
+        }
+
+        .mp-meta-label {
+          display: block;
+          margin-bottom: 7px;
+          color: var(--muted-foreground);
+          font-size: 12px;
+        }
+
+        .mp-meta-value {
+          color: var(--card-foreground);
+          font-size: 14px;
+          font-weight: 650;
+        }
+
         .mp-section-title {
-          margin: 25px 0 15px;
+          margin: 28px 0 14px;
           color: var(--foreground);
           font-size: 15px;
           font-weight: 650;
@@ -241,76 +354,37 @@ export default function MyProjects() {
         }
 
         .mp-service-tag {
-          padding: 8px 11px;
-          border: 1px solid var(--border);
-          border-radius: 7px;
-          color: var(--muted-foreground);
+          display: inline-flex;
+          align-items: center;
+          gap: 7px;
+          padding: 9px 12px;
+          border-radius: 30px;
+          background: var(--muted);
+          color: var(--card-foreground);
           font-size: 12px;
         }
 
-        .mp-timeline {
-          display: flex;
-          flex-direction: column;
-        }
-
-        .mp-milestone {
-          position: relative;
-          display: flex;
-          gap: 15px;
-          min-height: 76px;
-        }
-
-        .mp-milestone:not(:last-child)::before {
-          position: absolute;
-          top: 25px;
-          bottom: -1px;
-          left: 10px;
-          width: 1px;
-          background: var(--border);
+        .mp-service-tag::before {
+          width: 7px;
+          height: 7px;
+          border-radius: 50%;
+          background: var(--teal);
           content: '';
         }
 
-        .mp-milestone-marker {
-          position: relative;
-          z-index: 1;
-          display: grid;
-          flex-shrink: 0;
-          width: 21px;
-          height: 21px;
-          place-items: center;
-          border: 1px solid var(--border);
-          border-radius: 50%;
-          background: var(--card);
-          color: var(--muted-foreground);
-        }
-
-        .mp-milestone.completed .mp-milestone-marker {
-          border-color: var(--accent);
-          background: var(--accent);
-          color: white;
-        }
-
-        .mp-milestone.current .mp-milestone-marker {
-          border: 2px solid var(--accent);
-          color: var(--accent);
-        }
-
-        .mp-milestone-content {
-          padding-bottom: 23px;
-        }
-
-        .mp-milestone-content h4 {
-          margin: 1px 0 5px;
-          color: var(--foreground);
+        .mp-website-link {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          margin-top: 20px;
+          color: var(--teal);
           font-size: 13px;
           font-weight: 650;
+          text-decoration: none;
         }
 
-        .mp-milestone-content p {
-          margin: 0;
-          color: var(--muted-foreground);
-          font-size: 12px;
-          line-height: 1.5;
+        [data-theme="dark"] .mp-website-link {
+          color: var(--gold);
         }
 
         .mp-timeline-toggle {
@@ -328,26 +402,75 @@ export default function MyProjects() {
           cursor: pointer;
         }
 
-        .mp-project-meta {
-          display: grid;
-          grid-template-columns: repeat(2, minmax(0, 1fr));
-          gap: 16px;
-          margin-top: 20px;
-          padding-top: 20px;
-          border-top: 1px solid var(--border);
+        .mp-timeline {
+          display: flex;
+          flex-direction: column;
+          margin-top: 25px;
         }
 
-        .mp-meta-label {
-          display: block;
-          margin-bottom: 6px;
+        .mp-milestone {
+          position: relative;
+          display: flex;
+          gap: 15px;
+          min-height: 75px;
+        }
+
+        .mp-milestone:not(:last-child)::before {
+          position: absolute;
+          top: 25px;
+          bottom: -1px;
+          left: 10px;
+          width: 2px;
+          background: var(--border);
+          content: '';
+        }
+
+        .mp-milestone.completed:not(:last-child)::before {
+          background: var(--teal);
+        }
+
+        .mp-milestone-marker {
+          position: relative;
+          z-index: 1;
+          display: grid;
+          flex-shrink: 0;
+          width: 22px;
+          height: 22px;
+          place-items: center;
+          border: 1px solid var(--border);
+          border-radius: 50%;
+          background: var(--card);
+          color: var(--muted-foreground);
+        }
+
+        .mp-milestone.completed .mp-milestone-marker {
+          border-color: var(--teal);
+          background: var(--teal);
+          color: white;
+        }
+
+        .mp-milestone.current .mp-milestone-marker {
+          border: 2px solid var(--gold);
+          color: var(--gold);
+          box-shadow: 0 0 0 4px rgba(212,160,23,.12);
+        }
+
+        .mp-milestone-content {
+          padding-bottom: 22px;
+        }
+
+        .mp-milestone-content h4 {
+          margin: 1px 0 5px;
+          color: var(--foreground);
+          font-size: 13px;
+          font-weight: 650;
+        }
+
+        .mp-milestone-content p {
+          margin: 0;
           color: var(--muted-foreground);
           font-size: 12px;
-        }
-
-        .mp-meta-value {
-          color: var(--card-foreground);
-          font-size: 13px;
-          font-weight: 600;
+          line-height: 1.5;
         }
 
         @media (max-width: 750px) {
@@ -358,7 +481,11 @@ export default function MyProjects() {
 
         @media (max-width: 500px) {
           .mp-detail-card {
-            padding: 17px;
+            padding: 18px;
+          }
+
+          .mp-project-meta {
+            grid-template-columns: 1fr;
           }
         }
       `}</style>
@@ -366,60 +493,58 @@ export default function MyProjects() {
       <main className="my-projects">
         <header className="mp-heading">
           <h2>My Projects</h2>
-          <p>View your projects, approved services and delivery progress.</p>
+          <p>
+            {isExisting
+              ? 'View your existing websites, services and ongoing maintenance.'
+              : 'View your projects, approved services and development progress.'}
+          </p>
         </header>
 
-        <section className="mp-project-grid">
-          {projects.map((project) => (
-            <article
-              key={project.id}
-              className={`mp-project-card ${
-                selectedProject.id === project.id ? 'selected' : ''
-              }`}
-              onClick={() => setSelectedProject(project)}
-              onKeyDown={(event) => {
-                if (event.key === 'Enter' || event.key === ' ') {
-                  setSelectedProject(project)
-                }
-              }}
-              role="button"
-              tabIndex={0}
-              aria-pressed={selectedProject.id === project.id}
-            >
-              <div className="mp-project-card-top">
-                <div className="mp-project-icon">
-                  {project.type === 'Maintenance' ? (
-                    <LuWrench size={20} />
-                  ) : (
-                    <LuGlobe size={20} />
-                  )}
+        <section className="mp-project-grid" aria-label="Your projects">
+          {projects.map((project) => {
+            const selected = selectedProject.id === project.id
+
+            return (
+              <button
+                type="button"
+                key={project.id}
+                className={`mp-project-card ${selected ? 'selected' : ''}`}
+                onClick={() => setSelectedProjectId(project.id)}
+                aria-pressed={selected}
+              >
+                <div className="mp-project-card-top">
+                  <div className="mp-project-icon">
+                    {isExisting ? (
+                      <LuGlobe size={20} />
+                    ) : (
+                      <LuFolderKanban size={20} />
+                    )}
+                  </div>
+                  <span className="mp-status">{project.status}</span>
                 </div>
 
-                <span className="mp-status">{project.status}</span>
-              </div>
+                <h3>{project.name}</h3>
+                <p>{project.description}</p>
 
-              <h3>{project.name}</h3>
-              <p>{project.description}</p>
+                <span className="mp-project-reference">
+                  Reference: {project.id}
+                </span>
 
-              <span className="mp-project-reference">
-                Reference: {project.id}
-              </span>
-
-              <div className="mp-progress">
-                <div className="mp-progress-top">
-                  <span>Progress</span>
-                  <strong>{project.progress}%</strong>
+                <div className="mp-progress">
+                  <div className="mp-progress-top">
+                    <span>{isExisting ? 'Service status' : 'Development progress'}</span>
+                    <strong>{isExisting ? 'Active' : `${project.progress}%`}</strong>
+                  </div>
+                  <div className="mp-progress-track">
+                    <div
+                      className="mp-progress-fill"
+                      style={{ width: `${project.progress}%` }}
+                    />
+                  </div>
                 </div>
-
-                <div className="mp-progress-track">
-                  <div
-                    className="mp-progress-fill"
-                    style={{ width: `${project.progress}%` }}
-                  />
-                </div>
-              </div>
-            </article>
-          ))}
+              </button>
+            )
+          })}
         </section>
 
         <section className="mp-detail-card">
@@ -428,18 +553,25 @@ export default function MyProjects() {
               <h3>{selectedProject.name}</h3>
               <p>{selectedProject.id}</p>
             </div>
-
             <span className="mp-status">{selectedProject.status}</span>
           </div>
 
+          <p className="mp-project-description">
+            {selectedProject.description}
+          </p>
+
           <div className="mp-project-meta">
             <div>
-              <span className="mp-meta-label">Project started</span>
+              <span className="mp-meta-label">
+                {isExisting ? 'Service started' : 'Project started'}
+              </span>
               <span className="mp-meta-value">{selectedProject.start}</span>
             </div>
 
             <div>
-              <span className="mp-meta-label">Expected completion</span>
+              <span className="mp-meta-label">
+                {isExisting ? 'Service period' : 'Expected completion'}
+              </span>
               <span className="mp-meta-value">{selectedProject.delivery}</span>
             </div>
           </div>
@@ -454,19 +586,36 @@ export default function MyProjects() {
             ))}
           </div>
 
-          <div style={{ marginTop: 28 }}>
+          {isExisting && selectedProject.websiteUrl && (
+            <a
+              className="mp-website-link"
+              href={selectedProject.websiteUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Visit website <LuExternalLink size={15} />
+            </a>
+          )}
+
+          <div style={{ marginTop: 30 }}>
             <button
               type="button"
               className="mp-timeline-toggle"
-              onClick={() => setShowTimeline(!showTimeline)}
+              onClick={() => setShowTimeline((value) => !value)}
               aria-expanded={showTimeline}
             >
-              <span>Project Progress Timeline</span>
-              <LuArrowUpRight size={19} />
+              <span>
+                {isExisting ? 'Service History' : 'Project Progress Timeline'}
+              </span>
+              {showTimeline ? (
+                <LuChevronUp size={19} />
+              ) : (
+                <LuChevronDown size={19} />
+              )}
             </button>
 
             {showTimeline && (
-              <div className="mp-timeline" style={{ marginTop: 24 }}>
+              <div className="mp-timeline">
                 {selectedProject.milestones.map(([name, status]) => (
                   <div className={`mp-milestone ${status}`} key={name}>
                     <div className="mp-milestone-marker">
@@ -481,7 +630,7 @@ export default function MyProjects() {
 
                     <div className="mp-milestone-content">
                       <h4>{name}</h4>
-                      <p>{milestoneDescriptions[name]}</p>
+                      <p>{descriptions[name] || 'Project activity recorded.'}</p>
                     </div>
                   </div>
                 ))}
